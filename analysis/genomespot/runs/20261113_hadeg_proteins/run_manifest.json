@@ -1,0 +1,98 @@
+{
+  "python": "3.10.19 (main, Oct 21 2025, 16:43:05) [GCC 11.2.0]",
+  "platform": "Linux-6.5.0-18-generic-x86_64-with-glibc2.35",
+  "package_path": "/opt/miniconda3/envs/genome_spot/lib/python3.10/site-packages/genome_spot",
+  "versions": {
+    "genome-spot": "1.0.1",
+    "numpy": "1.24.4",
+    "pandas": "2.0.3",
+    "scipy": "1.10.1",
+    "scikit-learn": "1.2.2",
+    "hmmlearn": "0.3.0",
+    "biopython": "1.86",
+    "joblib": "1.3.2"
+  },
+  "model_directory": "/opt/GenomeSPOT/models",
+  "inputs": [
+    {
+      "accession": "GCF_018861065.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_018861065.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_018861065.1_protein.faa"
+    },
+    {
+      "accession": "GCF_000315075.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_000315075.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000315075.1_protein.faa"
+    },
+    {
+      "accession": "GCF_000384415.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_000384415.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000384415.1_protein.faa"
+    },
+    {
+      "accession": "GCA_002716545.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCA_002716545.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_002716545.1_protein.faa"
+    },
+    {
+      "accession": "GCA_036960605.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCA_036960605.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_036960605.1_protein.faa"
+    },
+    {
+      "accession": "GCA_000967895.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCA_000967895.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_000967895.1_protein.faa"
+    },
+    {
+      "accession": "GCF_014359565.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_014359565.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_014359565.1_protein.faa"
+    },
+    {
+      "accession": "GCF_001697225.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_001697225.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_001697225.1_protein.faa"
+    },
+    {
+      "accession": "GCF_020667895.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_020667895.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_020667895.1_protein.faa"
+    },
+    {
+      "accession": "GCF_000410875.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_000410875.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000410875.1_protein.faa"
+    },
+    {
+      "accession": "GCF_002197985.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_002197985.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_002197985.1_protein.faa"
+    },
+    {
+      "accession": "GCF_000711245.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_000711245.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000711245.1_protein.faa"
+    },
+    {
+      "accession": "GCA_023252275.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCA_023252275.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_023252275.1_protein.faa"
+    },
+    {
+      "accession": "GCA_009693835.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCA_009693835.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_009693835.1_protein.faa"
+    },
+    {
+      "accession": "GCF_013371215.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_013371215.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_013371215.1_protein.faa"
+    },
+    {
+      "accession": "GCF_001586275.1",
+      "contigs": "/home/renxinyue/07_arctic/network/final/genomes/GCF_001586275.1.fna",
+      "proteins": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_001586275.1_protein.faa"
+    }
+  ]
+}

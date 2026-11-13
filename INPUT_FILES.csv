@@ -1,0 +1,74 @@
+path,role,producer,present_in_local_checkout,ignored_by_git,notes
+analysis/input/01_otu_table_formated.txt,upstream_result,02_export_asv_inputs.sh,True,False,ASV table; FASTQ pipeline incomplete
+analysis/input/01_taxonomy_formated.tsv,upstream_result,02_export_asv_inputs.sh,True,False,Formatted export; original taxonomy assignment upstream
+analysis/input/01_tree.nwk,upstream_result,02_export_asv_inputs.sh,True,False,Exported base tree; upstream tree generation external
+analysis/input/01_metadata.txt,experimental_input,,True,False,Sample metadata
+analysis/input/01_sediment_metadata.txt,experimental_input,,True,False,Sediment metadata
+analysis/input/hydrocarbon_reference_matches.tsv,upstream_result,,True,False,No generator for reference matching in current project
+analysis/input/co2_summary.xlsx,experimental_summary,,True,False,Means and SE only; original per-bottle measurements not included
+analysis/reference_inputs/geochemistry/metadata.csv,experimental_input,,True,False,Geochemical data and station metadata
+analysis/reference_inputs/reference_genomes.csv,curated_input,,True,False,16 reviewed reference identities; no functional calls
+analysis/reference_inputs/HADEG_protein_database_231119.faa,reference_database,,True,False,Saved database; version recorded in method.json
+analysis/reference_genome_functions/pathway_gene_sets.csv,curated_input,,True,False,User-approved markers and gene sets
+analysis/reference_genome_functions/hadeg_pathway_definitions.csv,reference_metadata,,True,False,HADEG gene-pathway mapping
+analysis/reference_genome_functions/supplementary_reference_genes.csv,reference_metadata,,True,False,tod reference metadata
+analysis/reference_genome_functions/tod_supplement.faa,reference_sequence,,True,False,Saved supplemental reference sequences
+analysis/reference_genome_functions/hadeg/PS115_16refs_HADEG.proteinortho.tsv,server_result,24_run_proteinortho.py,True,False,Regeneration needs external 16 proteomes and Proteinortho
+analysis/reference_genome_functions/summary/direct_hits.csv,server_result,,True,False,DIAMOND reconstruction script missing
+analysis/focal_phylogeny/nine_asv_16refs_sina_gt01.fasta,upstream_result,,True,False,"Reference selection, sequence extraction and alignment/trimming generators missing"
+analysis/focal_network/sparcc238_all_pairs.csv,server_result,19_sparcc_server.R,True,False,Linux multicore bootstrap; not rerun in this audit
+analysis/genomespot/genomespot_sources.csv,source_manifest,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/filtered_asv_data.RData,generated_cache,03_prepare_asv_data.R,True,True,Rebuildable; not a primitive input
+analysis/sediment_diversity/rarefaction_6000_main/original_sediment_rarefied.rds,generated_cache,06_analyze_original_sediments.R,True,True,Rebuildable; not a primitive input
+analysis/genomespot/raw/GCA_000967895.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCA_002716545.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCA_009693835.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCA_023252275.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCA_036960605.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_000315075.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_000384415.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_000410875.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_000711245.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_001586275.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_001697225.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_002197985.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_013371215.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_014359565.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_018861065.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/genomespot/raw/GCF_020667895.1.predictions.tsv,server_result,,True,False,GenomeSPOT 1.0.1 rerun with HADEG protein inputs; manifest in runs/20261113_hadeg_proteins/
+analysis/provenance/size_factors.csv,fixed_normalization,,True,False,"User-approved fixed sample factors; read only, never re-estimated"
+analysis/input/microcosm_counts.tsv,analysis_input,,True,False,Frozen unnormalized input exported from source object; see microcosm_input_provenance.json
+analysis/input/microcosm_metadata.tsv,analysis_input,,True,False,Frozen unnormalized input exported from source object; see microcosm_input_provenance.json
+analysis/input/microcosm_metadata_schema.tsv,analysis_input,,True,False,Frozen unnormalized input exported from source object; see microcosm_input_provenance.json
+analysis/reference_inputs/hadeg_proteins/RS_GCF_018861065.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_000315075.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_000384415.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/GB_GCA_002716545.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/GB_GCA_036960605.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/GB_GCA_000967895.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_014359565.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_001697225.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_020667895.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_000410875.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_002197985.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_000711245.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/GB_GCA_023252275.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/GB_GCA_009693835.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_013371215.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/hadeg_proteins/RS_GCF_001586275.1_protein.faa,bundled_reference_sequence,,True,False,hadeg_proteins; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_018861065.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_000315075.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_000384415.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCA_002716545.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCA_036960605.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCA_000967895.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_014359565.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_001697225.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_020667895.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_000410875.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_002197985.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_000711245.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCA_023252275.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCA_009693835.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_013371215.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification
+analysis/reference_inputs/genomes/GCF_001586275.1.fna,bundled_reference_sequence,,True,False,genomes; original server file; reference_files.csv records source and hash verification

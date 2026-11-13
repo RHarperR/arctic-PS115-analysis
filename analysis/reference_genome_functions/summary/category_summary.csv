@@ -1,0 +1,8 @@
+category,n_references,n_positive,n_marker_only,threshold
+Naphthalene genes,16,5,0,0.5
+Biphenyl genes,16,7,0,0.5
+Toluene genes,16,7,0,0.5
+chnC,16,1,0,0.5
+Emulsan marker,16,4,1,1.0
+alkB,16,7,0,0.5
+almA,16,9,0,0.5

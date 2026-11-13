@@ -1,0 +1,4 @@
+Figure 2. Indigenous sediment community composition after rarefaction to 6,000 reads per sample.
+Panels a/c: 24 uppermost samples, labelled with station and region. Panels b/d: 14 samples from five depth-profile stations, with station and region in facet headers.
+Panels a/b show phylum-level composition; c/d show reference-matched putative hydrocarbon-degrader ASVs aggregated by family, as a percentage of each full sample library.
+Regional abbreviations: EG Ridge, East Greenland Ridge; NG shelf, Northeast Greenland Shelf; HE Land, Hans Egede Land; HT Land, Herluf Trolle Land; JVJ Land, Johannes V. Jensen Land; KC Land, Kronprins Christian Land. Fram Strait, Wandel Sea and Lincoln Sea are shown in full.

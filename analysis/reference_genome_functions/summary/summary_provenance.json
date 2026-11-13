@@ -1,0 +1,11 @@
+{
+  "source": "saved orthogroups and direct hits; no new alignment",
+  "inputs": [
+    "analysis/reference_genome_functions/hadeg/PS115_16refs_HADEG.proteinortho.tsv",
+    "analysis/reference_genome_functions/hadeg_pathway_definitions.csv",
+    "analysis/reference_genome_functions/supplementary_reference_genes.csv",
+    "analysis/reference_genome_functions/pathway_gene_sets.csv",
+    "analysis/reference_genome_functions/summary/direct_hits.csv",
+    "analysis/reference_inputs/reference_genomes.csv"
+  ]
+}

@@ -1,0 +1,19 @@
+Analysis of Variance Table
+
+Response: Distances
+          Df   Sum Sq  Mean Sq F value  Pr(>F)  
+Groups     1 0.038883 0.038883  3.2727 0.09554 .
+Residuals 12 0.142573 0.011881                  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Permutation test for homogeneity of multivariate dispersions
+Permutation: free
+Number of permutations: 9999
+
+Response: Distances
+          Df   Sum Sq  Mean Sq      F N.Perm Pr(>F)  
+Groups     1 0.038883 0.038883 3.2727   9999 0.0989 .
+Residuals 12 0.142573 0.011881                       
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1

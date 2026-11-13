@@ -1,0 +1,134 @@
+genome,category,element,genome_locus,orthogroup,orthogroup_genes,direct_genes,direct_best_identity,direct_best_bitscore
+RS_GCF_000384415.1,Biphenyl genes,bphA1 alpha,NZ_ARVU01000001.1_1806,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,67.2,665.0
+RS_GCF_000384415.1,Biphenyl genes,bphA1 alpha,NZ_ARVU01000001.1_2266,0,,AeCI_bphA,41.7,307.0
+RS_GCF_000384415.1,Biphenyl genes,bphA1 alpha,NZ_ARVU01000001.1_753,0,,AeCI_bphA;AeCI_bphAa,40.7,322.0
+RS_GCF_000384415.1,Biphenyl genes,bphA2 beta,NZ_ARVU01000001.1_1807,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,65.9,231.0
+RS_GCF_000384415.1,Biphenyl genes,bphA2 beta,NZ_ARVU01000001.1_752,0,,AeCI_bphA2,41.2,113.0
+RS_GCF_000384415.1,Biphenyl genes,bphA2 beta,NZ_ARVU01000001.1_899,0,,AeCI_bphA2,40.0,114.0
+RS_GCF_000384415.1,Biphenyl genes,bphA3 ferredoxin,NZ_ARVU01000001.1_1514,1,AeCI_bphF,AeCI_bphF,55.7,375.0
+RS_GCF_000384415.1,Biphenyl genes,bphA3 ferredoxin,NZ_ARVU01000001.1_500,1,AeCI_bphF,AeCI_bphF,52.7,353.0
+RS_GCF_000384415.1,Biphenyl genes,bphB dihydrodiol DH,NZ_ARVU01000001.1_2257,0,,AeCI_bphB,44.5,237.0
+RS_GCF_000384415.1,Biphenyl genes,bphD hydrolase,NZ_ARVU01000001.1_317,1,AeCI_bphD,AeCI_bphD,63.0,372.0
+RS_GCF_000384415.1,Toluene genes,todC1 alpha,NZ_ARVU01000001.1_1806,0,,TOD_todC1,64.4,616.0
+RS_GCF_000384415.1,Toluene genes,todC1 alpha,NZ_ARVU01000001.1_753,0,,TOD_todC1,41.7,333.0
+RS_GCF_000384415.1,Toluene genes,todC2 beta,NZ_ARVU01000001.1_1807,1,TOD_todC2,TOD_todC2,59.9,207.0
+RS_GCF_000384415.1,Toluene genes,todD dihydrodiol DH,NZ_ARVU01000001.1_2257,0,,AeCZGII_todD,48.2,238.0
+RS_GCF_000384415.1,Toluene genes,todF hydrolase,NZ_ARVU01000001.1_505,1,AeCZGII_todF,AeCZGII_todF,63.2,363.0
+GB_GCA_002716545.1,Biphenyl genes,bphA1 alpha,PBBD01000005.1_221,0,,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,41.7,322.0
+GB_GCA_002716545.1,Biphenyl genes,bphA1 alpha,PBBD01000007.1_238,0,,AeCI_bphA;AeCI_bphAa,40.6,321.0
+GB_GCA_002716545.1,Biphenyl genes,bphA1 alpha,PBBD01000009.1_56,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,67.7,585.0
+GB_GCA_002716545.1,Biphenyl genes,bphA2 beta,PBBD01000007.1_237,0,,AeCI_bphA2,42.4,124.0
+GB_GCA_002716545.1,Biphenyl genes,bphA2 beta,PBBD01000009.1_57,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,63.3,221.0
+GB_GCA_002716545.1,Biphenyl genes,bphA2 beta,PBBD01000015.1_81,0,,AeCI_bphA2,40.5,115.0
+GB_GCA_002716545.1,Biphenyl genes,bphA3 ferredoxin,PBBD01000007.1_13,1,AeCI_bphF,AeCI_bphF,53.6,355.0
+GB_GCA_002716545.1,Biphenyl genes,bphA3 ferredoxin,PBBD01000018.1_140,1,AeCI_bphF,AeCI_bphF,55.4,371.0
+GB_GCA_002716545.1,Biphenyl genes,bphB dihydrodiol DH,PBBD01000006.1_9,1,AeCI_bphB,AeCI_bphB,46.9,246.0
+GB_GCA_002716545.1,Biphenyl genes,bphD hydrolase,PBBD01000008.1_54,1,AeCI_bphD,AeCI_bphD,62.0,374.0
+GB_GCA_002716545.1,Toluene genes,todC1 alpha,PBBD01000007.1_238,0,,TOD_todC1,41.9,336.0
+GB_GCA_002716545.1,Toluene genes,todC1 alpha,PBBD01000009.1_56,0,,TOD_todC1,65.3,548.0
+GB_GCA_002716545.1,Toluene genes,todC2 beta,PBBD01000009.1_57,1,TOD_todC2,TOD_todC2,60.9,208.0
+GB_GCA_002716545.1,Toluene genes,todD dihydrodiol DH,PBBD01000006.1_9,0,,AeCZGII_todD,48.6,243.0
+GB_GCA_002716545.1,Toluene genes,todF hydrolase,PBBD01000007.1_23,1,AeCZGII_todF,AeCZGII_todF,63.1,369.0
+RS_GCF_014359565.1,Biphenyl genes,bphA1 alpha,NZ_JACIZD010000001.1_616,0,,AeCI_bphA;AeCI_bphAa,40.7,322.0
+RS_GCF_014359565.1,Biphenyl genes,bphA1 alpha,NZ_JACIZD010000003.1_43,0,,AeCI_bphA;AeCI_bphAa,42.4,350.0
+RS_GCF_014359565.1,Biphenyl genes,bphA1 alpha,NZ_JACIZD010000006.1_83,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,58.1,531.0
+RS_GCF_014359565.1,Biphenyl genes,bphA1 alpha,NZ_JACIZD010000027.1_10,0,,AeCI_bphA,40.2,302.0
+RS_GCF_014359565.1,Biphenyl genes,bphA2 beta,NZ_JACIZD010000001.1_398,0,,AeCI_bphA2,41.3,117.0
+RS_GCF_014359565.1,Biphenyl genes,bphA2 beta,NZ_JACIZD010000003.1_42,0,,AeCI_bphA2;AeCI_bphE,41.4,112.0
+RS_GCF_014359565.1,Biphenyl genes,bphA2 beta,NZ_JACIZD010000006.1_84,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,53.8,178.0
+RS_GCF_014359565.1,Biphenyl genes,bphA3 ferredoxin,NZ_JACIZD010000001.1_595,1,AeCI_bphF,AeCI_bphF,52.8,368.0
+RS_GCF_014359565.1,Biphenyl genes,bphB dihydrodiol DH,NZ_JACIZD010000001.1_152,1,AeCI_bphB,AeCI_bphB,54.9,288.0
+RS_GCF_014359565.1,Biphenyl genes,bphC ring-cleavage DO,NZ_JACIZD010000003.1_259,1,AeCI_bphC,,,
+RS_GCF_014359565.1,Biphenyl genes,bphD hydrolase,NZ_JACIZD010000006.1_105,1,AeCI_bphD,AeCI_bphD,64.7,394.0
+RS_GCF_014359565.1,Biphenyl genes,bphD hydrolase,NZ_JACIZD010000021.1_31,0,,AeCI_bphD,41.1,198.0
+RS_GCF_014359565.1,Toluene genes,todC1 alpha,NZ_JACIZD010000003.1_43,0,,TOD_todC1,40.3,332.0
+RS_GCF_014359565.1,Toluene genes,todC1 alpha,NZ_JACIZD010000006.1_83,0,,TOD_todC1,55.1,504.0
+RS_GCF_014359565.1,Toluene genes,todC2 beta,NZ_JACIZD010000006.1_84,1,TOD_todC2,TOD_todC2,53.3,180.0
+RS_GCF_014359565.1,Toluene genes,todD dihydrodiol DH,NZ_JACIZD010000001.1_152,0,,AeCZGII_todD,48.7,248.0
+RS_GCF_014359565.1,Toluene genes,todF hydrolase,NZ_JACIZD010000001.1_591,1,AeCZGII_todF,AeCZGII_todF,62.5,354.0
+RS_GCF_001697225.1,Biphenyl genes,bphA1 alpha,NZ_CP014671.1_2260,0,,AeCI_bphAa,41.0,323.0
+RS_GCF_001697225.1,Biphenyl genes,bphA1 alpha,NZ_CP014671.1_2744,0,,AeCI_bphA;AeCI_bphAa,42.2,350.0
+RS_GCF_001697225.1,Biphenyl genes,bphA1 alpha,NZ_CP014671.1_2857,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,58.3,536.0
+RS_GCF_001697225.1,Biphenyl genes,bphA1 alpha,NZ_CP014671.1_2936,0,,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,43.5,370.0
+RS_GCF_001697225.1,Biphenyl genes,bphA1 alpha,NZ_CP014671.1_745,0,,AeCI_bphA;AeCI_bphAa,40.4,313.0
+RS_GCF_001697225.1,Biphenyl genes,bphA2 beta,NZ_CP014671.1_2743,0,,AeCI_bphA2;AeCI_bphE,41.4,112.0
+RS_GCF_001697225.1,Biphenyl genes,bphA2 beta,NZ_CP014671.1_2858,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,54.5,175.0
+RS_GCF_001697225.1,Biphenyl genes,bphA2 beta,NZ_CP014671.1_2935,0,,AeCI_bphE,44.5,150.0
+RS_GCF_001697225.1,Biphenyl genes,bphA2 beta,NZ_CP014671.1_750,1,AeCI_bphA2,AeCI_bphA2;AeCI_bphE,46.3,133.0
+RS_GCF_001697225.1,Biphenyl genes,bphA3 ferredoxin,NZ_CP014671.1_1935,1,AeCI_bphF,AeCI_bphF,52.5,365.0
+RS_GCF_001697225.1,Biphenyl genes,bphB dihydrodiol DH,NZ_CP014671.1_1719,1,AeCI_bphB,AeCI_bphB,54.9,286.0
+RS_GCF_001697225.1,Biphenyl genes,bphC ring-cleavage DO,NZ_CP014671.1_1043,1,AeCI_bphC,AeCI_bphC,40.1,182.0
+RS_GCF_001697225.1,Biphenyl genes,bphD hydrolase,NZ_CP014671.1_2882,1,AeCI_bphD,AeCI_bphD,64.3,392.0
+RS_GCF_001697225.1,Toluene genes,todC1 alpha,NZ_CP014671.1_2857,0,,TOD_todC1,54.6,507.0
+RS_GCF_001697225.1,Toluene genes,todC1 alpha,NZ_CP014671.1_2936,0,,TOD_todC1,42.4,349.0
+RS_GCF_001697225.1,Toluene genes,todC2 beta,NZ_CP014671.1_2858,1,TOD_todC2,TOD_todC2,52.6,177.0
+RS_GCF_001697225.1,Toluene genes,todD dihydrodiol DH,NZ_CP014671.1_1719,0,,AeCZGII_todD,48.7,248.0
+RS_GCF_001697225.1,Toluene genes,todF hydrolase,NZ_CP014671.1_1939,1,AeCZGII_todF,AeCZGII_todF,62.5,350.0
+RS_GCF_000410875.1,Biphenyl genes,bphA3 ferredoxin,NZ_AROI01000033.1_14,1,AeCI_bphF,AeCI_bphF,86.4,575.0
+RS_GCF_000410875.1,Toluene genes,todF hydrolase,NZ_AROI01000033.1_11,1,AeCZGII_todF,AeCZGII_todF,65.6,378.0
+RS_GCF_002197985.1,Biphenyl genes,bphA3 ferredoxin,NZ_NBYK01000004.1_82,1,AeCI_bphF,AeCI_bphF,57.2,381.0
+RS_GCF_002197985.1,Biphenyl genes,bphA3 ferredoxin,NZ_NBYK01000012.1_107,1,AeCI_bphF,AeCI_bphF,86.3,580.0
+RS_GCF_002197985.1,Toluene genes,todF hydrolase,NZ_NBYK01000012.1_104,1,AeCZGII_todF,AeCZGII_todF,66.3,385.0
+RS_GCF_000711245.1,Biphenyl genes,bphA1 alpha,NZ_JOMH01000001.1_1592,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,78.8,795.0
+RS_GCF_000711245.1,Biphenyl genes,bphA1 alpha,NZ_JOMH01000001.1_759,0,,AeCI_bphA,41.4,322.0
+RS_GCF_000711245.1,Biphenyl genes,bphA1 alpha,NZ_JOMH01000001.1_786,0,,AeCI_bphA;AeCI_bphAa,42.6,333.0
+RS_GCF_000711245.1,Biphenyl genes,bphA2 beta,NZ_JOMH01000001.1_1593,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,65.4,246.0
+RS_GCF_000711245.1,Biphenyl genes,bphA3 ferredoxin,NZ_JOMH01000001.1_1594,1,AeCI_bphAc;AeCI_bphF,AeCI_bphA3;AeCI_bphAc;AeCI_bphF,69.2,152.0
+RS_GCF_000711245.1,Biphenyl genes,bphA3 ferredoxin,NZ_JOMH01000001.1_2048,1,AeCI_bphF,AeCI_bphF,54.7,377.0
+RS_GCF_000711245.1,Biphenyl genes,bphA3 ferredoxin,NZ_JOMH01000001.1_2250,1,AeCI_bphF,AeCI_bphF,55.0,370.0
+RS_GCF_000711245.1,Biphenyl genes,bphA3 ferredoxin,NZ_JOMH01000001.1_753,1,AeCI_bphF,AeCI_bphF,56.0,376.0
+RS_GCF_000711245.1,Biphenyl genes,bphA3 ferredoxin,NZ_JOMH01000001.1_839,1,AeCI_bphF,AeCI_bphF,55.7,375.0
+RS_GCF_000711245.1,Biphenyl genes,bphA4 reductase,NZ_JOMH01000001.1_1595,1,AeCI_bphG,AeCI_bphAd;AeCI_bphG,57.5,446.0
+RS_GCF_000711245.1,Biphenyl genes,bphB dihydrodiol DH,NZ_JOMH01000001.1_1596,1,AeCI_bphB,AeCI_bphB,77.5,425.0
+RS_GCF_000711245.1,Biphenyl genes,bphB dihydrodiol DH,NZ_JOMH01000001.1_798,1,AeCI_bphB,AeCI_bphB,50.7,264.0
+RS_GCF_000711245.1,Biphenyl genes,bphC ring-cleavage DO,NZ_JOMH01000001.1_1597,1,AeCI_bphC,AeCI_bphC,67.1,414.0
+RS_GCF_000711245.1,Biphenyl genes,bphD hydrolase,NZ_JOMH01000001.1_1598,1,AeCI_bphD,AeCI_bphD,81.3,493.0
+RS_GCF_000711245.1,Toluene genes,todC1 alpha,NZ_JOMH01000001.1_1592,0,,TOD_todC1,65.6,656.0
+RS_GCF_000711245.1,Toluene genes,todC1 alpha,NZ_JOMH01000001.1_768,0,,TOD_todC1,40.4,315.0
+RS_GCF_000711245.1,Toluene genes,todC2 beta,NZ_JOMH01000001.1_1593,1,TOD_todC2,TOD_todC2,60.2,212.0
+RS_GCF_000711245.1,Toluene genes,todA reductase,NZ_JOMH01000001.1_1595,0,,AeCZGII_todA,49.3,358.0
+RS_GCF_000711245.1,Toluene genes,todB ferredoxin,NZ_JOMH01000001.1_1594,0,,AeCZGII_todB,57.8,138.0
+RS_GCF_000711245.1,Toluene genes,todB ferredoxin,NZ_JOMH01000001.1_773,0,,AeCZGII_todB,42.2,95.5
+RS_GCF_000711245.1,Toluene genes,todD dihydrodiol DH,NZ_JOMH01000001.1_1596,0,,AeCZGII_todD,62.1,338.0
+RS_GCF_000711245.1,Toluene genes,todD dihydrodiol DH,NZ_JOMH01000001.1_798,0,,AeCZGII_todD,44.6,229.0
+RS_GCF_000711245.1,Toluene genes,todE ring-cleavage DO,NZ_JOMH01000001.1_1597,0,,AeCZGII_todE,51.4,316.0
+RS_GCF_000711245.1,Toluene genes,todF hydrolase,NZ_JOMH01000001.1_835,1,AeCZGII_todF,AeCZGII_todF,63.3,368.0
+GB_GCA_023252275.1,Biphenyl genes,bphA1 alpha,JAHHGO010000031.1_14,1,AeCI_bphA;AeCI_bphAa,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,62.5,576.0
+GB_GCA_023252275.1,Biphenyl genes,bphA1 alpha,JAHHGO010000154.1_1,0,,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,42.4,312.0
+GB_GCA_023252275.1,Biphenyl genes,bphA2 beta,JAHHGO010000031.1_13,1,AeCI_bphAb;AeCI_bphE,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,51.5,168.0
+GB_GCA_023252275.1,Biphenyl genes,bphA2 beta,JAHHGO010000128.1_3,1,AeCI_bphA2,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,48.8,157.0
+GB_GCA_023252275.1,Biphenyl genes,bphA3 ferredoxin,JAHHGO010000031.1_12,1,AeCI_bphAc;AeCI_bphF,AeCI_bphA3;AeCI_bphAc;AeCI_bphF,57.7,136.0
+GB_GCA_023252275.1,Biphenyl genes,bphA3 ferredoxin,JAHHGO010000031.1_7,1,AeCI_bphF,AeCI_bphF,68.8,453.0
+GB_GCA_023252275.1,Biphenyl genes,bphB dihydrodiol DH,JAHHGO010000031.1_11,1,AeCI_bphB,AeCI_bphB,53.8,299.0
+GB_GCA_023252275.1,Biphenyl genes,bphC ring-cleavage DO,JAHHGO010000031.1_10,1,AeCI_bphC,AeCI_bphC,47.7,267.0
+GB_GCA_023252275.1,Biphenyl genes,bphD hydrolase,JAHHGO010000031.1_9,1,AeCI_bphD,AeCI_bphD,45.8,243.0
+GB_GCA_023252275.1,Toluene genes,todC1 alpha,JAHHGO010000031.1_14,0,,TOD_todC1,58.8,536.0
+GB_GCA_023252275.1,Toluene genes,todC1 alpha,JAHHGO010000154.1_1,0,,TOD_todC1,41.4,309.0
+GB_GCA_023252275.1,Toluene genes,todC2 beta,JAHHGO010000031.1_13,1,TOD_todC2,TOD_todC2,45.9,147.0
+GB_GCA_023252275.1,Toluene genes,todC2 beta,JAHHGO010000128.1_3,0,,TOD_todC2,44.8,145.0
+GB_GCA_023252275.1,Toluene genes,todB ferredoxin,JAHHGO010000031.1_12,0,,AeCZGII_todB,52.9,130.0
+GB_GCA_023252275.1,Toluene genes,todD dihydrodiol DH,JAHHGO010000031.1_11,0,,AeCZGII_todD,50.9,265.0
+GB_GCA_023252275.1,Toluene genes,todE ring-cleavage DO,JAHHGO010000031.1_10,0,,AeCZGII_todE,45.1,244.0
+GB_GCA_023252275.1,Toluene genes,todF hydrolase,JAHHGO010000019.1_26,1,AeCZGII_todF,AeCZGII_todF,53.9,293.0
+GB_GCA_009693835.1,Biphenyl genes,bphA1 alpha,SHWM01000019.1_13,0,,AeCI_bphA;AeCI_bphA1,40.1,301.0
+GB_GCA_009693835.1,Biphenyl genes,bphA1 alpha,SHWM01000027.1_28,0,,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,60.5,553.0
+GB_GCA_009693835.1,Biphenyl genes,bphA2 beta,SHWM01000019.1_12,0,,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,45.8,135.0
+GB_GCA_009693835.1,Biphenyl genes,bphA2 beta,SHWM01000027.1_29,1,AeCI_bphE,AeCI_bphA2;AeCI_bphE,50.3,162.0
+GB_GCA_009693835.1,Biphenyl genes,bphA2 beta,SHWM01000046.1_20,1,AeCI_bphA2,AeCI_bphA2;AeCI_bphAb;AeCI_bphE,48.0,145.0
+GB_GCA_009693835.1,Biphenyl genes,bphA3 ferredoxin,SHWM01000027.1_30,1,AeCI_bphAc;AeCI_bphF,AeCI_bphA3;AeCI_bphAc;AeCI_bphF,58.7,139.0
+GB_GCA_009693835.1,Biphenyl genes,bphA3 ferredoxin,SHWM01000027.1_35,1,AeCI_bphF,AeCI_bphF,68.2,447.0
+GB_GCA_009693835.1,Biphenyl genes,bphB dihydrodiol DH,SHWM01000051.1_18,0,,AeCI_bphB,45.5,212.0
+GB_GCA_009693835.1,Biphenyl genes,bphC ring-cleavage DO,SHWM01000027.1_31,1,AeCI_bphC,AeCI_bphC,46.7,263.0
+GB_GCA_009693835.1,Biphenyl genes,bphD hydrolase,SHWM01000027.1_32,1,AeCI_bphD,AeCI_bphD,47.9,249.0
+GB_GCA_009693835.1,Toluene genes,todC1 alpha,SHWM01000027.1_28,1,TOD_todC1,TOD_todC1,58.3,536.0
+GB_GCA_009693835.1,Toluene genes,todC2 beta,SHWM01000019.1_12,0,,TOD_todC2,40.4,120.0
+GB_GCA_009693835.1,Toluene genes,todC2 beta,SHWM01000027.1_29,0,,TOD_todC2,45.3,153.0
+GB_GCA_009693835.1,Toluene genes,todC2 beta,SHWM01000046.1_20,0,,TOD_todC2,46.4,143.0
+GB_GCA_009693835.1,Toluene genes,todB ferredoxin,SHWM01000027.1_30,0,,AeCZGII_todB,51.9,129.0
+GB_GCA_009693835.1,Toluene genes,todD dihydrodiol DH,SHWM01000051.1_18,0,,AeCZGII_todD,46.9,211.0
+GB_GCA_009693835.1,Toluene genes,todE ring-cleavage DO,SHWM01000027.1_31,0,,AeCZGII_todE,43.3,233.0
+GB_GCA_009693835.1,Toluene genes,todF hydrolase,SHWM01000051.1_11,1,AeCZGII_todF,AeCZGII_todF,53.2,289.0
+RS_GCF_013371215.1,Biphenyl genes,bphA1 alpha,NZ_JABWMH010000002.1_28,0,,AeCI_bphA,41.6,313.0
+RS_GCF_013371215.1,Biphenyl genes,bphA3 ferredoxin,NZ_JABWMH010000002.1_21,1,AeCI_bphF,AeCI_bphF,53.9,357.0
+RS_GCF_013371215.1,Toluene genes,todD dihydrodiol DH,NZ_JABWMH010000002.1_17,1,AeCZGII_todD,AeCZGII_todD,42.2,192.0
+RS_GCF_013371215.1,Toluene genes,todF hydrolase,NZ_JABWMH010000002.1_16,1,AeCZGII_todF,AeCZGII_todF,44.1,233.0

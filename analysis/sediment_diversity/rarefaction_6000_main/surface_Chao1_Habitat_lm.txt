@@ -1,0 +1,26 @@
+
+Call:
+lm(formula = Chao1 ~ Ecosystem, data = alpha_surface)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-592.46 -301.37  -14.44  313.88  632.31 
+
+Coefficients:
+                  Estimate Std. Error t value Pr(>|t|)    
+(Intercept)         821.55     120.86   6.797 1.01e-06 ***
+Ecosystemdeep sea   -44.46     203.44  -0.219    0.829    
+Ecosystemshelf       81.99     193.81   0.423    0.677    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 400.9 on 21 degrees of freedom
+Multiple R-squared:  0.01603,	Adjusted R-squared:  -0.07768 
+F-statistic: 0.1711 on 2 and 21 DF,  p-value: 0.8439
+
+Analysis of Variance Table
+
+Response: Chao1
+          Df  Sum Sq Mean Sq F value Pr(>F)
+Ecosystem  2   54986   27493  0.1711 0.8439
+Residuals 21 3374447  160688               

@@ -1,0 +1,11 @@
+Samples: 143
+Stations: 11
+ASVs: 3254
+Design: ~Station + Oil + Nutrient + Pressure
+Station is fixed, not random. Ecosystem omitted because it is determined by Station.
+Nutrient: None vs any addition; Pressure: ambient vs 30/150 bar.
+Historical DESeq2 size factors reused; dispersions and coefficients refitted.
+Positive hits: padj < 0.05 and log2FoldChange > 0, each contrast separately.
+Light positive hits: 107
+Heavy positive hits: 100
+Any-oil positive union: 141

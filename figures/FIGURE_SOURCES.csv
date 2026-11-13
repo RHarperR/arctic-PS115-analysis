@@ -1,0 +1,17 @@
+filename,source_relative_path,generator_script
+fig1_a.pdf,figures/fig1_a.pdf,analysis/04_plot_figure1a.py
+fig1_a.png,figures/fig1_a.png,analysis/04_plot_figure1a.py
+fig1_b.pdf,figures/fig1_b.pdf,analysis/05_plot_figure1b.py
+fig1_b.png,figures/fig1_b.png,analysis/05_plot_figure1b.py
+fig2.pdf,figures/fig2.pdf,analysis/08_plot_figure2.R
+fig2.png,figures/fig2.png,analysis/08_plot_figure2.R
+fig2.tif,figures/fig2.tif,analysis/08_plot_figure2.R
+fig3.pdf,figures/fig3.pdf,analysis/14_plot_figure3.py
+fig3.png,figures/fig3.png,analysis/14_plot_figure3.py
+fig3.tif,figures/fig3.tif,analysis/14_plot_figure3.py
+fig_s1.pdf,figures/fig_s1.pdf,analysis/07_plot_figure_s1.R
+fig_s1.png,figures/fig_s1.png,analysis/07_plot_figure_s1.R
+fig4.pdf,figures/fig4.pdf,analysis/30_plot_figure4.py
+fig4.png,figures/fig4.png,analysis/30_plot_figure4.py
+network_comparison.pdf,figures/network_comparison.pdf,analysis/21_plot_networks.py
+network_comparison.png,figures/network_comparison.png,analysis/21_plot_networks.py

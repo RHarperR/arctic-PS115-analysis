@@ -1,0 +1,46 @@
+Station random intercept; 11 station groups.
+Formula: Shannon ~ Substrate + Nutrient_amendment + Pressure_status +      (1 | Station) 
+Linear mixed model fit by REML. t-tests use Satterthwaite's method [
+lmerModLmerTest]
+Formula: form
+   Data: ad
+
+REML criterion at convergence: 282.2
+
+Scaled residuals: 
+     Min       1Q   Median       3Q      Max 
+-2.79699 -0.70855  0.01158  0.72742  2.29866 
+
+Random effects:
+ Groups   Name        Variance Std.Dev.
+ Station  (Intercept) 0.1940   0.4404  
+ Residual             0.3441   0.5866  
+Number of obs: 143, groups:  Station, 11
+
+Fixed effects:
+                           Estimate Std. Error       df t value Pr(>|t|)    
+(Intercept)                  5.1821     0.1708  19.3923  30.337  < 2e-16 ***
+Substratelight_oil          -1.0253     0.1295 129.3641  -7.916 9.67e-13 ***
+Substrateheavy_oil          -1.0465     0.1502 128.0787  -6.968 1.51e-10 ***
+Nutrient_amendmentamended   -0.3235     0.1188 130.2215  -2.724  0.00733 ** 
+Pressure_statuspressurized  -0.5842     0.1317 130.7502  -4.437 1.92e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) Sbstrtl_ Sbstrth_ Ntrnt_
+Sbstrtlght_ -0.274                         
+Sbstrthvy_l -0.322  0.486                  
+Ntrnt_mndmn -0.263 -0.418   -0.143         
+Prssr_sttsp -0.091 -0.093    0.113   -0.045
+
+Type III fixed-effect tests:
+Type III Analysis of Variance Table with Satterthwaite's method
+                    Sum Sq Mean Sq NumDF  DenDF F value    Pr(>F)    
+Substrate          25.9433 12.9716     2 129.13 37.6998 1.272e-13 ***
+Nutrient_amendment  2.5533  2.5533     1 130.22  7.4206  0.007334 ** 
+Pressure_status     6.7725  6.7725     1 130.75 19.6830 1.921e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Singular fit: FALSE 

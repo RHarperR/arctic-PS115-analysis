@@ -1,0 +1,47 @@
+__pycache__/
+*.pyc
+*.RDATA
+*.RData
+*.rds
+*.png
+*.pdf
+*.tif
+*.svg
+Rplots.pdf
+.Rhistory
+analysis/input/*
+!analysis/input/microcosm_counts.tsv
+!analysis/input/microcosm_metadata.tsv
+!analysis/input/microcosm_metadata_schema.tsv
+!analysis/input/README.md
+!analysis/input/01_otu_table_formated.txt
+!analysis/input/01_taxonomy_formated.tsv
+!analysis/input/01_tree.nwk
+!analysis/input/01_metadata.txt
+!analysis/input/01_sediment_metadata.txt
+!analysis/input/hydrocarbon_reference_matches.tsv
+!analysis/input/co2_summary.xlsx
+
+# Final publication figures are intentionally versioned.
+!figures/*.png
+!figures/*.pdf
+!figures/*.tif
+!figures/*.svg
+
+# External bathymetry grids and archives
+*.tiff
+*.zip
+
+# Historical comparison inputs and local run artifacts
+analysis/reference_inputs/genomespot_proteins/
+analysis/genomespot/previous_input_results/
+analysis/genomespot/runs/*
+!analysis/genomespot/runs/20261113_hadeg_proteins/
+analysis/genomespot/runs/20261113_hadeg_proteins/*
+!analysis/genomespot/runs/20261113_hadeg_proteins/run_manifest.json
+!analysis/genomespot/runs/20261113_hadeg_proteins/status.json
+analysis/genomespot/rerun/
+analysis/genomespot/comparison_*.csv
+*.log
+figures/*.tif
+PACKAGE_MANIFEST.csv

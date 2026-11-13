@@ -1,0 +1,38 @@
+category,category_type,element_type,position,element,hadeg_genes,min_completeness
+Naphthalene genes,pathway,marker,0,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0.5
+Naphthalene genes,pathway,gene,1,nahAa reductase,AeCUII_ndoR_nahAA,0.5
+Naphthalene genes,pathway,gene,2,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0.5
+Naphthalene genes,pathway,gene,3,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0.5
+Naphthalene genes,pathway,gene,4,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0.5
+Naphthalene genes,pathway,gene,5,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0.5
+Naphthalene genes,pathway,gene,6,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0.5
+Naphthalene genes,pathway,gene,7,nahD isomerase,AeCUIII_nahD,0.5
+Naphthalene genes,pathway,gene,8,nahE hydratase-aldolase,AeCUIII_nahE,0.5
+Naphthalene genes,pathway,gene,9,nahF salicylaldehyde DH,AeCUIII_nahF,0.5
+Biphenyl genes,pathway,marker,0,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0.5
+Biphenyl genes,pathway,gene,1,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0.5
+Biphenyl genes,pathway,gene,2,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0.5
+Biphenyl genes,pathway,gene,3,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0.5
+Biphenyl genes,pathway,gene,4,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0.5
+Biphenyl genes,pathway,gene,5,bphB dihydrodiol DH,AeCI_bphB,0.5
+Biphenyl genes,pathway,gene,6,bphC ring-cleavage DO,AeCI_bphC,0.5
+Biphenyl genes,pathway,gene,7,bphD hydrolase,AeCI_bphD,0.5
+Toluene genes,pathway,marker,0,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0.5
+Toluene genes,pathway,gene,1,todC1 alpha,TOD_todC1,0.5
+Toluene genes,pathway,gene,2,todC2 beta,TOD_todC2,0.5
+Toluene genes,pathway,gene,3,todA reductase,AeCZGII_todA,0.5
+Toluene genes,pathway,gene,4,todB ferredoxin,AeCZGII_todB,0.5
+Toluene genes,pathway,gene,5,todD dihydrodiol DH,AeCZGII_todD,0.5
+Toluene genes,pathway,gene,6,todE ring-cleavage DO,AeCZGII_todE,0.5
+Toluene genes,pathway,gene,7,todF hydrolase,AeCZGII_todF,0.5
+chnC,pathway,marker,0,chnC,AeAE_chnC,0.5
+chnC,pathway,gene,1,chnA,AeAE_chnA,0.5
+chnC,pathway,gene,2,chnB,AeAE_chnB,0.5
+chnC,pathway,gene,3,chnC,AeAE_chnC,0.5
+chnC,pathway,gene,4,chnD,AeAE_chnD,0.5
+chnC,pathway,gene,5,chnE,AeAE_chnE,0.5
+Emulsan marker,pathway,marker,0,wzb,AeDC_wzb,1.0
+Emulsan marker,pathway,gene,1,wzb,AeDC_wzb,1.0
+Emulsan marker,pathway,gene,2,wzc,AeDC_wzc,1.0
+alkB,marker,marker,0,alkB,AeAE_alkB,0.5
+almA,marker,marker,0,almA,AeAE_almA,0.5

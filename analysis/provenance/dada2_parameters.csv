@@ -1,0 +1,7 @@
+source_directory,batch,artifact_uuid,trunc_len_f,trunc_len_r,max_ee_f,max_ee_r,trim_left_f,trim_left_r,trunc_q,chimera_method,n_threads,n_reads_learn
+05_dada2,2014,15cd67e2-fda3-4fec-8383-b75b9b2717e2,105,165,5.0,5.0,0,0,2,consensus,6,1000000
+05_dada2,2018,89932bf7-8508-405a-8a2a-4d5f9c545aea,150,150,2.0,2.0,0,0,2,consensus,6,1000000
+05_dada2,2019,23b9920f-2e30-4bf5-8c5a-1cc3655359d5,150,150,2.0,2.0,0,0,2,consensus,6,1000000
+05_dada2_meta,2014,0494b1f6-6d10-4f87-bef1-af223c3a9ef9,105,165,5.0,5.0,0,0,2,consensus,6,1000000
+05_dada2_meta,2018,c29805bb-a63c-4218-aaef-83b428cc87c5,150,150,2.0,2.0,0,0,2,consensus,6,1000000
+05_dada2_meta,2019,bf44e61d-41e2-437f-bf88-e435e34d8883,150,150,2.0,2.0,0,0,2,consensus,6,1000000

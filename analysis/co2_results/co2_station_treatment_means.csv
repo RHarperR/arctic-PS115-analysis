@@ -1,0 +1,13 @@
+"Ecosystem","Original sample","Sample ID","Oil treatment","Nutrition addition","Pressure","Oxygen","Enrichment stage","Region","Station","Source description","mean","SE (n=3)"
+"coast",7135,"2019_289","No oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben 3",0.0524481836386134,0.00818911549110251
+"coast",7135,"2019_290","Light oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben/ + <U+00D6>l, leicht 1",0.27267830317099,0.00371273632835559
+"coast",7135,"2019_291","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben/ + <U+00D6>l, schwer 1",0.229130392541235,0.00893940037310357
+"shelf",6914,"2019_115","No oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben 2",0.00987313003956092,0.000462176235894474
+"shelf",6914,"2019_116","Light oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben, + <U+00D6>l, leicht 3",0.0304948302981367,0.00242747720371427
+"shelf",6914,"2019_117","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben, + <U+00D6>l, schwer 1",0.0374967164783933,0.00157139927126772
+"shelf",7033,"2019_142","No oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben 1",0.0379934499239996,0.00910246701610459
+"shelf",7033,"2019_143","Light oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben, + <U+00D6>l, leicht 1",0.16591514595387,0.00661490557594382
+"shelf",7033,"2019_144","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben, + <U+00D6>l, schwer 1",0.133061673290018,0.00402828996484837
+"deep sea",6940,"2019_124","No oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben 3",0.00532913760198993,0.000242151347752129
+"deep sea",6940,"2019_125","Light oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben, + <U+00D6>l, leicht 2",0.0292533236839792,0.000658498906560365
+"deep sea",6940,"2019_126","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben, + <U+00D6>l, schwer 3",0.0265875892696589,0.00154216419517914

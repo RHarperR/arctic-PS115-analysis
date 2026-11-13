@@ -1,0 +1,5 @@
+          Region
+Ecosystem  middle north south
+  coast         0     5     6
+  deep sea      3     1     2
+  shelf         2     0     5

@@ -1,0 +1,21 @@
+action:
+    type: method
+    plugin: !ref 'environment:plugins:dada2'
+    action: denoise_paired
+    inputs:
+    -   demultiplexed_seqs: 6581d418-a35c-4381-9232-4ede618a99aa
+    parameters:
+    -   trunc_len_f: 150
+    -   trunc_len_r: 150
+    -   trim_left_f: 0
+    -   trim_left_r: 0
+    -   max_ee_f: 2.0
+    -   max_ee_r: 2.0
+    -   trunc_q: 2
+    -   chimera_method: consensus
+    -   min_fold_parent_over_abundance: 1.0
+    -   n_threads: 6
+    -   n_reads_learn: 1000000
+    -   hashed_feature_ids: true
+    output-name: table
+

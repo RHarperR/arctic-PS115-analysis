@@ -1,0 +1,36 @@
+[
+  [
+    "prodigal",
+    "-m",
+    "-p",
+    "single",
+    "-q",
+    "-f",
+    "gff",
+    "-g",
+    "11",
+    "-a",
+    "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000315075.1_protein.faa",
+    "-i",
+    "/home/renxinyue/07_arctic/network/final/genomes/GCF_000315075.1.fna",
+    "-o",
+    "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/RS_GCF_000315075.1.gff"
+  ],
+  [
+    "prodigal",
+    "-m",
+    "-p",
+    "single",
+    "-q",
+    "-f",
+    "gff",
+    "-g",
+    "11",
+    "-a",
+    "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_002716545.1_protein.faa",
+    "-i",
+    "/home/renxinyue/07_arctic/network/final/genomes/GCA_002716545.1.fna",
+    "-o",
+    "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/GB_GCA_002716545.1.gff"
+  ]
+]

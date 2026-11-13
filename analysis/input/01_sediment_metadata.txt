@@ -1,0 +1,57 @@
+Sample_id	Sediment_depth	Station	Gear	Region_detailed	Abbrevation
+2018_6752	00-02	PS115-04	MUC	East Greenland Ridge	EG Ridge
+2018_6753	02-05	PS115-04	MUC	East Greenland Ridge	EG Ridge
+2018_6754	05-10	PS115-04	MUC	East Greenland Ridge	EG Ridge
+2018_6755	10-20	PS115-04	MUC	East Greenland Ridge	EG Ridge
+2018_6756	20-30	PS115-04	MUC	East Greenland Ridge	EG Ridge
+2018_6769	00-02	PS115-05	MUC	Northeast Greenland Shelf	NG shelf
+2018_6778	00-02	PS115-06	MUC	Northeast Greenland Shelf	NG shelf
+2018_6779	02-05	PS115-06	MUC	Northeast Greenland Shelf	NG shelf
+2018_6780	05-10	PS115-06	MUC	Northeast Greenland Shelf	NG shelf
+2018_6781	10-20	PS115-06	MUC	Northeast Greenland Shelf	NG shelf
+2018_6782	20-30	PS115-06	MUC	Northeast Greenland Shelf	NG shelf
+2018_6791	00-02	PS115-06	GC	Northeast Greenland Shelf	NG shelf
+2018_6822	00-02	PS115-09	GC	Northeast Greenland Shelf	NG shelf
+2018_6841	00-05	PS115-09	BC	Northeast Greenland Shelf	NG shelf
+2018_6843	05-10	PS115-09	BC	Northeast Greenland Shelf	NG shelf
+2018_6844	10-20	PS115-09	BC	Northeast Greenland Shelf	NG shelf
+2018_6845	20-30	PS115-09	BC	Northeast Greenland Shelf	NG shelf
+2018_6867a	00-05	PS115-16	GC	Fram Strait	Fram Strait
+2018_6867b	05-10	PS115-16	GC	Fram Strait	Fram Strait
+2018_6893	00-05	PS115-17	BC	Fram Strait	Fram Strait
+2018_6894	05-10	PS115-17	BC	Fram Strait	Fram Strait
+2018_6901a	00-05	PS115-18	BC	Fram Strait	Fram Strait
+2018_6918	00-05	PS115-19	BC	Fram Strait	Fram Strait
+2018_6919	05-10	PS115-19	BC	Fram Strait	Fram Strait
+2018_6920	10-20	PS115-19	BC	Fram Strait	Fram Strait
+2018_6921	20-30	PS115-19	BC	Fram Strait	Fram Strait
+2018_6926	00-05	PS115-21	BC	Fram Strait	Fram Strait
+2018_6935	00-05	PS115-22	BC	Fram Strait	Fram Strait
+2018_6944	00-05	PS115-26	BC	Fram Strait	Fram Strait
+2018_6945	05-10	PS115-26	BC	Fram Strait	Fram Strait
+2018_6946	10-25	PS115-26	BC	Fram Strait	Fram Strait
+2018_6976	00-05	PS115-26	GC	Fram Strait	Fram Strait
+2018_7008	00-05	PS115-47	BC	Lincoln Sea	Lincoln Sea
+2018_7018	10-20	PS115-47	BC	Lincoln Sea	Lincoln Sea
+2018_7036	00-05	PS115-48	BC	Wandel Sea	Wandel Sea
+2018_7043	00-05	PS115-50	BC	Fram Strait	Fram Strait
+2018_7053	00-05	PS115-50	GC	Fram Strait	Fram Strait
+2018_7077	05-15	PS115-51	GC	Northeast Greenland Shelf	NG shelf
+2018_7088	00-05	PS115-51	BC	Northeast Greenland Shelf	NG shelf
+2018_7097	10-20	PS115-51	BC	Northeast Greenland Shelf	NG shelf
+2018_7108	00-05	PS115-52	MUC	Northeast Greenland Shelf	NG shelf
+2018_7109	05-10	PS115-52	MUC	Northeast Greenland Shelf	NG shelf
+2018_7110	10-15	PS115-52	MUC	Northeast Greenland Shelf	NG shelf
+2018_7111	15-20	PS115-52	MUC	Northeast Greenland Shelf	NG shelf
+2018_7112	20-25	PS115-52	MUC	Northeast Greenland Shelf	NG shelf
+2018_7124	00-05	PS115-C01	None	Kronsprins Christian Land	KC Land
+2018_7125	00-05	PS115-C02	None	Kronsprins Christian Land	KC Land
+2018_7126	00-05	PS115-C03	None	Kronsprins Christian Land	KC Land
+2018_7127	00-05	PS115-C04	None	Kronsprins Christian Land	KC Land
+2018_7128	00-05	PS115-C05	None	Kronsprins Christian Land	KC Land
+2018_7129	00-05	PS115-C06	None	Kronsprins Christian Land	KC Land
+2018_7130	00-05	PS115-C07	None	Herluf Trolle Land	HT Land
+2018_7131	00-05	PS115-C08	None	Herluf Trolle Land	HT Land
+2018_7132	00-05	PS115-C09	None	Johannes V Jensen Land	JVJ Land
+2018_7133	00-05	PS115-C10	None	Johannes V Jensen Land	JVJ Land
+2018_7134	00-05	PS115-C11	None	Hans Egede Land	HE Land

@@ -1,0 +1,16 @@
+{
+  "command": [
+    "FastTree",
+    "-nt",
+    "-gtr",
+    "nine_asv_16refs_sina_gt01.fasta"
+  ],
+  "software": "FastTree 2.1.11 double precision",
+  "alignment": "nine_asv_16refs_sina_gt01.fasta",
+  "tips": 25,
+  "ASVs": 9,
+  "reference_sequences": 16,
+  "alignment_columns": 1569,
+  "support": "SH-like local support; no traditional bootstrap resampling",
+  "rooting": "unrooted tree; display orientation follows Newick"
+}

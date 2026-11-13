@@ -1,0 +1,341 @@
+genome,compound,pathway,n_distinct_genes,n_distinct_loci,genes
+GB_GCA_000967895.1,A_Alkanes,A_Auxiliar_alkane_gene,1,2,AeAA_alkJ_adh
+GB_GCA_000967895.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+GB_GCA_000967895.1,A_Alkanes,A_Hydrocarbon_uptake,1,1,AeAC_alkN_mcp
+GB_GCA_000967895.1,A_Alkanes,A_Subterminal_oxidation,1,2,AeAD_BVMO
+GB_GCA_000967895.1,A_Alkanes,A_Terminal/biterminal_oxidation,4,4,AeAE_alkB;AeAE_almA;AeAE_rdx;AeAE_rdxR
+GB_GCA_000967895.1,C_Aromatics,C_Catechol_degradation,1,1,AeCKII_pcaF
+GB_GCA_000967895.1,C_Aromatics,C_Homoprotocatechuate_degradation,1,1,AeCT_hpcC
+GB_GCA_000967895.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+GB_GCA_000967895.1,D_Biosurfactants,D_Sophorolipids,1,1,AeDM_at
+GB_GCA_000967895.1,E_Plastics,E_PBAT,1,1,AeEGA_est
+GB_GCA_000967895.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+GB_GCA_000967895.1,E_Plastics,E_PBSA,1,1,AeEIA_lipA
+GB_GCA_000967895.1,E_Plastics,E_PCL/PET,1,1,AeEJC_lipA
+GB_GCA_000967895.1,E_Plastics,E_PET,1,2,AeEMA_est
+GB_GCA_000967895.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+GB_GCA_002716545.1,A_Alkanes,A_Hydrocarbon_uptake,1,1,AeAC_blc
+GB_GCA_002716545.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+GB_GCA_002716545.1,A_Alkanes,A_Terminal/biterminal_oxidation,3,3,AeAE_chnB;AeAE_chnC;AeAE_pmoA1
+GB_GCA_002716545.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,1,1,AeCA_nagAc
+GB_GCA_002716545.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+GB_GCA_002716545.1,C_Aromatics,C_Benzoate degradation,3,3,AeCHI_benA;AeCHI_benB;AeCHI_xylL
+GB_GCA_002716545.1,C_Aromatics,C_Benzoate_degradation,1,1,AeCHI_benD
+GB_GCA_002716545.1,C_Aromatics,C_Biphenyl degradation,4,4,AeCI_bphAa;AeCI_bphAb;AeCI_bphB;AeCI_bphD
+GB_GCA_002716545.1,C_Aromatics,C_Biphenyl_degradation,9,8,AeCI_bphA;AeCI_bphB;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+GB_GCA_002716545.1,C_Aromatics,C_Carbazole_degradation,1,1,AeCJ_carAa
+GB_GCA_002716545.1,C_Aromatics,C_Catechol_degradation,8,10,AeCKII_pcaF;AeCKII_pcaJ;AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+GB_GCA_002716545.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+GB_GCA_002716545.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galT
+GB_GCA_002716545.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+GB_GCA_002716545.1,C_Aromatics,C_Homoprotocatechuate_degradation,2,2,AeCT_hpcG;AeCT_hpcH
+GB_GCA_002716545.1,C_Aromatics,C_Naphthalene_degradation,9,7,AeCUIII_nahC;AeCUIII_nahD;AeCUIII_nahE;AeCUIII_nahF;AeCUII_ndoA_nahAB;AeCUII_ndoB_nahAC;AeCUI_doxA;AeCUI_doxB;AeCUI_doxG
+GB_GCA_002716545.1,C_Aromatics,C_Phenol_degradation,4,4,AeCX_dmpL;AeCX_dmpM;AeCX_dmpN;AeCX_dmpP
+GB_GCA_002716545.1,C_Aromatics,C_Protocatechuate_degradation,4,5,AeCZBIII_praB;AeCZBIII_praC;AeCZBII_pcaI;AeCZBII_pcaJ
+GB_GCA_002716545.1,C_Aromatics,C_Pyrene_degradation,1,1,AeCZC_pydB
+GB_GCA_002716545.1,C_Aromatics,C_Toluene_degradation,12,12,AeCZGII_pchF;AeCZGII_tmoA;AeCZGII_tmoB;AeCZGII_tmoC;AeCZGII_tmoD;AeCZGII_todF;AeCZGII_tomA1;AeCZGII_tomA3;AeCZGII_tomA4;AeCZGII_tomA5;AeCZGI_xylB;TOD_todC2
+GB_GCA_002716545.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+GB_GCA_002716545.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+GB_GCA_002716545.1,E_Plastics,E_PET,1,2,AeEMA_est
+GB_GCA_009693835.1,A_Alkanes,A_Subterminal_oxidation,1,4,AeAD_BVMO
+GB_GCA_009693835.1,A_Alkanes,A_Terminal/biterminal_oxidation,4,3,AeAE_CHMO;AeAE_CYP153;AeAE_CYP450;AeAE_chnB
+GB_GCA_009693835.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,1,1,AeCA_nagB
+GB_GCA_009693835.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaB
+GB_GCA_009693835.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_antB
+GB_GCA_009693835.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC1
+GB_GCA_009693835.1,C_Aromatics,C_Benzoate degradation,1,1,AeCHI_xylL
+GB_GCA_009693835.1,C_Aromatics,C_Benzoate_degradation,2,2,AeCHI_benB;AeCHI_benD
+GB_GCA_009693835.1,C_Aromatics,C_Biphenyl degradation,3,3,AeCI_bphAc;AeCI_bphC;AeCI_bphD
+GB_GCA_009693835.1,C_Aromatics,C_Biphenyl_degradation,9,7,AeCI_bphA2;AeCI_bphC;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+GB_GCA_009693835.1,C_Aromatics,C_Catechol_degradation,5,5,AeCKII_pcaF;AeCKI_xylE;AeCKI_xylF;AeCKI_xylJ;AeCKI_xylK
+GB_GCA_009693835.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+GB_GCA_009693835.1,C_Aromatics,C_Naphthalene_degradation,4,2,AeCUIII_nahC;AeCUI_doxE;AeCUI_doxG;AeCUI_nahB
+GB_GCA_009693835.1,C_Aromatics,C_Protocatechuate_degradation,2,2,AeCZBIII_praC;AeCZBIII_praD
+GB_GCA_009693835.1,C_Aromatics,C_Toluene_degradation,2,2,AeCZGII_todF;TOD_todC1
+GB_GCA_009693835.1,C_Aromatics,C_p-Cumate_degradation,3,3,AeCV_cmtAb;AeCV_cmtAc;AeCV_cmtB
+GB_GCA_009693835.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+GB_GCA_009693835.1,E_Plastics,E_PBAT,1,4,AeEGA_est
+GB_GCA_009693835.1,E_Plastics,E_PET,1,1,AeEMA_est
+GB_GCA_009693835.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+GB_GCA_009693835.1,E_Plastics,E_PLA,1,1,AeEP_est
+GB_GCA_023252275.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+GB_GCA_023252275.1,A_Alkanes,A_Terminal/biterminal_oxidation,4,4,AeAE_CHMO;AeAE_CYP153;AeAE_CYP450;AeAE_chnB
+GB_GCA_023252275.1,C_Aromatics,C_Anthranilate degradation,2,2,AeCFI_andAa;AeCFI_antB
+GB_GCA_023252275.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+GB_GCA_023252275.1,C_Aromatics,C_Benzoate_degradation,1,1,AeCHI_benB
+GB_GCA_023252275.1,C_Aromatics,C_Biphenyl degradation,6,6,AeCI_bphAa;AeCI_bphAb;AeCI_bphAc;AeCI_bphB;AeCI_bphC;AeCI_bphD
+GB_GCA_023252275.1,C_Aromatics,C_Biphenyl_degradation,11,9,AeCI_bphA;AeCI_bphA2;AeCI_bphB;AeCI_bphC;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+GB_GCA_023252275.1,C_Aromatics,C_Catechol_degradation,5,5,AeCKII_pcaF;AeCKI_xylF;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+GB_GCA_023252275.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+GB_GCA_023252275.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+GB_GCA_023252275.1,C_Aromatics,C_Naphthalene_degradation,2,1,AeCUIII_nahC;AeCUI_doxG
+GB_GCA_023252275.1,C_Aromatics,C_Toluene_degradation,2,2,AeCZGII_todF;TOD_todC2
+GB_GCA_023252275.1,C_Aromatics,C_p-Cumate_degradation,3,4,AeCV_cmtAb;AeCV_cmtAc;AeCV_cmtB
+GB_GCA_023252275.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+GB_GCA_023252275.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+GB_GCA_023252275.1,E_Plastics,E_PBAT,1,3,AeEGA_est
+GB_GCA_023252275.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+GB_GCA_023252275.1,E_Plastics,E_PLA,1,1,AeEP_est
+GB_GCA_036960605.1,A_Alkanes,A_Auxiliar_alkane_gene,1,1,AeAA_alkJ_adh
+GB_GCA_036960605.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+GB_GCA_036960605.1,A_Alkanes,A_Hydrocarbon_uptake,1,1,AeAC_alkN_mcp
+GB_GCA_036960605.1,A_Alkanes,A_Subterminal_oxidation,1,2,AeAD_BVMO
+GB_GCA_036960605.1,A_Alkanes,A_Terminal/biterminal_oxidation,4,6,AeAE_alkB;AeAE_almA;AeAE_rdx;AeAE_rdxR
+GB_GCA_036960605.1,C_Aromatics,C_Catechol_degradation,2,2,AeCKII_pcaF;AeCKI_xylG
+GB_GCA_036960605.1,C_Aromatics,C_Protocatechuate_degradation,1,1,AeCZBIII_praB
+GB_GCA_036960605.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+GB_GCA_036960605.1,D_Biosurfactants,D_Sophorolipids,1,1,AeDM_at
+GB_GCA_036960605.1,E_Plastics,E_PBAT,2,3,AeEGA_FB4_0780;AeEGA_est
+GB_GCA_036960605.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+GB_GCA_036960605.1,E_Plastics,E_PBSA,1,1,AeEIA_lipA
+GB_GCA_036960605.1,E_Plastics,E_PET,1,2,AeEMA_est
+GB_GCA_036960605.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+RS_GCF_000315075.1,A_Alkanes,A_Auxiliar_alkane_gene,1,1,AeAA_alkJ_adh
+RS_GCF_000315075.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_000315075.1,A_Alkanes,A_Terminal/biterminal_oxidation,2,1,AeAE_CYP153;AeAE_CYP450
+RS_GCF_000315075.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaC
+RS_GCF_000315075.1,C_Aromatics,C_Catechol_degradation,2,2,AeCKII_pcaJ;AeCKI_xylG
+RS_GCF_000315075.1,C_Aromatics,C_Gentisate_degradation,2,3,AeCRI_nagK;AeCRI_nagL
+RS_GCF_000315075.1,C_Aromatics,C_Homogentisate_degradation,1,1,AeCS_hmgA
+RS_GCF_000315075.1,C_Aromatics,C_Protocatechuate_degradation,3,3,AeCZBIII_praB;AeCZBII_pcaI;AeCZBII_pcaJ
+RS_GCF_000315075.1,D_Biosurfactants,D_Emulsan,2,2,AeDC_wzb;AeDC_wzc
+RS_GCF_000315075.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_000315075.1,D_Biosurfactants,D_Sophorolipids,1,1,AeDM_at
+RS_GCF_000315075.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_000315075.1,E_Plastics,E_PBAT,1,3,AeEGA_est
+RS_GCF_000315075.1,E_Plastics,E_PBSA,1,1,AeEIA_lipA
+RS_GCF_000315075.1,E_Plastics,E_PBSA/PCL/PES/PHA/PHBV/PLA,1,1,AeEIB_ABO_2449
+RS_GCF_000315075.1,E_Plastics,E_PEG,1,1,AeEL_pegA
+RS_GCF_000315075.1,E_Plastics,E_PET,1,2,AeEMA_est
+RS_GCF_000315075.1,E_Plastics,E_PHA/PHB,1,1,AeENB_phaZ
+RS_GCF_000315075.1,E_Plastics,E_PHB,1,1,AeEO_ALC24_4107
+RS_GCF_000315075.1,E_Plastics,E_PLA,1,1,AeEP_est
+RS_GCF_000384415.1,A_Alkanes,A_Hydrocarbon_uptake,1,1,AeAC_blc
+RS_GCF_000384415.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,2,2,AeCA_nagAc;AeCA_nagB
+RS_GCF_000384415.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_andAc
+RS_GCF_000384415.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+RS_GCF_000384415.1,C_Aromatics,C_Benzoate degradation,3,3,AeCHI_benA;AeCHI_xylL;AeCHI_xylY
+RS_GCF_000384415.1,C_Aromatics,C_Benzoate_degradation,1,1,AeCHI_benD
+RS_GCF_000384415.1,C_Aromatics,C_Biphenyl degradation,3,3,AeCI_bphAa;AeCI_bphAb;AeCI_bphD
+RS_GCF_000384415.1,C_Aromatics,C_Biphenyl_degradation,8,7,AeCI_bphA;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_000384415.1,C_Aromatics,C_Carbazole_degradation,3,4,AeCJ_carAa;AeCJ_carAc;AeCJ_carC
+RS_GCF_000384415.1,C_Aromatics,C_Catechol_degradation,8,10,AeCKII_pcaF;AeCKII_pcaJ;AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_000384415.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+RS_GCF_000384415.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galT
+RS_GCF_000384415.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+RS_GCF_000384415.1,C_Aromatics,C_Homoprotocatechuate_degradation,2,2,AeCT_hpcG;AeCT_hpcH
+RS_GCF_000384415.1,C_Aromatics,C_Naphthalene_degradation,11,8,AeCUIII_nahC;AeCUIII_nahD;AeCUIII_nahE;AeCUIII_nahF;AeCUII_ndoA_nahAB;AeCUII_ndoB_nahAC;AeCUI_doxA;AeCUI_doxB;AeCUI_doxE;AeCUI_doxG;AeCUI_nahB
+RS_GCF_000384415.1,C_Aromatics,C_Protocatechuate_degradation,4,5,AeCZBIII_praB;AeCZBIII_praC;AeCZBII_pcaI;AeCZBII_pcaJ
+RS_GCF_000384415.1,C_Aromatics,C_Pyrene_degradation,1,1,AeCZC_pydB
+RS_GCF_000384415.1,C_Aromatics,C_Toluene_degradation,5,6,AeCZGII_pchF;AeCZGII_todF;AeCZGI_xylB;AeCZGI_xylM;TOD_todC2
+RS_GCF_000384415.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_000384415.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_000384415.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+RS_GCF_000384415.1,E_Plastics,E_PET,1,2,AeEMA_est
+RS_GCF_000410875.1,A_Alkanes,A_Auxiliar_alkane_gene,3,3,AeAA_alkH_ald;AeAA_alkJ_adh;AeAA_alkS
+RS_GCF_000410875.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_000410875.1,A_Alkanes,A_Hydrocarbon_uptake,3,4,AeAC_alkL;AeAC_alkN_mcp;AeAC_blc
+RS_GCF_000410875.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_000410875.1,A_Alkanes,A_Terminal/biterminal_oxidation,5,10,AeAE_alkB;AeAE_almA;AeAE_chnE;AeAE_rdx;AeAE_rdxR
+RS_GCF_000410875.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaC
+RS_GCF_000410875.1,C_Aromatics,C_Biphenyl_degradation,5,2,AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_000410875.1,C_Aromatics,C_Catechol_degradation,7,7,AeCKII_pcaF;AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_000410875.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galP
+RS_GCF_000410875.1,C_Aromatics,C_Homoprotocatechuate_degradation,1,1,AeCT_hpcC
+RS_GCF_000410875.1,C_Aromatics,C_Phenol_degradation,6,6,AeCX_dmpK;AeCX_dmpL;AeCX_dmpM;AeCX_dmpN;AeCX_dmpO;AeCX_dmpP
+RS_GCF_000410875.1,C_Aromatics,C_Protocatechuate_degradation,2,2,AeCZBIII_praB;AeCZBIII_praC
+RS_GCF_000410875.1,C_Aromatics,C_Toluene_degradation,4,4,AeCZGII_todF;AeCZGII_tomA1;AeCZGII_tomA3;AeCZGII_tomA5
+RS_GCF_000410875.1,C_Aromatics,C_p-Cumate_degradation,1,1,AeCV_cmtB
+RS_GCF_000410875.1,D_Biosurfactants,D_Emulsan,2,2,AeDC_wzb;AeDC_wzc
+RS_GCF_000410875.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_000410875.1,D_Biosurfactants,D_Rhamnolipids,1,2,AeDK_rhlA
+RS_GCF_000410875.1,E_Plastics,E_Nylon,1,1,AeED_NFA_28320
+RS_GCF_000410875.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_000410875.1,E_Plastics,E_PBAT,1,3,AeEGA_est
+RS_GCF_000410875.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+RS_GCF_000410875.1,E_Plastics,E_PBSA,1,1,AeEIA_lipA
+RS_GCF_000410875.1,E_Plastics,E_PBSA/PCL/PLA,1,1,AeEIC_est
+RS_GCF_000410875.1,E_Plastics,E_PEG,2,2,AeEL_pegA;AeEL_pegC
+RS_GCF_000410875.1,E_Plastics,E_PET,3,4,AeEMA_cut;AeEMA_est;AeEMA_lip
+RS_GCF_000410875.1,E_Plastics,E_PET/PU,1,1,AeEMC_peth
+RS_GCF_000410875.1,E_Plastics,E_PHA/PHB,1,1,AeENB_AvCA6_03910
+RS_GCF_000410875.1,E_Plastics,E_PLA,1,2,AeEP_est
+RS_GCF_000711245.1,A_Alkanes,A_Auxiliar_alkane_gene,2,2,AeAA_alkH_ald;AeAA_alkJ_adh
+RS_GCF_000711245.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_000711245.1,A_Alkanes,A_Subterminal_oxidation,1,3,AeAD_BVMO
+RS_GCF_000711245.1,A_Alkanes,A_Terminal/biterminal_oxidation,6,7,AeAE_CYP153;AeAE_CYP450;AeAE_alkB;AeAE_almA;AeAE_chnE;AeAE_rdx
+RS_GCF_000711245.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,1,1,AeCA_nagAc
+RS_GCF_000711245.1,C_Aromatics,C_Anthranilate degradation,2,2,AeCFI_andAa;AeCFI_antB
+RS_GCF_000711245.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+RS_GCF_000711245.1,C_Aromatics,C_Benzoate degradation,2,2,AeCHI_benA;AeCHI_xylL
+RS_GCF_000711245.1,C_Aromatics,C_Benzoate_degradation,2,2,AeCHI_benB;AeCHI_benD
+RS_GCF_000711245.1,C_Aromatics,C_Biphenyl degradation,6,7,AeCI_bphAa;AeCI_bphAb;AeCI_bphAc;AeCI_bphB;AeCI_bphC;AeCI_bphD
+RS_GCF_000711245.1,C_Aromatics,C_Biphenyl_degradation,11,16,AeCI_bphA;AeCI_bphB;AeCI_bphC;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphG;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_000711245.1,C_Aromatics,C_Catechol_degradation,9,16,AeCKII_pcaF;AeCKII_pcaJ;AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylH;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_000711245.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+RS_GCF_000711245.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galT
+RS_GCF_000711245.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+RS_GCF_000711245.1,C_Aromatics,C_Homoprotocatechuate_degradation,2,2,AeCT_hpcG;AeCT_hpcH
+RS_GCF_000711245.1,C_Aromatics,C_Naphthalene_degradation,8,5,AeCUIII_nahC;AeCUIII_nahD;AeCUIII_nahE;AeCUII_ndoA_nahAB;AeCUII_ndoB_nahAC;AeCUI_doxA;AeCUI_doxB;AeCUI_doxG
+RS_GCF_000711245.1,C_Aromatics,C_Phenol_degradation,4,4,AeCX_dmpK;AeCX_dmpL;AeCX_dmpN;AeCX_dmpP
+RS_GCF_000711245.1,C_Aromatics,C_Protocatechuate_degradation,4,6,AeCZBIII_praB;AeCZBIII_praC;AeCZBII_pcaI;AeCZBII_pcaJ
+RS_GCF_000711245.1,C_Aromatics,C_Pyrene_degradation,1,1,AeCZC_pydB
+RS_GCF_000711245.1,C_Aromatics,C_Toluene_degradation,10,11,AeCZGII_pchF;AeCZGII_todF;AeCZGII_tomA1;AeCZGII_tomA2;AeCZGII_tomA3;AeCZGII_tomA4;AeCZGII_tomA5;AeCZGI_xylB;AeCZGI_xylM;TOD_todC2
+RS_GCF_000711245.1,C_Aromatics,C_p-Cumate_degradation,4,4,AeCV_cmtAb;AeCV_cmtAc;AeCV_cmtAd;AeCV_cmtB
+RS_GCF_000711245.1,D_Biosurfactants,D_Emulsan,1,1,AeDC_wzb
+RS_GCF_000711245.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_000711245.1,E_Plastics,E_PBAT,1,3,AeEGA_est
+RS_GCF_000711245.1,E_Plastics,E_PEG,1,2,AeEL_pegC
+RS_GCF_000711245.1,E_Plastics,E_PET,1,2,AeEMA_est
+RS_GCF_001586275.1,A_Alkanes,A_Auxiliar_alkane_gene,1,1,AeAA_alkH_ald
+RS_GCF_001586275.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_001586275.1,A_Alkanes,A_Terminal/biterminal_oxidation,2,3,AeAE_almA;AeAE_chnE
+RS_GCF_001586275.1,B_Alkenes,B_2-methylpropene degradation,1,2,AeBA_mpdC
+RS_GCF_001586275.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_andAa
+RS_GCF_001586275.1,C_Aromatics,C_Carbazole_degradation,1,1,AeCJ_carAc
+RS_GCF_001586275.1,C_Aromatics,C_Catechol_degradation,1,1,AeCKII_pcaJ
+RS_GCF_001586275.1,C_Aromatics,C_Gallate_degradation,2,2,AeCQ_galC;AeCQ_galD
+RS_GCF_001586275.1,C_Aromatics,C_Gentisate_degradation,2,2,AeCRI_nagK;AeCRI_nagL
+RS_GCF_001586275.1,C_Aromatics,C_Protocatechuate_degradation,9,8,AeCZBII_pcaI;AeCZBII_pcaJ;AeCZBI_ligA;AeCZBI_ligB;AeCZBI_ligC;AeCZBI_proA;AeCZBI_proD;AeCZBI_proH;AeCZBI_proL
+RS_GCF_001586275.1,C_Aromatics,C_Toluene_degradation,2,2,AeCZGII_pchF;AeCZGII_pobA
+RS_GCF_001586275.1,C_Aromatics,C_p-Cumate_degradation,1,1,AeCV_cmtB
+RS_GCF_001586275.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_001586275.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_001586275.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+RS_GCF_001586275.1,E_Plastics,E_PBSA/PCL/PES/PHA/PHBV/PLA,1,1,AeEIB_ABO_2449
+RS_GCF_001586275.1,E_Plastics,E_PEG,2,4,AeEL_pegA;AeEL_pegC
+RS_GCF_001586275.1,E_Plastics,E_PET,1,1,AeEMA_est
+RS_GCF_001586275.1,E_Plastics,E_PHA/PHB,1,1,AeENB_phaZc
+RS_GCF_001697225.1,A_Alkanes,A_Auxiliar_alkane_gene,1,1,AeAA_alkH_ald
+RS_GCF_001697225.1,A_Alkanes,A_Subterminal_oxidation,1,2,AeAD_BVMO
+RS_GCF_001697225.1,A_Alkanes,A_Terminal/biterminal_oxidation,2,1,AeAE_CYP153;AeAE_CYP450
+RS_GCF_001697225.1,B_Alkenes,B_2-methylpropene degradation,1,1,AeBA_mpdC
+RS_GCF_001697225.1,B_Alkenes,B_Propene degradation,2,1,AeBD_xecD;AeBD_xecE1
+RS_GCF_001697225.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,1,1,AeCA_nagAc
+RS_GCF_001697225.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaB
+RS_GCF_001697225.1,C_Aromatics,C_Anthranilate degradation,3,4,AeCFI_andAc;AeCFI_andAd;AeCFI_antB
+RS_GCF_001697225.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+RS_GCF_001697225.1,C_Aromatics,C_Benzoate degradation,5,6,AeCHI_benA;AeCHI_benB;AeCHI_xylL;AeCHI_xylX;AeCHI_xylY
+RS_GCF_001697225.1,C_Aromatics,C_Benzoate_degradation,3,6,AeCHI_benA;AeCHI_benB;AeCHI_benD
+RS_GCF_001697225.1,C_Aromatics,C_Biphenyl degradation,4,4,AeCI_bphAa;AeCI_bphAb;AeCI_bphB;AeCI_bphD
+RS_GCF_001697225.1,C_Aromatics,C_Biphenyl_degradation,11,8,AeCI_bphA;AeCI_bphA2;AeCI_bphB;AeCI_bphC;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_001697225.1,C_Aromatics,C_Carbazole_degradation,2,2,AeCJ_carAa;AeCJ_carC
+RS_GCF_001697225.1,C_Aromatics,C_Catechol_degradation,6,6,AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_001697225.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+RS_GCF_001697225.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galT
+RS_GCF_001697225.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+RS_GCF_001697225.1,C_Aromatics,C_Homoprotocatechuate_degradation,3,3,AeCT_hpcC;AeCT_hpcG;AeCT_hpcH
+RS_GCF_001697225.1,C_Aromatics,C_Naphthalene_degradation,8,6,AeCUIII_nahC;AeCUIII_nahD;AeCUIII_nahE;AeCUII_ndoA_nahAB;AeCUII_ndoB_nahAC;AeCUI_doxA;AeCUI_doxB;AeCUI_doxG
+RS_GCF_001697225.1,C_Aromatics,C_Phenanthrene_degradation,1,1,AeCW_phdK
+RS_GCF_001697225.1,C_Aromatics,C_Protocatechuate_degradation,2,2,AeCZBIII_praB;AeCZBIII_praC
+RS_GCF_001697225.1,C_Aromatics,C_Pyrene_degradation,1,1,AeCZC_pydB
+RS_GCF_001697225.1,C_Aromatics,C_Terephthalate_degradation,1,1,AeCZF_tphA2I
+RS_GCF_001697225.1,C_Aromatics,C_Toluene_degradation,5,5,AeCZGII_pchF;AeCZGII_todF;AeCZGI_xylB;AeCZGI_xylM;TOD_todC2
+RS_GCF_001697225.1,C_Aromatics,C_p-Cumate_degradation,3,3,AeCV_cmtAb;AeCV_cmtAc;AeCV_cmtB
+RS_GCF_001697225.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_001697225.1,E_Plastics,E_PBAT,1,1,AeEGA_est
+RS_GCF_001697225.1,E_Plastics,E_PET,1,1,AeEMA_est
+RS_GCF_001697225.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+RS_GCF_002197985.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_002197985.1,A_Alkanes,A_Hydrocarbon_uptake,2,2,AeAC_alkN_mcp;AeAC_blc
+RS_GCF_002197985.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_002197985.1,A_Alkanes,A_Terminal/biterminal_oxidation,4,5,AeAE_alkB;AeAE_almA;AeAE_rdx;AeAE_rdxR
+RS_GCF_002197985.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaC
+RS_GCF_002197985.1,C_Aromatics,C_Biphenyl_degradation,5,4,AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_002197985.1,C_Aromatics,C_Catechol_degradation,9,10,AeCKII_pcaC;AeCKII_pcaF;AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylH;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_002197985.1,C_Aromatics,C_Gallate_degradation,1,1,AeCQ_galP
+RS_GCF_002197985.1,C_Aromatics,C_Phenol_degradation,6,6,AeCX_dmpK;AeCX_dmpL;AeCX_dmpM;AeCX_dmpN;AeCX_dmpO;AeCX_dmpP
+RS_GCF_002197985.1,C_Aromatics,C_Protocatechuate_degradation,1,1,AeCZBIII_praB
+RS_GCF_002197985.1,C_Aromatics,C_Toluene_degradation,4,4,AeCZGII_todF;AeCZGII_tomA1;AeCZGII_tomA3;AeCZGII_tomA5
+RS_GCF_002197985.1,C_Aromatics,C_p-Cumate_degradation,1,1,AeCV_cmtB
+RS_GCF_002197985.1,D_Biosurfactants,D_Emulsan,2,2,AeDC_wzb;AeDC_wzc
+RS_GCF_002197985.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_002197985.1,D_Biosurfactants,D_Rhamnolipids,1,2,AeDK_rhlA
+RS_GCF_002197985.1,E_Plastics,E_PBAT,1,3,AeEGA_est
+RS_GCF_002197985.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+RS_GCF_002197985.1,E_Plastics,E_PBSA,1,1,AeEIA_lipA
+RS_GCF_002197985.1,E_Plastics,E_PBSA/PCL/PLA,1,1,AeEIC_est
+RS_GCF_002197985.1,E_Plastics,E_PEG,1,1,AeEL_pegC
+RS_GCF_002197985.1,E_Plastics,E_PET,3,4,AeEMA_cut;AeEMA_est;AeEMA_lip
+RS_GCF_002197985.1,E_Plastics,E_PET/PU,1,1,AeEMC_peth
+RS_GCF_002197985.1,E_Plastics,E_PLA,1,2,AeEP_est
+RS_GCF_013371215.1,A_Alkanes,A_Auxiliar_alkane_gene,2,2,AeAA_alkH_ald;AeAA_alkJ_adh
+RS_GCF_013371215.1,A_Alkanes,A_Hydrocarbon_uptake,1,1,AeAC_alkL
+RS_GCF_013371215.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_013371215.1,A_Alkanes,A_Terminal/biterminal_oxidation,7,7,AeAE_CYP153;AeAE_CYP450;AeAE_alkB;AeAE_almA;AeAE_chnE;AeAE_rdx;AeAE_rdxR
+RS_GCF_013371215.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_andAa
+RS_GCF_013371215.1,C_Aromatics,C_Biphenyl_degradation,5,2,AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_013371215.1,C_Aromatics,C_Carbazole_degradation,1,1,AeCJ_carAc
+RS_GCF_013371215.1,C_Aromatics,C_Catechol_degradation,3,3,AeCKII_pcaJ;AeCKI_xylF;AeCKI_xylK
+RS_GCF_013371215.1,C_Aromatics,C_Gallate_degradation,2,2,AeCQ_galC;AeCQ_galD
+RS_GCF_013371215.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagL
+RS_GCF_013371215.1,C_Aromatics,C_Protocatechuate_degradation,9,8,AeCZBII_pcaI;AeCZBII_pcaJ;AeCZBI_ligA;AeCZBI_ligB;AeCZBI_ligC;AeCZBI_proA;AeCZBI_proD;AeCZBI_proH;AeCZBI_proL
+RS_GCF_013371215.1,C_Aromatics,C_Toluene_degradation,3,3,AeCZGII_pobA;AeCZGII_todD;AeCZGII_todF
+RS_GCF_013371215.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_013371215.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_013371215.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+RS_GCF_013371215.1,E_Plastics,E_PBSA/PCL/PES/PHA/PHBV/PLA,1,1,AeEIB_ABO_2449
+RS_GCF_013371215.1,E_Plastics,E_PEG,1,1,AeEL_pegA
+RS_GCF_013371215.1,E_Plastics,E_PET,1,1,AeEMA_est
+RS_GCF_013371215.1,E_Plastics,E_PHA/PHB,1,1,AeENB_phaZc
+RS_GCF_014359565.1,A_Alkanes,A_Auxiliar_alkane_gene,1,1,AeAA_alkH_ald
+RS_GCF_014359565.1,A_Alkanes,A_Subterminal_oxidation,1,2,AeAD_BVMO
+RS_GCF_014359565.1,A_Alkanes,A_Terminal/biterminal_oxidation,2,1,AeAE_CYP153;AeAE_CYP450
+RS_GCF_014359565.1,B_Alkenes,B_Propene degradation,2,1,AeBD_xecD;AeBD_xecE1
+RS_GCF_014359565.1,C_Aromatics,C_1-Methylnaphthalene/2-Methylnaphthalene_degradation,1,1,AeCA_nagAc
+RS_GCF_014359565.1,C_Aromatics,C_4-Hydroxyphenylacetate_degradation,1,1,AeCD_hpaB
+RS_GCF_014359565.1,C_Aromatics,C_Anthranilate degradation,2,2,AeCFI_andAd;AeCFI_antB
+RS_GCF_014359565.1,C_Aromatics,C_Benzene degradation,1,1,AeCG_bedC2
+RS_GCF_014359565.1,C_Aromatics,C_Benzoate degradation,5,6,AeCHI_benA;AeCHI_benB;AeCHI_xylL;AeCHI_xylX;AeCHI_xylY
+RS_GCF_014359565.1,C_Aromatics,C_Benzoate_degradation,3,4,AeCHI_benA;AeCHI_benB;AeCHI_benD
+RS_GCF_014359565.1,C_Aromatics,C_Biphenyl degradation,4,4,AeCI_bphAa;AeCI_bphAb;AeCI_bphB;AeCI_bphD
+RS_GCF_014359565.1,C_Aromatics,C_Biphenyl_degradation,10,7,AeCI_bphA;AeCI_bphB;AeCI_bphC;AeCI_bphD;AeCI_bphE;AeCI_bphF;AeCI_bphI;AeCI_bphJ;AeCI_bphX2;AeCI_bphX3
+RS_GCF_014359565.1,C_Aromatics,C_Catechol_degradation,6,6,AeCKI_xylE;AeCKI_xylF;AeCKI_xylG;AeCKI_xylI;AeCKI_xylJ;AeCKI_xylK
+RS_GCF_014359565.1,C_Aromatics,C_Chlorobenzene_degradation,1,1,AeCL_tcbAb
+RS_GCF_014359565.1,C_Aromatics,C_Gentisate_degradation,1,1,AeCRI_nagK
+RS_GCF_014359565.1,C_Aromatics,C_Homoprotocatechuate_degradation,3,3,AeCT_hpcC;AeCT_hpcG;AeCT_hpcH
+RS_GCF_014359565.1,C_Aromatics,C_Naphthalene_degradation,8,6,AeCUIII_nahC;AeCUIII_nahD;AeCUIII_nahE;AeCUII_ndoA_nahAB;AeCUII_ndoB_nahAC;AeCUI_doxA;AeCUI_doxB;AeCUI_doxG
+RS_GCF_014359565.1,C_Aromatics,C_Phenanthrene_degradation,1,1,AeCW_phdK
+RS_GCF_014359565.1,C_Aromatics,C_Protocatechuate_degradation,2,2,AeCZBIII_praB;AeCZBIII_praC
+RS_GCF_014359565.1,C_Aromatics,C_Pyrene_degradation,1,1,AeCZC_pydB
+RS_GCF_014359565.1,C_Aromatics,C_Terephthalate_degradation,1,1,AeCZF_tphA2I
+RS_GCF_014359565.1,C_Aromatics,C_Toluene_degradation,5,5,AeCZGII_pchF;AeCZGII_todF;AeCZGI_xylB;AeCZGI_xylM;TOD_todC2
+RS_GCF_014359565.1,C_Aromatics,C_p-Cumate_degradation,3,3,AeCV_cmtAb;AeCV_cmtAc;AeCV_cmtB
+RS_GCF_014359565.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_014359565.1,E_Plastics,E_PBAT,1,1,AeEGA_est
+RS_GCF_014359565.1,E_Plastics,E_PET,1,1,AeEMA_est
+RS_GCF_014359565.1,E_Plastics,E_PHA/PHB,2,1,AeENB_phaZ1;AeENB_phaZ5
+RS_GCF_018861065.1,A_Alkanes,A_Auxiliar_alkane_gene,2,2,AeAA_alkH_ald;AeAA_alkJ_adh
+RS_GCF_018861065.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_018861065.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_018861065.1,A_Alkanes,A_Terminal/biterminal_oxidation,2,2,AeAE_almA;AeAE_rdx
+RS_GCF_018861065.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_andAa
+RS_GCF_018861065.1,C_Aromatics,C_Catechol_degradation,2,2,AeCKII_pcaC;AeCKII_pcaJ
+RS_GCF_018861065.1,C_Aromatics,C_Gallate_degradation,2,2,AeCQ_galC;AeCQ_galD
+RS_GCF_018861065.1,C_Aromatics,C_Gentisate_degradation,2,2,AeCRI_nagK;AeCRI_nagL
+RS_GCF_018861065.1,C_Aromatics,C_Homogentisate_degradation,1,1,AeCS_hmgA
+RS_GCF_018861065.1,C_Aromatics,C_Homoprotocatechuate_degradation,1,1,AeCT_hpcC
+RS_GCF_018861065.1,C_Aromatics,C_Protocatechuate_degradation,9,8,AeCZBII_pcaI;AeCZBII_pcaJ;AeCZBI_ligA;AeCZBI_ligB;AeCZBI_ligC;AeCZBI_proA;AeCZBI_proD;AeCZBI_proH;AeCZBI_proL
+RS_GCF_018861065.1,C_Aromatics,C_Toluene_degradation,1,1,AeCZGI_xylB
+RS_GCF_018861065.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_018861065.1,D_Biosurfactants,D_Sophorolipids,1,1,AeDM_at
+RS_GCF_018861065.1,E_Plastics,E_P3HV/PHA/PHBV,1,1,AeEFB_hbd
+RS_GCF_018861065.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+RS_GCF_018861065.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+RS_GCF_018861065.1,E_Plastics,E_PBSA/PCL/PES/PHA/PHBV/PLA,1,1,AeEIB_ABO_2449
+RS_GCF_018861065.1,E_Plastics,E_PET,1,2,AeEMA_est
+RS_GCF_018861065.1,E_Plastics,E_PLA,1,1,AeEP_est
+RS_GCF_020667895.1,A_Alkanes,A_Auxiliar_alkane_gene,2,2,AeAA_alkH_ald;AeAA_alkJ_adh
+RS_GCF_020667895.1,A_Alkanes,A_Finnerty_pathway,2,2,AeAB_ahpC;AeAB_ahpF
+RS_GCF_020667895.1,A_Alkanes,A_Hydrocarbon_uptake,2,2,AeAC_alkN_mcp;AeAC_blc
+RS_GCF_020667895.1,A_Alkanes,A_Subterminal_oxidation,1,1,AeAD_BVMO
+RS_GCF_020667895.1,A_Alkanes,A_Terminal/biterminal_oxidation,5,7,AeAE_CYP450;AeAE_alkB;AeAE_almA;AeAE_rdx;AeAE_rdxR
+RS_GCF_020667895.1,C_Aromatics,C_Anthranilate degradation,1,1,AeCFI_andAa
+RS_GCF_020667895.1,D_Biosurfactants,D_Emulsan,2,2,AeDC_wzb;AeDC_wzc
+RS_GCF_020667895.1,D_Biosurfactants,D_Iturin,1,1,AeDF_ituD
+RS_GCF_020667895.1,E_Plastics,E_PBAT,1,2,AeEGA_est
+RS_GCF_020667895.1,E_Plastics,E_PBS/PBSA/PCL/PES/PHA/PLA,1,1,AeEHE_plaM9
+RS_GCF_020667895.1,E_Plastics,E_PBSA,1,2,AeEIA_lipA
+RS_GCF_020667895.1,E_Plastics,E_PBSA/PCL/PES/PHA/PHBV/PLA,1,1,AeEIB_ABO_2449
+RS_GCF_020667895.1,E_Plastics,E_PBSA/PLA,1,1,AeEID_estC
+RS_GCF_020667895.1,E_Plastics,E_PET,1,1,AeEMA_est

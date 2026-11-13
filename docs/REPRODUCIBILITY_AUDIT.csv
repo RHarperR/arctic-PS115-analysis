@@ -1,0 +1,31 @@
+step,script,kind,verification,limitation
+01,analysis/01_process_reads.sh,external_wrapper,not_run,External pipeline-denoise.sh implementation and FASTQ required; merging/taxonomy/base-tree upstream incomplete
+02,analysis/02_export_asv_inputs.sh,export_from_external_artifacts,not_run,Exports existing QZA; does not generate taxonomy or base tree
+03,analysis/03_prepare_asv_data.R,computed_from_tables,attempted_R_abnormal_exit,"Output written in isolated copy, process returned 3221225477; full object equality not established"
+04,analysis/04_plot_figure1a.py,computed_plot,not_run,Requires external IBCAO grid
+05,analysis/05_plot_figure1b.py,computed_plot,clean_output_rebuild_passed,Previous PDF/PNG removed before execution
+06,analysis/06_analyze_original_sediments.R,statistical_computation,not_run,Code present; current R exit failure prevents claiming verified run
+07,analysis/07_plot_figure_s1.R,computed_plot,not_run,Reads generated sediment ordination tables
+08,analysis/08_plot_figure2.R,computed_composition_and_plot,not_run,Requires saved reference-matching TSV with no current generator
+09,analysis/09_summarize_figure2.py,computed_summary_statistics,not_run,Reads output of step09
+10,analysis/10_prepare_microcosms.R,computed_rarefaction,not_run,"Code present, not fully tested in this audit"
+11,analysis/11_analyze_microcosms.R,statistical_computation,not_run,Models and permutations implemented; no full rerun in audit
+12,analysis/12_export_microcosm_ordination.R,computed_ordination,not_run,Weighted UniFrac/PCoA implemented; no full rerun in audit
+13,analysis/13_prepare_co2.R,statistics_from_experimental_summary,numeric_match_R_abnormal_exit,Means and tests match numerically; Source description encoding differs; no bottle-level measurements
+14,analysis/14_plot_figure3.py,computed_plot,not_run,"Reads model coefficient and dbRDA tables, not literal P values"
+15,analysis/15_differential_abundance.R,statistical_computation,not_run,Reads frozen plain counts and metadata; model not refitted in this audit; DESeq2 uses fixed size factors
+16,analysis/16_dream_oil_response.R,statistical_computation,not_run,Reads frozen plain counts and metadata; model not refitted in this audit; DESeq2 uses fixed size factors
+17,analysis/17_select_focal_asvs.py,computed_selection,clean_output_rebuild_passed,Plain-table input; old nodes/pairs removed; normal process exit and numerical match verified
+18,analysis/18_prepare_sparcc.R,computed_server_input,not_run,Exports raw counts in stored ASV ranking
+19,analysis/19_sparcc_server.R,server_statistical_computation,not_run,Linux multicore custom SparCC; archived full result used downstream
+20,analysis/20_analyze_networks.R,statistical_computation,clean_output_rebuild_passed,Plain-table input; old nodes/pairs removed; normal process exit and numerical match verified
+21,analysis/21_plot_networks.py,computed_plot,not_run,"Saved pair table is input, no literal correlation matrix"
+22,analysis/22_build_reference_tree.py,tree_from_saved_alignment,alignment_check_only,FastTree generator exists; sequence selection/unaligned input incomplete
+23,analysis/23_prepare_reference_proteins.py,bundled_reference_preparation,bundled_preparation_verified,Default uses 16 bundled original proteins; external GTDB/Prodigal branch optional
+24,analysis/24_run_proteinortho.py,external_sequence_comparison,not_run,Bundled proteins and HADEG database default inputs; Proteinortho tool still required; full comparison not rerun
+25,analysis/25_summarize_hits.py,computed_annotation,clean_output_rebuild_passed,Rebuilt from saved orthogroup TSV
+26,analysis/26_integrate_reference_functions.py,computed_classification,clean_output_rebuild_passed,Rebuilt without old reference_annotations.csv; independent curated reference list
+27,analysis/27_audit_bph_tod_components.py,computed_evidence_audit,clean_output_rebuild_passed,Rebuilt from saved gene hits and direct comparison inputs
+28,analysis/28_export_hadeg_results.py,computed_result_export,clean_output_rebuild_passed,All result CSVs compared with original
+29,analysis/29_summarize_genomespot.py,prediction_and_summary,16_predictions_rerun_and_summaries_passed,"GenomeSPOT 1.0.1 with HADEG proteins; input paths, versions, commands and logs saved; previous results compared"
+30,analysis/30_plot_figure4.py,computed_plot,clean_output_rebuild_passed,Previous PDF/PNG removed before execution

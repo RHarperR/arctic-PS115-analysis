@@ -1,0 +1,11 @@
+target	value	error	units	is_novel	warning
+oxygen	tolerant	0.9796101381896385	probability	False	None
+ph_max	9.626962300990707	1.1521925061391423	pH	False	None
+ph_min	5.745857859578872	0.8956105531149005	pH	False	None
+ph_optimum	7.6959459608658864	0.8841852865719558	pH	False	None
+salinity_max	7.621257595044696	4.511709059179167	% w/v NaCl	False	None
+salinity_min	1.1426514291751915	1.4112388436832302	% w/v NaCl	False	None
+salinity_optimum	3.2470422581580674	2.594542903594221	% w/v NaCl	False	None
+temperature_max	31.738422522288012	6.183231817085201	C	False	None
+temperature_min	6.338409866749407	6.216158374622713	C	False	None
+temperature_optimum	23.41813699625392	6.2838975174546805	C	False	None

@@ -1,0 +1,8 @@
+Metric,Group_variable,Level,Mean_distance,N
+weighted_UniFrac,Substrate,control,0.0260149769569639,39
+weighted_UniFrac,Substrate,light_oil,0.0177069135646159,77
+weighted_UniFrac,Substrate,heavy_oil,0.0163888476478397,27
+weighted_UniFrac,Nutrient_amendment,unamended,0.0247911513127036,45
+weighted_UniFrac,Nutrient_amendment,amended,0.0214328354928899,98
+weighted_UniFrac,Pressure_status,ambient,0.0247419437409874,114
+weighted_UniFrac,Pressure_status,pressurized,0.0133625376929008,29

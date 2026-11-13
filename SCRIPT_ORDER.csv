@@ -1,0 +1,31 @@
+step,module,script,purpose,inputs,outputs
+01,data,analysis/01_process_reads.sh,reads质控,FASTQ、manifest,QIIME2产物
+02,data,analysis/02_export_asv_inputs.sh,导出ASV输入,QIIME2产物、metadata,analysis/input/
+03,data,analysis/03_prepare_asv_data.R,过滤ASV与样本,analysis/input/,analysis/filtered_asv_data.RData
+04,sediment,analysis/04_plot_figure1a.py,采样地图,metadata、IBCAO,figures/fig1_a
+05,sediment,analysis/05_plot_figure1b.py,地球化学图,reference_inputs/geochemistry/,figures/fig1_b
+06,sediment,analysis/06_analyze_original_sediments.R,沉积物多样性与dbRDA,过滤ASV、沉积物metadata,analysis/sediment_diversity/rarefaction_6000_main/
+07,sediment,analysis/07_plot_figure_s1.R,Fig.S1,analysis/sediment_diversity/rarefaction_6000_main/,figures/fig_s1
+08,sediment,analysis/08_plot_figure2.R,Fig.2,沉积物结果、参考匹配表,analysis/sediment_composition/数据与figures/fig2
+09,sediment,analysis/09_summarize_figure2.py,群落组成汇总,analysis/sediment_composition/,同输入目录汇总表
+10,microcosm,analysis/10_prepare_microcosms.R,培养稀释与alpha数据,过滤ASV对象,analysis/microcosm_results/
+11,microcosm,analysis/11_analyze_microcosms.R,alpha混合模型、dbRDA与PCoA轴模型,稀释培养对象,analysis/microcosm_results/
+12,microcosm,analysis/12_export_microcosm_ordination.R,培养PCoA坐标,稀释培养对象、alpha数据,analysis/microcosm_results/ordination/
+13,co2,analysis/13_prepare_co2.R,CO₂统计,analysis/input/co2_summary.xlsx,analysis/co2_results/
+14,microcosm,analysis/14_plot_figure3.py,Fig.3,培养统计、PCoA、CO₂结果,figures/fig3
+15,oil_response,analysis/15_differential_abundance.R,DESeq2辅助模型,analysis/input/microcosm_counts.tsv及microcosm_metadata.tsv,analysis/differential_abundance/
+16,oil_response,analysis/16_dream_oil_response.R,CLR-dream模型,analysis/input/microcosm_counts.tsv及microcosm_metadata.tsv,analysis/oil_response/dream/
+17,oil_response,analysis/17_select_focal_asvs.py,dream与DESeq2候选及9 ASV交集,dream与DESeq2完整统计,analysis/oil_response/
+18,network,analysis/18_prepare_sparcc.R,SparCC输入与服务器计算,238 ASV计数、lib/sparcc_functions.R,analysis/focal_network/或服务器工作目录
+19,network,analysis/19_sparcc_server.R,SparCC输入与服务器计算,238 ASV计数、lib/sparcc_functions.R,analysis/focal_network/或服务器工作目录
+20,network,analysis/20_analyze_networks.R,9节点关联统计,计数、节点、238 ASV SparCC结果,analysis/focal_network/
+21,network,analysis/21_plot_networks.py,网络比较图,analysis/focal_network/,figures/network_comparison
+22,phylogeny,analysis/22_build_reference_tree.py,FastTree建树,25条修剪对齐,analysis/focal_phylogeny/
+23,functions,analysis/23_prepare_reference_proteins.py,准备16参考蛋白,GTDB r226代表蛋白库、2个原始基因组,16套蛋白与来源清单
+24,functions,analysis/24_run_proteinortho.py,参考蛋白同源检索,参考蛋白、HADEG数据库,--out-dir
+25,functions,analysis/25_summarize_hits.py,功能命中汇总,同源组与通路定义,--out-dir
+26,functions,analysis/26_integrate_reference_functions.py,16参考功能矩阵,HADEG基因命中、参考身份表,analysis/focal_phylogeny/reference_annotations.csv及分类证据
+27,functions,analysis/27_audit_bph_tod_components.py,联苯甲苯组分核查,同源组命中与直接比对,逐组分及水解酶位点证据
+28,functions,analysis/28_export_hadeg_results.py,HADEG全库及分类结果整理,基因命中与7类判定,summary/HADEG_RESULTS.md及统一结果表
+29,phenotypes,analysis/29_summarize_genomespot.py,GenomeSPOT汇总,16个原始预测与来源清单,analysis/genomespot/
+30,phylogeny,analysis/30_plot_figure4.py,Fig.4,9节点网络、树和参考注释,figures/fig4

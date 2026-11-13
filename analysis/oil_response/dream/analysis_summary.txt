@@ -1,0 +1,10 @@
+variancePartition::dream linear mixed model with random intercept for Station
+Samples: 143 | Stations: 11 | ASVs: 3254
+Model: ~ Oil + Nutrient + Pressure + (1 | Station)
+Expression: CLR log2(count + 1), geometric mean across all ASVs; useWeights = FALSE.
+No expression filter: all 3,254 ASVs tested.
+Positive hit: BH-adjusted P < 0.05 and logFC > 0, each contrast separately.
+Light positive hits (BH<0.05): 171
+Heavy positive hits (BH<0.05): 161
+Any-oil union (BH<0.05): 238
+Any-oil union (BH<1e-4): 5

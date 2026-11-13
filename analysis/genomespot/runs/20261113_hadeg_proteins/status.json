@@ -1,0 +1,306 @@
+[
+  {
+    "accession": "GCF_000384415.1",
+    "returncode": 0,
+    "seconds": 4.018,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_000384415.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000384415.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_000384415.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCA_002716545.1",
+    "returncode": 0,
+    "seconds": 4.304,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCA_002716545.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_002716545.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCA_002716545.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_000315075.1",
+    "returncode": 0,
+    "seconds": 6.648,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_000315075.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000315075.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_000315075.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_018861065.1",
+    "returncode": 0,
+    "seconds": 6.852,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_018861065.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_018861065.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_018861065.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCA_000967895.1",
+    "returncode": 0,
+    "seconds": 5.393,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCA_000967895.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_000967895.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCA_000967895.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCA_036960605.1",
+    "returncode": 0,
+    "seconds": 5.836,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCA_036960605.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_036960605.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCA_036960605.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_014359565.1",
+    "returncode": 0,
+    "seconds": 4.245,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_014359565.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_014359565.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_014359565.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_001697225.1",
+    "returncode": 0,
+    "seconds": 4.856,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_001697225.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_001697225.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_001697225.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_020667895.1",
+    "returncode": 0,
+    "seconds": 4.591,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_020667895.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_020667895.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_020667895.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_000410875.1",
+    "returncode": 0,
+    "seconds": 5.583,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_000410875.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000410875.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_000410875.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_002197985.1",
+    "returncode": 0,
+    "seconds": 4.918,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_002197985.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_002197985.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_002197985.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_000711245.1",
+    "returncode": 0,
+    "seconds": 4.652,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_000711245.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_000711245.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_000711245.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCA_023252275.1",
+    "returncode": 0,
+    "seconds": 4.388,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCA_023252275.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_023252275.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCA_023252275.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCA_009693835.1",
+    "returncode": 0,
+    "seconds": 3.776,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCA_009693835.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/GB_GCA_009693835.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCA_009693835.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_013371215.1",
+    "returncode": 0,
+    "seconds": 4.351,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_013371215.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_013371215.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_013371215.1",
+      "--save-genome-features"
+    ]
+  },
+  {
+    "accession": "GCF_001586275.1",
+    "returncode": 0,
+    "seconds": 4.286,
+    "command": [
+      "/opt/miniconda3/envs/genome_spot/bin/python",
+      "-m",
+      "genome_spot.genome_spot",
+      "--models",
+      "/opt/GenomeSPOT/models",
+      "--contigs",
+      "/home/renxinyue/07_arctic/network/final/genomes/GCF_001586275.1.fna",
+      "--proteins",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/proteins/RS_GCF_001586275.1_protein.faa",
+      "--output-prefix",
+      "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs/genomespot_hadeg_20261113_jwr6w191/raw/GCF_001586275.1",
+      "--save-genome-features"
+    ]
+  }
+]

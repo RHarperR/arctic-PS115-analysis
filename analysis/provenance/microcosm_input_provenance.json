@@ -1,0 +1,14 @@
+{
+  "source": "05_PS115/05_PS115/08_phyloseq/03_dds_asv_rawcounts.RDATA",
+  "shape": [
+    3254,
+    143
+  ],
+  "normalization": "Raw counts exported unchanged. Fixed size_factors.csv is a separate input; no estimation.",
+  "validation": "counts identical; metadata values/types/factor levels match at tolerance 1e-12; R session had known abnormal exit after verification",
+  "tables": [
+    "microcosm_counts.tsv",
+    "microcosm_metadata.tsv",
+    "microcosm_metadata_schema.tsv"
+  ]
+}

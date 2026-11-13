@@ -1,0 +1,113 @@
+Reference,Display_label,genome,category,type,marker,genes_detected,genes_total,completeness,status,shared_loci,clustered,positive,threshold,decision_reason
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_018861065.1~NZ_JAHKQO010000040.1,Paraglaciecola arctica_B (RS_GCF_018861065.1),RS_GCF_018861065.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,Emulsan marker,pathway,1,2.0,2.0,1.0,complete,0,2.0,1,1.0,gene_set_threshold_met
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_000315075.1~NZ_BAES01000028.1,Paraglaciecola psychrophila (RS_GCF_000315075.1),RS_GCF_000315075.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,Naphthalene genes,pathway,1,7.0,9.0,0.778,partial,0,4.0,1,0.5,gene_set_threshold_met
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,Biphenyl genes,pathway,1,5.0,7.0,0.714,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,Toluene genes,pathway,1,4.0,7.0,0.571,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_000384415.1~NZ_ARVU01000001.1,Cycloclasticus pugetii (RS_GCF_000384415.1),RS_GCF_000384415.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,Naphthalene genes,pathway,1,7.0,9.0,0.778,partial,0,4.0,1,0.5,gene_set_threshold_met
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,Biphenyl genes,pathway,1,5.0,7.0,0.714,partial,3,2.0,1,0.5,gene_set_threshold_met
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,Toluene genes,pathway,1,4.0,7.0,0.571,partial,3,2.0,1,0.5,gene_set_threshold_met
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,chnC,pathway,1,3.0,5.0,0.6,partial,0,3.0,1,0.5,gene_set_threshold_met
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_002716545.1~PBBD01000002.1,Cycloclasticus sp002700385 (GB_GCA_002716545.1),GB_GCA_002716545.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+GB_GCA_036960605.1~JBALXI010000008.1,Oleispira sp036960605 (GB_GCA_036960605.1),GB_GCA_036960605.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+GB_GCA_000967895.1~FO203512.1,Oleispira antarctica (GB_GCA_000967895.1),GB_GCA_000967895.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,Naphthalene genes,pathway,1,6.0,9.0,0.667,partial,0,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,Biphenyl genes,pathway,1,6.0,7.0,0.857,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,Toluene genes,pathway,1,4.0,7.0,0.571,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_014359565.1~NZ_JACIZD010000002.1,Immundisolibacter sp014359565 (RS_GCF_014359565.1),RS_GCF_014359565.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,Naphthalene genes,pathway,1,6.0,9.0,0.667,partial,0,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,Biphenyl genes,pathway,1,6.0,7.0,0.857,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,Toluene genes,pathway,1,4.0,7.0,0.571,partial,3,2.0,1,0.5,gene_set_threshold_met
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_001697225.1~NZ_CP014671.1,Immundisolibacter cernigliae (RS_GCF_001697225.1),RS_GCF_001697225.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,Emulsan marker,pathway,1,2.0,2.0,1.0,complete,0,2.0,1,1.0,gene_set_threshold_met
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_020667895.1~NZ_JAFMPS010000049.1,PGZG01 sp020667895 (RS_GCF_020667895.1),RS_GCF_020667895.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,Biphenyl genes,pathway,0,1.0,7.0,0.143,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,Toluene genes,pathway,0,1.0,7.0,0.143,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,Emulsan marker,pathway,1,2.0,2.0,1.0,complete,0,2.0,1,1.0,gene_set_threshold_met
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_000410875.1~NZ_AROI01000066.1,Halopseudomonas pelagia (RS_GCF_000410875.1),RS_GCF_000410875.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,Biphenyl genes,pathway,0,1.0,7.0,0.143,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,Toluene genes,pathway,0,1.0,7.0,0.143,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,chnC,pathway,0,0.0,5.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,Emulsan marker,pathway,1,2.0,2.0,1.0,complete,0,2.0,1,1.0,gene_set_threshold_met
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_002197985.1~NZ_NBYK01000028.1,Halopseudomonas aestusnigri (RS_GCF_002197985.1),RS_GCF_002197985.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,Naphthalene genes,pathway,1,6.0,9.0,0.667,partial,0,3.0,1,0.5,gene_set_threshold_met
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,Biphenyl genes,pathway,1,7.0,7.0,1.0,complete,5,6.0,1,0.5,gene_set_threshold_met
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,Toluene genes,pathway,1,7.0,7.0,1.0,complete,5,6.0,1,0.5,gene_set_threshold_met
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,chnC,pathway,0,2.0,5.0,0.4,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,Emulsan marker,pathway,1,1.0,2.0,0.5,marker,0,1.0,0,1.0,below_gene_set_threshold
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_000711245.1~NZ_JOMH01000001.1,Polycyclovorans algicola (RS_GCF_000711245.1),RS_GCF_000711245.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,Naphthalene genes,pathway,0,2.0,9.0,0.222,none,0,1.0,0,0.5,marker_not_detected
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,Biphenyl genes,pathway,1,6.0,7.0,0.857,partial,4,6.0,1,0.5,gene_set_threshold_met
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,Toluene genes,pathway,1,6.0,7.0,0.857,partial,4,5.0,1,0.5,gene_set_threshold_met
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_023252275.1~JAHHGO010000037.1,UBA11222 sp023252275 (GB_GCA_023252275.1),GB_GCA_023252275.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,Naphthalene genes,pathway,0,2.0,9.0,0.222,none,0,2.0,0,0.5,marker_not_detected
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,Biphenyl genes,pathway,1,6.0,7.0,0.857,partial,4,5.0,1,0.5,gene_set_threshold_met
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,Toluene genes,pathway,1,6.0,7.0,0.857,partial,4,4.0,1,0.5,gene_set_threshold_met
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+GB_GCA_009693835.1~SHWM01000011.1,UBA11222 sp009693835 (GB_GCA_009693835.1),GB_GCA_009693835.1,almA,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,Biphenyl genes,pathway,0,2.0,7.0,0.286,none,0,2.0,0,0.5,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,Toluene genes,pathway,0,2.0,7.0,0.286,none,0,2.0,0,0.5,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,chnC,pathway,0,1.0,5.0,0.2,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,alkB,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_013371215.1~NZ_JABWMH010000003.1,Parasphingorhabdus flavimaris (RS_GCF_013371215.1),RS_GCF_013371215.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,Naphthalene genes,pathway,0,0.0,9.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,Biphenyl genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,Toluene genes,pathway,0,0.0,7.0,0.0,none,0,0.0,0,0.5,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,chnC,pathway,0,2.0,5.0,0.4,none,0,1.0,0,0.5,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,Emulsan marker,pathway,0,0.0,2.0,0.0,none,0,0.0,0,1.0,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,alkB,marker,0,,,,none,0,,0,0.5,marker_not_detected
+RS_GCF_001586275.1~NZ_CP014545.1,Parasphingorhabdus sp001586275 (RS_GCF_001586275.1),RS_GCF_001586275.1,almA,marker,1,,,,marker,0,,1,0.5,marker_detected

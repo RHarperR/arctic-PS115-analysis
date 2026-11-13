@@ -1,0 +1,48 @@
+{
+  "reference_genomes": 16,
+  "protein_source": "14 GTDB r226 representatives; 2 non-representatives predicted by Prodigal 2.6.3",
+  "supplemented_accessions": [
+    "GCF_000315075.1",
+    "GCA_002716545.1"
+  ],
+  "supplemented_gene_calling": [
+    "prodigal",
+    "-m",
+    "-p",
+    "single",
+    "-q",
+    "-f",
+    "gff",
+    "-g",
+    "11"
+  ],
+  "proteinortho_version": "6.0.33",
+  "parameters": {
+    "identity_percent": 40,
+    "coverage_percent": 70,
+    "evalue": 1e-05,
+    "connectivity": 0.1,
+    "cpus": 32
+  },
+  "database": "HADEG_protein_database_231119.faa",
+  "database_sequences": 627,
+  "supplementary_reference": {
+    "file": "tod_supplement.faa",
+    "sequences": 2,
+    "source": "UniProt A5W4F2 (todC1) and A5W4F1 (todC2), Pseudomonas putida F1, EMBL J04996",
+    "note": "UniProt primary names are benzene 1,2-dioxygenase subunits; todC1/todC2 are synonyms"
+  },
+  "direct_verification": {
+    "method": "DIAMOND blastp best hit against each reference protein",
+    "identity_percent": 40,
+    "query_coverage_percent": 70,
+    "evalue": 1e-20
+  },
+  "gene_hit_records": 1048,
+  "genome_pathway_combinations": 340,
+  "figure_categories": "pathway_gene_sets.csv",
+  "evidence_definition": "marker genes from shared Proteinortho groups only; other gene-set genes from orthogroup or DIAMOND best hit; pathway called when the marker is present and the detected fraction reaches the category threshold (50 %, 100 % for emulsan)",
+  "alpha_family": "bphA, bphA1, bphAa, bedC1 and todC1 form one ring-hydroxylating dioxygenase alpha marker family",
+  "server_workdir": "/home/renxinyue/07_arctic/PS115_analysis_9asv_16refs",
+  "execution": "Fresh Proteinortho run on 16 proteomes + HADEG + tod_supplement: -identity=40 -cov=70 -e=1e-5 -cpus=32 -conn=0.1"
+}

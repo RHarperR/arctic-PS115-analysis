@@ -1,0 +1,593 @@
+genome,category,element_type,element,candidate_genes,detected,orthogroup_loci,direct_loci
+RS_GCF_018861065.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_018861065.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_018861065.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_018861065.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_018861065.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_018861065.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+RS_GCF_018861065.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_018861065.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_018861065.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_018861065.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_018861065.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_018861065.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_018861065.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_018861065.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_018861065.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_018861065.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_018861065.1,almA,marker,almA,AeAE_almA,1,NZ_JAHKQO010000012.1_3,NZ_JAHKQO010000012.1_3;NZ_JAHKQO010000023.1_10
+RS_GCF_000315075.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_000315075.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_000315075.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_000315075.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_000315075.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_000315075.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+RS_GCF_000315075.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_000315075.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_000315075.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_000315075.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_000315075.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_000315075.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_000315075.1,Emulsan marker,marker,wzb,AeDC_wzb,1,NZ_BAES01000027.1_9,NZ_BAES01000027.1_9
+RS_GCF_000315075.1,Emulsan marker,gene,wzb,AeDC_wzb,1,NZ_BAES01000027.1_9,NZ_BAES01000027.1_9
+RS_GCF_000315075.1,Emulsan marker,gene,wzc,AeDC_wzc,1,NZ_BAES01000027.1_10,NZ_BAES01000027.1_10
+RS_GCF_000315075.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_000315075.1,almA,marker,almA,AeAE_almA,0,,NZ_BAES01000067.1_43;NZ_BAES01000074.1_61
+RS_GCF_000384415.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_ARVU01000001.1_2248,NZ_ARVU01000001.1_2248;NZ_ARVU01000001.1_947
+RS_GCF_000384415.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_000384415.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,1,NZ_ARVU01000001.1_2241,
+RS_GCF_000384415.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_ARVU01000001.1_2248,NZ_ARVU01000001.1_2248;NZ_ARVU01000001.1_947
+RS_GCF_000384415.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_000384415.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,NZ_ARVU01000001.1_2257,NZ_ARVU01000001.1_2257
+RS_GCF_000384415.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,NZ_ARVU01000001.1_2246;NZ_ARVU01000001.1_898,NZ_ARVU01000001.1_2246;NZ_ARVU01000001.1_898
+RS_GCF_000384415.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,1,NZ_ARVU01000001.1_2240,NZ_ARVU01000001.1_2240
+RS_GCF_000384415.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,1,NZ_ARVU01000001.1_1125,NZ_ARVU01000001.1_1125
+RS_GCF_000384415.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,1,NZ_ARVU01000001.1_181,NZ_ARVU01000001.1_181
+RS_GCF_000384415.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_ARVU01000001.1_1806,NZ_ARVU01000001.1_1806;NZ_ARVU01000001.1_2266;NZ_ARVU01000001.1_753
+RS_GCF_000384415.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,NZ_ARVU01000001.1_1806,NZ_ARVU01000001.1_1806;NZ_ARVU01000001.1_2266;NZ_ARVU01000001.1_753
+RS_GCF_000384415.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,NZ_ARVU01000001.1_1807,NZ_ARVU01000001.1_1807;NZ_ARVU01000001.1_752;NZ_ARVU01000001.1_899
+RS_GCF_000384415.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_ARVU01000001.1_1514;NZ_ARVU01000001.1_500,NZ_ARVU01000001.1_1514;NZ_ARVU01000001.1_500
+RS_GCF_000384415.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_000384415.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,,NZ_ARVU01000001.1_2257
+RS_GCF_000384415.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_000384415.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,NZ_ARVU01000001.1_317,NZ_ARVU01000001.1_317
+RS_GCF_000384415.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_ARVU01000001.1_1806,NZ_ARVU01000001.1_1806;NZ_ARVU01000001.1_2266;NZ_ARVU01000001.1_753
+RS_GCF_000384415.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,NZ_ARVU01000001.1_1806;NZ_ARVU01000001.1_753
+RS_GCF_000384415.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,NZ_ARVU01000001.1_1807,NZ_ARVU01000001.1_1807
+RS_GCF_000384415.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_000384415.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_000384415.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,NZ_ARVU01000001.1_2257
+RS_GCF_000384415.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_000384415.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_ARVU01000001.1_505,NZ_ARVU01000001.1_505
+RS_GCF_000384415.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_000384415.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_000384415.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_000384415.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_000384415.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_000384415.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_000384415.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_000384415.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_000384415.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_000384415.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_000384415.1,almA,marker,almA,AeAE_almA,0,,
+GB_GCA_002716545.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,PBBD01000006.1_18,PBBD01000006.1_18;PBBD01000010.1_23
+GB_GCA_002716545.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+GB_GCA_002716545.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,1,PBBD01000006.1_25,
+GB_GCA_002716545.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,PBBD01000006.1_18,PBBD01000006.1_18;PBBD01000010.1_23
+GB_GCA_002716545.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+GB_GCA_002716545.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,,PBBD01000006.1_9
+GB_GCA_002716545.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,PBBD01000006.1_20;PBBD01000015.1_80,PBBD01000006.1_20;PBBD01000015.1_80
+GB_GCA_002716545.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,1,PBBD01000006.1_26,PBBD01000006.1_26
+GB_GCA_002716545.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,1,PBBD01000001.1_41,PBBD01000001.1_41
+GB_GCA_002716545.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,1,PBBD01000002.1_105,PBBD01000002.1_105
+GB_GCA_002716545.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,PBBD01000009.1_56,PBBD01000005.1_221;PBBD01000007.1_238;PBBD01000009.1_56
+GB_GCA_002716545.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,PBBD01000009.1_56,PBBD01000005.1_221;PBBD01000007.1_238;PBBD01000009.1_56
+GB_GCA_002716545.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,PBBD01000009.1_57,PBBD01000007.1_237;PBBD01000009.1_57;PBBD01000015.1_81
+GB_GCA_002716545.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,PBBD01000007.1_13;PBBD01000018.1_140,PBBD01000007.1_13;PBBD01000018.1_140
+GB_GCA_002716545.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+GB_GCA_002716545.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,PBBD01000006.1_9,PBBD01000006.1_9
+GB_GCA_002716545.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+GB_GCA_002716545.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,PBBD01000008.1_54,PBBD01000008.1_54
+GB_GCA_002716545.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,PBBD01000009.1_56,PBBD01000005.1_221;PBBD01000007.1_238;PBBD01000009.1_56
+GB_GCA_002716545.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,PBBD01000007.1_238;PBBD01000009.1_56
+GB_GCA_002716545.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,PBBD01000009.1_57,PBBD01000009.1_57
+GB_GCA_002716545.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+GB_GCA_002716545.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+GB_GCA_002716545.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,PBBD01000006.1_9
+GB_GCA_002716545.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+GB_GCA_002716545.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,PBBD01000007.1_23,PBBD01000007.1_23
+GB_GCA_002716545.1,chnC,marker,chnC,AeAE_chnC,1,PBBD01000004.1_6,PBBD01000004.1_6
+GB_GCA_002716545.1,chnC,gene,chnA,AeAE_chnA,0,,
+GB_GCA_002716545.1,chnC,gene,chnB,AeAE_chnB,1,PBBD01000004.1_5,PBBD01000004.1_5
+GB_GCA_002716545.1,chnC,gene,chnC,AeAE_chnC,1,PBBD01000004.1_6,PBBD01000004.1_6
+GB_GCA_002716545.1,chnC,gene,chnD,AeAE_chnD,1,,PBBD01000004.1_3
+GB_GCA_002716545.1,chnC,gene,chnE,AeAE_chnE,0,,
+GB_GCA_002716545.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+GB_GCA_002716545.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+GB_GCA_002716545.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+GB_GCA_002716545.1,alkB,marker,alkB,AeAE_alkB,0,,
+GB_GCA_002716545.1,almA,marker,almA,AeAE_almA,0,,
+GB_GCA_036960605.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+GB_GCA_036960605.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+GB_GCA_036960605.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+GB_GCA_036960605.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+GB_GCA_036960605.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+GB_GCA_036960605.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+GB_GCA_036960605.1,chnC,marker,chnC,AeAE_chnC,0,,
+GB_GCA_036960605.1,chnC,gene,chnA,AeAE_chnA,0,,
+GB_GCA_036960605.1,chnC,gene,chnB,AeAE_chnB,0,,
+GB_GCA_036960605.1,chnC,gene,chnC,AeAE_chnC,0,,
+GB_GCA_036960605.1,chnC,gene,chnD,AeAE_chnD,0,,
+GB_GCA_036960605.1,chnC,gene,chnE,AeAE_chnE,0,,
+GB_GCA_036960605.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+GB_GCA_036960605.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+GB_GCA_036960605.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+GB_GCA_036960605.1,alkB,marker,alkB,AeAE_alkB,1,JBALXI010000003.1_124;JBALXI010000039.1_14,JBALXI010000003.1_124;JBALXI010000039.1_14
+GB_GCA_036960605.1,almA,marker,almA,AeAE_almA,1,JBALXI010000058.1_12,JBALXI010000058.1_12
+GB_GCA_000967895.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+GB_GCA_000967895.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+GB_GCA_000967895.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+GB_GCA_000967895.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+GB_GCA_000967895.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+GB_GCA_000967895.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+GB_GCA_000967895.1,chnC,marker,chnC,AeAE_chnC,0,,
+GB_GCA_000967895.1,chnC,gene,chnA,AeAE_chnA,0,,
+GB_GCA_000967895.1,chnC,gene,chnB,AeAE_chnB,0,,
+GB_GCA_000967895.1,chnC,gene,chnC,AeAE_chnC,0,,
+GB_GCA_000967895.1,chnC,gene,chnD,AeAE_chnD,0,,
+GB_GCA_000967895.1,chnC,gene,chnE,AeAE_chnE,0,,
+GB_GCA_000967895.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+GB_GCA_000967895.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+GB_GCA_000967895.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+GB_GCA_000967895.1,alkB,marker,alkB,AeAE_alkB,1,FO203512.1_2325,FO203512.1_2325
+GB_GCA_000967895.1,almA,marker,almA,AeAE_almA,1,FO203512.1_1078,FO203512.1_1078;FO203512.1_1168
+RS_GCF_014359565.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_JACIZD010000001.1_616,NZ_JACIZD010000001.1_395;NZ_JACIZD010000001.1_616;NZ_JACIZD010000027.1_10
+RS_GCF_014359565.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_014359565.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,1,NZ_JACIZD010000001.1_631,NZ_JACIZD010000001.1_631
+RS_GCF_014359565.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_JACIZD010000001.1_616,NZ_JACIZD010000001.1_395;NZ_JACIZD010000001.1_616;NZ_JACIZD010000027.1_10
+RS_GCF_014359565.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_014359565.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,,NZ_JACIZD010000001.1_152
+RS_GCF_014359565.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,NZ_JACIZD010000002.1_24;NZ_JACIZD010000002.1_92,NZ_JACIZD010000002.1_24;NZ_JACIZD010000002.1_92
+RS_GCF_014359565.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,1,NZ_JACIZD010000001.1_634,
+RS_GCF_014359565.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,1,NZ_JACIZD010000006.1_69,NZ_JACIZD010000002.1_32;NZ_JACIZD010000003.1_108;NZ_JACIZD010000006.1_69
+RS_GCF_014359565.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_014359565.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_JACIZD010000006.1_83,NZ_JACIZD010000001.1_616;NZ_JACIZD010000003.1_43;NZ_JACIZD010000006.1_83;NZ_JACIZD010000027.1_10
+RS_GCF_014359565.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,NZ_JACIZD010000006.1_83,NZ_JACIZD010000001.1_616;NZ_JACIZD010000003.1_43;NZ_JACIZD010000006.1_83;NZ_JACIZD010000027.1_10
+RS_GCF_014359565.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,NZ_JACIZD010000006.1_84,NZ_JACIZD010000001.1_398;NZ_JACIZD010000003.1_42;NZ_JACIZD010000006.1_84
+RS_GCF_014359565.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_JACIZD010000001.1_595,NZ_JACIZD010000001.1_595
+RS_GCF_014359565.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_014359565.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,NZ_JACIZD010000001.1_152,NZ_JACIZD010000001.1_152
+RS_GCF_014359565.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,1,NZ_JACIZD010000003.1_259,
+RS_GCF_014359565.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,NZ_JACIZD010000006.1_105,NZ_JACIZD010000006.1_105;NZ_JACIZD010000021.1_31
+RS_GCF_014359565.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_JACIZD010000006.1_83,NZ_JACIZD010000001.1_616;NZ_JACIZD010000003.1_43;NZ_JACIZD010000006.1_83;NZ_JACIZD010000027.1_10
+RS_GCF_014359565.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,NZ_JACIZD010000003.1_43;NZ_JACIZD010000006.1_83
+RS_GCF_014359565.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,NZ_JACIZD010000006.1_84,NZ_JACIZD010000006.1_84
+RS_GCF_014359565.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_014359565.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_014359565.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,NZ_JACIZD010000001.1_152
+RS_GCF_014359565.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_014359565.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_JACIZD010000001.1_591,NZ_JACIZD010000001.1_591
+RS_GCF_014359565.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_014359565.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_014359565.1,chnC,gene,chnB,AeAE_chnB,1,,NZ_JACIZD010000001.1_263;NZ_JACIZD010000002.1_190
+RS_GCF_014359565.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_014359565.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_014359565.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_014359565.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_014359565.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_014359565.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_014359565.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_014359565.1,almA,marker,almA,AeAE_almA,0,,
+RS_GCF_001697225.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_CP014671.1_2260,NZ_CP014671.1_2130;NZ_CP014671.1_2260;NZ_CP014671.1_437;NZ_CP014671.1_745
+RS_GCF_001697225.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_001697225.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,1,NZ_CP014671.1_2279,NZ_CP014671.1_2279
+RS_GCF_001697225.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_CP014671.1_2260,NZ_CP014671.1_2130;NZ_CP014671.1_2260;NZ_CP014671.1_437;NZ_CP014671.1_745
+RS_GCF_001697225.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_001697225.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,,NZ_CP014671.1_1719
+RS_GCF_001697225.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,NZ_CP014671.1_2517;NZ_CP014671.1_2663,NZ_CP014671.1_2517;NZ_CP014671.1_2663
+RS_GCF_001697225.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,1,NZ_CP014671.1_2282,
+RS_GCF_001697225.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,1,NZ_CP014671.1_152,NZ_CP014671.1_1160;NZ_CP014671.1_152;NZ_CP014671.1_2571
+RS_GCF_001697225.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_001697225.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_CP014671.1_2857,NZ_CP014671.1_2260;NZ_CP014671.1_2744;NZ_CP014671.1_2857;NZ_CP014671.1_2936;NZ_CP014671.1_745
+RS_GCF_001697225.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,NZ_CP014671.1_2857,NZ_CP014671.1_2260;NZ_CP014671.1_2744;NZ_CP014671.1_2857;NZ_CP014671.1_2936;NZ_CP014671.1_745
+RS_GCF_001697225.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,NZ_CP014671.1_2858;NZ_CP014671.1_750,NZ_CP014671.1_2743;NZ_CP014671.1_2858;NZ_CP014671.1_2935;NZ_CP014671.1_750
+RS_GCF_001697225.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_CP014671.1_1935,NZ_CP014671.1_1935
+RS_GCF_001697225.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_001697225.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,NZ_CP014671.1_1719,NZ_CP014671.1_1719
+RS_GCF_001697225.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,1,NZ_CP014671.1_1043,NZ_CP014671.1_1043
+RS_GCF_001697225.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,NZ_CP014671.1_2882,NZ_CP014671.1_2882
+RS_GCF_001697225.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_CP014671.1_2857,NZ_CP014671.1_2260;NZ_CP014671.1_2744;NZ_CP014671.1_2857;NZ_CP014671.1_2936;NZ_CP014671.1_745
+RS_GCF_001697225.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,NZ_CP014671.1_2857;NZ_CP014671.1_2936
+RS_GCF_001697225.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,NZ_CP014671.1_2858,NZ_CP014671.1_2858
+RS_GCF_001697225.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_001697225.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_001697225.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,NZ_CP014671.1_1719
+RS_GCF_001697225.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_001697225.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_CP014671.1_1939,NZ_CP014671.1_1939
+RS_GCF_001697225.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_001697225.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_001697225.1,chnC,gene,chnB,AeAE_chnB,1,,NZ_CP014671.1_1837;NZ_CP014671.1_2410
+RS_GCF_001697225.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_001697225.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_001697225.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_001697225.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_001697225.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_001697225.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_001697225.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_001697225.1,almA,marker,almA,AeAE_almA,0,,
+RS_GCF_020667895.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_020667895.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_020667895.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_020667895.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_020667895.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_020667895.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+RS_GCF_020667895.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_020667895.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_020667895.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_020667895.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_020667895.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_020667895.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_020667895.1,Emulsan marker,marker,wzb,AeDC_wzb,1,NZ_JAFMPS010000001.1_546,NZ_JAFMPS010000001.1_546
+RS_GCF_020667895.1,Emulsan marker,gene,wzb,AeDC_wzb,1,NZ_JAFMPS010000001.1_546,NZ_JAFMPS010000001.1_546
+RS_GCF_020667895.1,Emulsan marker,gene,wzc,AeDC_wzc,1,NZ_JAFMPS010000001.1_547,NZ_JAFMPS010000001.1_547
+RS_GCF_020667895.1,alkB,marker,alkB,AeAE_alkB,1,NZ_JAFMPS010000002.1_502;NZ_JAFMPS010000002.1_503;NZ_JAFMPS010000014.1_28,NZ_JAFMPS010000002.1_502;NZ_JAFMPS010000002.1_503;NZ_JAFMPS010000014.1_28
+RS_GCF_020667895.1,almA,marker,almA,AeAE_almA,1,NZ_JAFMPS010000009.1_40,NZ_JAFMPS010000009.1_40
+RS_GCF_000410875.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_000410875.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_000410875.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_AROI01000033.1_14,NZ_AROI01000033.1_14
+RS_GCF_000410875.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_000410875.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_000410875.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_000410875.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_AROI01000033.1_11,NZ_AROI01000033.1_11
+RS_GCF_000410875.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_000410875.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_000410875.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_000410875.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_000410875.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_000410875.1,chnC,gene,chnE,AeAE_chnE,1,NZ_AROI01000010.1_16,NZ_AROI01000010.1_16
+RS_GCF_000410875.1,Emulsan marker,marker,wzb,AeDC_wzb,1,NZ_AROI01000030.1_9,NZ_AROI01000030.1_9
+RS_GCF_000410875.1,Emulsan marker,gene,wzb,AeDC_wzb,1,NZ_AROI01000030.1_9,NZ_AROI01000030.1_9
+RS_GCF_000410875.1,Emulsan marker,gene,wzc,AeDC_wzc,1,NZ_AROI01000030.1_8,NZ_AROI01000030.1_8
+RS_GCF_000410875.1,alkB,marker,alkB,AeAE_alkB,1,NZ_AROI01000006.1_63;NZ_AROI01000015.1_10,NZ_AROI01000006.1_63;NZ_AROI01000015.1_10
+RS_GCF_000410875.1,almA,marker,almA,AeAE_almA,1,NZ_AROI01000009.1_420,NZ_AROI01000009.1_289;NZ_AROI01000009.1_420
+RS_GCF_002197985.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_002197985.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_002197985.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_NBYK01000004.1_82;NZ_NBYK01000012.1_107,NZ_NBYK01000004.1_82;NZ_NBYK01000012.1_107
+RS_GCF_002197985.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_002197985.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_002197985.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_002197985.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_NBYK01000012.1_104,NZ_NBYK01000012.1_104
+RS_GCF_002197985.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_002197985.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_002197985.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_002197985.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_002197985.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_002197985.1,chnC,gene,chnE,AeAE_chnE,0,,
+RS_GCF_002197985.1,Emulsan marker,marker,wzb,AeDC_wzb,1,NZ_NBYK01000001.1_643,NZ_NBYK01000001.1_643
+RS_GCF_002197985.1,Emulsan marker,gene,wzb,AeDC_wzb,1,NZ_NBYK01000001.1_643,NZ_NBYK01000001.1_643
+RS_GCF_002197985.1,Emulsan marker,gene,wzc,AeDC_wzc,1,NZ_NBYK01000001.1_642,NZ_NBYK01000001.1_642
+RS_GCF_002197985.1,alkB,marker,alkB,AeAE_alkB,1,NZ_NBYK01000003.1_60,NZ_NBYK01000003.1_60
+RS_GCF_002197985.1,almA,marker,almA,AeAE_almA,1,NZ_NBYK01000002.1_298,NZ_NBYK01000002.1_298;NZ_NBYK01000002.1_355
+RS_GCF_000711245.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_JOMH01000001.1_759,NZ_JOMH01000001.1_759
+RS_GCF_000711245.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_000711245.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,1,NZ_JOMH01000001.1_773,
+RS_GCF_000711245.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,NZ_JOMH01000001.1_759,NZ_JOMH01000001.1_759
+RS_GCF_000711245.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_000711245.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,,NZ_JOMH01000001.1_798
+RS_GCF_000711245.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,NZ_JOMH01000001.1_757,NZ_JOMH01000001.1_757
+RS_GCF_000711245.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,1,NZ_JOMH01000001.1_758,NZ_JOMH01000001.1_758
+RS_GCF_000711245.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,1,NZ_JOMH01000001.1_799,NZ_JOMH01000001.1_799
+RS_GCF_000711245.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_000711245.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_JOMH01000001.1_1592,NZ_JOMH01000001.1_1592;NZ_JOMH01000001.1_759;NZ_JOMH01000001.1_768;NZ_JOMH01000001.1_786
+RS_GCF_000711245.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,NZ_JOMH01000001.1_1592,NZ_JOMH01000001.1_1592;NZ_JOMH01000001.1_759;NZ_JOMH01000001.1_786
+RS_GCF_000711245.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,NZ_JOMH01000001.1_1593,NZ_JOMH01000001.1_1593
+RS_GCF_000711245.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_JOMH01000001.1_1594;NZ_JOMH01000001.1_2048;NZ_JOMH01000001.1_2250;NZ_JOMH01000001.1_753;NZ_JOMH01000001.1_839,NZ_JOMH01000001.1_1594;NZ_JOMH01000001.1_2048;NZ_JOMH01000001.1_2250;NZ_JOMH01000001.1_753;NZ_JOMH01000001.1_839
+RS_GCF_000711245.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,1,NZ_JOMH01000001.1_1595,NZ_JOMH01000001.1_1595
+RS_GCF_000711245.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,NZ_JOMH01000001.1_1596;NZ_JOMH01000001.1_798,NZ_JOMH01000001.1_1596;NZ_JOMH01000001.1_798
+RS_GCF_000711245.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,1,NZ_JOMH01000001.1_1597,NZ_JOMH01000001.1_1597
+RS_GCF_000711245.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,NZ_JOMH01000001.1_1598,NZ_JOMH01000001.1_1598
+RS_GCF_000711245.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,NZ_JOMH01000001.1_1592,NZ_JOMH01000001.1_1592;NZ_JOMH01000001.1_759;NZ_JOMH01000001.1_768;NZ_JOMH01000001.1_786
+RS_GCF_000711245.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,NZ_JOMH01000001.1_1592;NZ_JOMH01000001.1_768
+RS_GCF_000711245.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,NZ_JOMH01000001.1_1593,NZ_JOMH01000001.1_1593
+RS_GCF_000711245.1,Toluene genes,gene,todA reductase,AeCZGII_todA,1,,NZ_JOMH01000001.1_1595
+RS_GCF_000711245.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,1,,NZ_JOMH01000001.1_1594;NZ_JOMH01000001.1_773
+RS_GCF_000711245.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,NZ_JOMH01000001.1_1596;NZ_JOMH01000001.1_798
+RS_GCF_000711245.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,1,,NZ_JOMH01000001.1_1597
+RS_GCF_000711245.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_JOMH01000001.1_835,NZ_JOMH01000001.1_835
+RS_GCF_000711245.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_000711245.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_000711245.1,chnC,gene,chnB,AeAE_chnB,1,,NZ_JOMH01000001.1_2280;NZ_JOMH01000001.1_864
+RS_GCF_000711245.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_000711245.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_000711245.1,chnC,gene,chnE,AeAE_chnE,1,NZ_JOMH01000001.1_394,NZ_JOMH01000001.1_394
+RS_GCF_000711245.1,Emulsan marker,marker,wzb,AeDC_wzb,1,NZ_JOMH01000001.1_3029,NZ_JOMH01000001.1_3029
+RS_GCF_000711245.1,Emulsan marker,gene,wzb,AeDC_wzb,1,NZ_JOMH01000001.1_3029,NZ_JOMH01000001.1_3029
+RS_GCF_000711245.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_000711245.1,alkB,marker,alkB,AeAE_alkB,1,NZ_JOMH01000001.1_1026;NZ_JOMH01000001.1_2800,NZ_JOMH01000001.1_1026;NZ_JOMH01000001.1_2800
+RS_GCF_000711245.1,almA,marker,almA,AeAE_almA,1,NZ_JOMH01000001.1_131,NZ_JOMH01000001.1_131
+GB_GCA_023252275.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,JAHHGO010000154.1_1
+GB_GCA_023252275.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,1,,JAHHGO010000154.1_1
+GB_GCA_023252275.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,JAHHGO010000169.1_3,JAHHGO010000169.1_3
+GB_GCA_023252275.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+GB_GCA_023252275.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+GB_GCA_023252275.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,JAHHGO010000031.1_14,JAHHGO010000031.1_14;JAHHGO010000154.1_1
+GB_GCA_023252275.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,JAHHGO010000031.1_14,JAHHGO010000031.1_14;JAHHGO010000154.1_1
+GB_GCA_023252275.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,JAHHGO010000031.1_13;JAHHGO010000128.1_3,JAHHGO010000031.1_13;JAHHGO010000128.1_3
+GB_GCA_023252275.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,JAHHGO010000031.1_12;JAHHGO010000031.1_7,JAHHGO010000031.1_12;JAHHGO010000031.1_7
+GB_GCA_023252275.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+GB_GCA_023252275.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,JAHHGO010000031.1_11,JAHHGO010000031.1_11
+GB_GCA_023252275.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,1,JAHHGO010000031.1_10,JAHHGO010000031.1_10
+GB_GCA_023252275.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,JAHHGO010000031.1_9,JAHHGO010000031.1_9
+GB_GCA_023252275.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,JAHHGO010000031.1_14,JAHHGO010000031.1_14;JAHHGO010000154.1_1
+GB_GCA_023252275.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,,JAHHGO010000031.1_14;JAHHGO010000154.1_1
+GB_GCA_023252275.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,JAHHGO010000031.1_13,JAHHGO010000031.1_13;JAHHGO010000128.1_3
+GB_GCA_023252275.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+GB_GCA_023252275.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,1,,JAHHGO010000031.1_12
+GB_GCA_023252275.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,JAHHGO010000031.1_11
+GB_GCA_023252275.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,1,,JAHHGO010000031.1_10
+GB_GCA_023252275.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,JAHHGO010000019.1_26,JAHHGO010000019.1_26
+GB_GCA_023252275.1,chnC,marker,chnC,AeAE_chnC,0,,
+GB_GCA_023252275.1,chnC,gene,chnA,AeAE_chnA,0,,
+GB_GCA_023252275.1,chnC,gene,chnB,AeAE_chnB,1,JAHHGO010000008.1_33,JAHHGO010000008.1_33;JAHHGO010000089.1_11
+GB_GCA_023252275.1,chnC,gene,chnC,AeAE_chnC,0,,
+GB_GCA_023252275.1,chnC,gene,chnD,AeAE_chnD,0,,
+GB_GCA_023252275.1,chnC,gene,chnE,AeAE_chnE,0,,
+GB_GCA_023252275.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+GB_GCA_023252275.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+GB_GCA_023252275.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+GB_GCA_023252275.1,alkB,marker,alkB,AeAE_alkB,0,,
+GB_GCA_023252275.1,almA,marker,almA,AeAE_almA,0,,
+GB_GCA_009693835.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,1,SHWM01000051.1_18,SHWM01000051.1_18
+GB_GCA_009693835.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,1,SHWM01000051.1_17,SHWM01000051.1_17
+GB_GCA_009693835.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+GB_GCA_009693835.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+GB_GCA_009693835.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,SHWM01000027.1_28,SHWM01000019.1_13;SHWM01000027.1_28
+GB_GCA_009693835.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,,SHWM01000019.1_13;SHWM01000027.1_28
+GB_GCA_009693835.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,1,SHWM01000027.1_29;SHWM01000046.1_20,SHWM01000019.1_12;SHWM01000027.1_29;SHWM01000046.1_20
+GB_GCA_009693835.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,SHWM01000027.1_30;SHWM01000027.1_35,SHWM01000027.1_30;SHWM01000027.1_35
+GB_GCA_009693835.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+GB_GCA_009693835.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,1,,SHWM01000051.1_18
+GB_GCA_009693835.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,1,SHWM01000027.1_31,SHWM01000027.1_31
+GB_GCA_009693835.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,1,SHWM01000027.1_32,SHWM01000027.1_32
+GB_GCA_009693835.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,1,SHWM01000027.1_28,SHWM01000019.1_13;SHWM01000027.1_28
+GB_GCA_009693835.1,Toluene genes,gene,todC1 alpha,TOD_todC1,1,SHWM01000027.1_28,SHWM01000027.1_28
+GB_GCA_009693835.1,Toluene genes,gene,todC2 beta,TOD_todC2,1,,SHWM01000019.1_12;SHWM01000027.1_29;SHWM01000046.1_20
+GB_GCA_009693835.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+GB_GCA_009693835.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,1,,SHWM01000027.1_30
+GB_GCA_009693835.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,,SHWM01000051.1_18
+GB_GCA_009693835.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,1,,SHWM01000027.1_31
+GB_GCA_009693835.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,SHWM01000051.1_11,SHWM01000051.1_11
+GB_GCA_009693835.1,chnC,marker,chnC,AeAE_chnC,0,,
+GB_GCA_009693835.1,chnC,gene,chnA,AeAE_chnA,0,,
+GB_GCA_009693835.1,chnC,gene,chnB,AeAE_chnB,1,SHWM01000074.1_5,SHWM01000037.1_12;SHWM01000040.1_4;SHWM01000074.1_5
+GB_GCA_009693835.1,chnC,gene,chnC,AeAE_chnC,0,,
+GB_GCA_009693835.1,chnC,gene,chnD,AeAE_chnD,0,,
+GB_GCA_009693835.1,chnC,gene,chnE,AeAE_chnE,0,,
+GB_GCA_009693835.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+GB_GCA_009693835.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+GB_GCA_009693835.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+GB_GCA_009693835.1,alkB,marker,alkB,AeAE_alkB,0,,
+GB_GCA_009693835.1,almA,marker,almA,AeAE_almA,0,,
+RS_GCF_013371215.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_013371215.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_013371215.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,NZ_JABWMH010000002.1_28
+RS_GCF_013371215.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,1,,NZ_JABWMH010000002.1_28
+RS_GCF_013371215.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_013371215.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,1,NZ_JABWMH010000002.1_21,NZ_JABWMH010000002.1_21
+RS_GCF_013371215.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_013371215.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_013371215.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_013371215.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_013371215.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,NZ_JABWMH010000002.1_28
+RS_GCF_013371215.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_013371215.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_013371215.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_013371215.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_013371215.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,1,NZ_JABWMH010000002.1_17,NZ_JABWMH010000002.1_17
+RS_GCF_013371215.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_013371215.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,1,NZ_JABWMH010000002.1_16,NZ_JABWMH010000002.1_16
+RS_GCF_013371215.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_013371215.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_013371215.1,chnC,gene,chnB,AeAE_chnB,0,,
+RS_GCF_013371215.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_013371215.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_013371215.1,chnC,gene,chnE,AeAE_chnE,1,NZ_JABWMH010000002.1_674,NZ_JABWMH010000002.1_674
+RS_GCF_013371215.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_013371215.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_013371215.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_013371215.1,alkB,marker,alkB,AeAE_alkB,1,NZ_JABWMH010000002.1_10,NZ_JABWMH010000002.1_10
+RS_GCF_013371215.1,almA,marker,almA,AeAE_almA,1,NZ_JABWMH010000003.1_425;NZ_JABWMH010000003.1_427,NZ_JABWMH010000003.1_425;NZ_JABWMH010000003.1_427
+RS_GCF_001586275.1,Naphthalene genes,marker,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahAa reductase,AeCUII_ndoR_nahAA,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahAb ferredoxin,AeCUII_ndoA_nahAB;AeCUI_doxA,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahAc alpha,AeCUII_ndoB_nahAC;AeCUI_doxB,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahAd beta,AeCUII_ndoC_nahAD;AeCUI_doxD,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahB dihydrodiol DH,AeCUI_nahB;AeCUI_doxE,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahC ring-cleavage DO,AeCUIII_nahC;AeCUI_doxG,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahD isomerase,AeCUIII_nahD,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahE hydratase-aldolase,AeCUIII_nahE,0,,
+RS_GCF_001586275.1,Naphthalene genes,gene,nahF salicylaldehyde DH,AeCUIII_nahF,0,,
+RS_GCF_001586275.1,Biphenyl genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphA1 alpha,AeCI_bphA;AeCI_bphA1;AeCI_bphAa,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphA2 beta,AeCI_bphE;AeCI_bphA2;AeCI_bphAb,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphA3 ferredoxin,AeCI_bphF;AeCI_bphA3;AeCI_bphAc,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphA4 reductase,AeCI_bphG;AeCI_bphAd,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphB dihydrodiol DH,AeCI_bphB,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphC ring-cleavage DO,AeCI_bphC,0,,
+RS_GCF_001586275.1,Biphenyl genes,gene,bphD hydrolase,AeCI_bphD,0,,
+RS_GCF_001586275.1,Toluene genes,marker,RHD alpha family,AeCI_bphA;AeCI_bphA1;AeCI_bphAa;AeCG_bedC1;TOD_todC1,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todC1 alpha,TOD_todC1,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todC2 beta,TOD_todC2,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todA reductase,AeCZGII_todA,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todB ferredoxin,AeCZGII_todB,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todD dihydrodiol DH,AeCZGII_todD,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todE ring-cleavage DO,AeCZGII_todE,0,,
+RS_GCF_001586275.1,Toluene genes,gene,todF hydrolase,AeCZGII_todF,0,,
+RS_GCF_001586275.1,chnC,marker,chnC,AeAE_chnC,0,,
+RS_GCF_001586275.1,chnC,gene,chnA,AeAE_chnA,0,,
+RS_GCF_001586275.1,chnC,gene,chnB,AeAE_chnB,1,,NZ_CP014545.1_1899
+RS_GCF_001586275.1,chnC,gene,chnC,AeAE_chnC,0,,
+RS_GCF_001586275.1,chnC,gene,chnD,AeAE_chnD,0,,
+RS_GCF_001586275.1,chnC,gene,chnE,AeAE_chnE,1,NZ_CP014545.1_1388,
+RS_GCF_001586275.1,Emulsan marker,marker,wzb,AeDC_wzb,0,,
+RS_GCF_001586275.1,Emulsan marker,gene,wzb,AeDC_wzb,0,,
+RS_GCF_001586275.1,Emulsan marker,gene,wzc,AeDC_wzc,0,,
+RS_GCF_001586275.1,alkB,marker,alkB,AeAE_alkB,0,,
+RS_GCF_001586275.1,almA,marker,almA,AeAE_almA,1,NZ_CP014545.1_2654;NZ_CP014545.1_2656,NZ_CP014545.1_2654;NZ_CP014545.1_2656

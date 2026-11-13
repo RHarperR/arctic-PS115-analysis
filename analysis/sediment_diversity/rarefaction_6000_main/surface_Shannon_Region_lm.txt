@@ -1,0 +1,26 @@
+
+Call:
+lm(formula = Shannon ~ Region, data = alpha_surface)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-1.42898 -0.35916  0.03339  0.52328  0.91902 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  5.47123    0.29330  18.654  1.5e-14 ***
+Regionnorth  0.39443    0.39714   0.993    0.332    
+Regionsouth  0.03117    0.34513   0.090    0.929    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Residual standard error: 0.6558 on 21 degrees of freedom
+Multiple R-squared:  0.06481,	Adjusted R-squared:  -0.02426 
+F-statistic: 0.7276 on 2 and 21 DF,  p-value: 0.4948
+
+Analysis of Variance Table
+
+Response: Shannon
+          Df Sum Sq Mean Sq F value Pr(>F)
+Region     2 0.6259 0.31297  0.7276 0.4948
+Residuals 21 9.0329 0.43014               
