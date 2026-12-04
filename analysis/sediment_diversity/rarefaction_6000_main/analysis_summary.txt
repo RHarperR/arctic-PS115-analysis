@@ -5,10 +5,10 @@ ASVs retained: 11126
 Surface station representatives: 24
 Depth-profile stations: 5
 Depth-profile samples: 14
-dbRDA permutations requested: 9999
+PERMANOVA permutations requested: 9999
 Habitat and Region analyses used one uppermost sample per Station.
 Depth was tested as the original surface-versus-core classification.
 Depth alpha-diversity models included Station as a random intercept.
-Surface-versus-core dbRDA permutations were restricted within Station.
-PCoA axes were used for visualization only.
+Surface-versus-core PERMANOVA permutations were restricted within Station.
+PCoA axis models are calculated by script 31.
 Shannon and Chao1 were calculated from the rarefied ASV table.

@@ -1,0 +1,10 @@
+rank,ASV,GTDB_best_hit_genera,identity_pct,best_bitscore
+2,0ed7c2e43f6578d8fdb44defc0d1f286,Polycyclovorans,98.419,439
+3,60cfe7a3ea97c51c17aaca4840e5cc8e,Cycloclasticus,100.0,457
+4,c197bfccc6da06a321f59bc2c96c7162,Parasphingorhabdus,100.0,457
+6,f6907f697361593491030f7dc8a198aa,Oleispira / Pseudoalteromonas,100.0,457
+7,b7da66106d452ca12472082fae16e107,PGZG01,97.628,430
+8,285550e436be9cab73bd739cb66412bd,UBA11222,98.814,444
+9,569f1f2a81b0cc2863f9b0965b347b97,Immundisolibacter,99.209,448
+10,d17fb1649c579bc67de85c71ea8a4a98,Halopseudomonas,100.0,457
+11,3022aecd3cf0ed1b4e11f5f364b31690,Paraglaciecola,100.0,457

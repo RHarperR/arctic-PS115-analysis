@@ -5,7 +5,7 @@ analysis/input/01_tree.nwk,upstream_result,02_export_asv_inputs.sh,True,False,Ex
 analysis/input/01_metadata.txt,experimental_input,,True,False,Sample metadata
 analysis/input/01_sediment_metadata.txt,experimental_input,,True,False,Sediment metadata
 analysis/input/hydrocarbon_reference_matches.tsv,upstream_result,,True,False,No generator for reference matching in current project
-analysis/input/co2_summary.xlsx,experimental_summary,,True,False,Means and SE only; original per-bottle measurements not included
+analysis/input/Selected_incubations_MK-2.xlsx,experimental_summary,,True,False,11 stations; means and SE only; original per-bottle measurements not included
 analysis/reference_inputs/geochemistry/metadata.csv,experimental_input,,True,False,Geochemical data and station metadata
 analysis/reference_inputs/reference_genomes.csv,curated_input,,True,False,16 reviewed reference identities; no functional calls
 analysis/reference_inputs/HADEG_protein_database_231119.faa,reference_database,,True,False,Saved database; version recorded in method.json

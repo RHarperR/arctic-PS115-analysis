@@ -26,9 +26,9 @@ if args.stage=='map':
 elif args.stage=='geochemistry':
     run('05_plot_figure1b.py')
 elif args.stage=='sediment':
-    run('03_prepare_asv_data.R');run('06_analyze_original_sediments.R')
+    run('03_prepare_asv_data.R');run('06_analyze_original_sediments.R');run('31_analyze_sediment_table_s6.R')
 elif args.stage=='microcosm':
-    for s in ['10_prepare_microcosms.R','11_analyze_microcosms.R','12_export_microcosm_ordination.R','13_prepare_co2.R']:run(s)
+    for s in ['10_prepare_microcosms.R','11_analyze_microcosms.R','12_export_microcosm_ordination.R','13_prepare_co2.py']:run(s)
 elif args.stage=='differential':
     for s in ['15_differential_abundance.R','16_dream_oil_response.R','17_select_focal_asvs.py']:run(s)
     run('lib/export_network_nodes.R')
@@ -48,7 +48,7 @@ elif args.stage=='selection':
 elif args.stage=='tree':run('22_build_reference_tree.py')
 elif args.stage=='network':run('20_analyze_networks.R')
 else:
-    for s in ['07_plot_figure_s1.R','08_plot_figure2.R','09_summarize_figure2.py','14_plot_figure3.py']:run(s)
+    for s in ['07_plot_figure_s1.R','08_plot_figure2.R','09_summarize_figure2.py','34_plot_figure3_11_stations.py']:run(s)
     if args.dry_run:
         print(subprocess.list2cmdline([sys.executable,str(root/'export_tables.py')]))
     else:

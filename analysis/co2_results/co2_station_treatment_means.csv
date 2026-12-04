@@ -1,13 +1,34 @@
-"Ecosystem","Original sample","Sample ID","Oil treatment","Nutrition addition","Pressure","Oxygen","Enrichment stage","Region","Station","Source description","mean","SE (n=3)"
-"coast",7135,"2019_289","No oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben 3",0.0524481836386134,0.00818911549110251
-"coast",7135,"2019_290","Light oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben/ + <U+00D6>l, leicht 1",0.27267830317099,0.00371273632835559
-"coast",7135,"2019_291","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-C11","Probe 7135 o. Zugaben/ + <U+00D6>l, schwer 1",0.229130392541235,0.00893940037310357
-"shelf",6914,"2019_115","No oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben 2",0.00987313003956092,0.000462176235894474
-"shelf",6914,"2019_116","Light oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben, + <U+00D6>l, leicht 3",0.0304948302981367,0.00242747720371427
-"shelf",6914,"2019_117","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-19","Probe 6914 o. Zugaben, + <U+00D6>l, schwer 1",0.0374967164783933,0.00157139927126772
-"shelf",7033,"2019_142","No oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben 1",0.0379934499239996,0.00910246701610459
-"shelf",7033,"2019_143","Light oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben, + <U+00D6>l, leicht 1",0.16591514595387,0.00661490557594382
-"shelf",7033,"2019_144","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","north","PS115-48","Probe 7033 o. Zugaben, + <U+00D6>l, schwer 1",0.133061673290018,0.00402828996484837
-"deep sea",6940,"2019_124","No oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben 3",0.00532913760198993,0.000242151347752129
-"deep sea",6940,"2019_125","Light oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben, + <U+00D6>l, leicht 2",0.0292533236839792,0.000658498906560365
-"deep sea",6940,"2019_126","Heavy oil","None","withoutPressure","Aerobic","initial_incubation","middle","PS115-26","Probe 6940 o. Zugaben, + <U+00D6>l, schwer 3",0.0265875892696589,0.00154216419517914
+Ecosystem,Original sample,Sample ID,Oil treatment,Nutrition addition,Pressure,Oxygen,Enrichment stage,Region,Station,Source description,Unnamed: 11,Unnamed: 12,Unnamed: 13,Unnamed: 14,mean,SE (n=3)
+coast,7135.0,2019_291,Heavy oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-C11,"Probe 7135 o. Zugaben/ + Öl, schwer 1",,,,,0.22913039254123516,0.008939400373103569
+coast,7135.0,2019_290,Light oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-C11,"Probe 7135 o. Zugaben/ + Öl, leicht 1",,,,,0.2726783031709899,0.0037127363283555865
+coast,7135.0,2019_289,No oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-C11,Probe 7135 o. Zugaben 3,,,,,0.05244818363861344,0.00818911549110251
+shelf,6767.0,2019_39,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0729090487600441,0.01058
+shelf,6767.0,2019_37,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0699043987307339,0.00294
+shelf,6767.0,2019_36,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0235677685153754,0.00573
+shelf,6847.0,2019-95,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.0374767018449279,0.002756
+shelf,6847.0,2019-93,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.0121216181321469,0.003409
+shelf,6847.0,2019-92,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.00810295427430436,0.002105
+shelf,6914.0,2019_117,Heavy oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,"Probe 6914 o. Zugaben, + Öl, schwer 1",,,,,0.03749671647839328,0.0015713992712677218
+shelf,6914.0,2019_116,Light oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,"Probe 6914 o. Zugaben, + Öl, leicht 3",,,,,0.030494830298136665,0.0024274772037142654
+shelf,6914.0,2019_115,No oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,Probe 6914 o. Zugaben 2,,,,,0.00987313003956092,0.000462176235894474
+shelf,7004.0,2019_135,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-47,,,,,,0.02363343621207592,0.0033906131553358993
+shelf,7004.0,2019_134,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-47,,,,,,0.013630769211623947,0.001126567201098559
+shelf,7004.0,2019_133,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-47,,,,,,0.001909676426584611,6.759410688099229e-05
+shelf,7033.0,2019_144,Heavy oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-48,"Probe 7033 o. Zugaben, + Öl, schwer 1",,,,,0.133061673290018,0.004028289964848372
+shelf,7033.0,2019_143,Light oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-48,"Probe 7033 o. Zugaben, + Öl, leicht 1",,,,,0.16591514595387,0.00661490557594382
+shelf,7033.0,2019_142,No oil,,withoutPressure,Aerobic,initial_incubation,north,PS115-48,Probe 7033 o. Zugaben 1,,,,,0.037993449923999646,0.00910246701610459
+shelf,7085.0,2019_162,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-51,,,,,,0.204980052467212,0.01709632922370526
+shelf,7085.0,2019_161,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-51,,,,,,0.18240601687830013,0.01061128136996342
+shelf,7085.0,2019_160,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-51,,,,,,0.09463544890668536,0.008816408603042638
+deep sea,6749.0,2019_25,Heavy oil,,withoutPressure,Aerobic,initial_incubation,south,PS115-04,Probe 6749 Öl schwer,,,,,0.0290410933427621,0.0094371
+deep sea,6749.0,2019_23,Light oil,,withoutPressure,Aerobic,initial_incubation,south,PS115-04,Probe 6749 Öl leicht,,,,,0.0387934470942851,0.0068042
+deep sea,6749.0,2019_22,No oil,,withoutPressure,Aerobic,initial_incubation,south,PS115-04,Probe 6749 ohne Öl,,,,,0.0039000151637254565,0.0008437
+deep sea,6889.0,2019_108,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-17,,,,,,0.03337709195931892,0.0016491926194830704
+deep sea,6889.0,2019_107,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-17,,,,,,0.033075154481551024,0.007727989801637822
+deep sea,6889.0,2019_106,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-17,,,,,,0.00531269898248581,0.0007050966219955768
+deep sea,6940.0,2019_126,Heavy oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-26,"Probe 6940 o. Zugaben, + Öl, schwer 3",,,,,0.0265875892696589,0.0015421641951791378
+deep sea,6940.0,2019_125,Light oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-26,"Probe 6940 o. Zugaben, + Öl, leicht 2",,,,,0.0292533236839792,0.0006584989065603654
+deep sea,6940.0,2019_124,No oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-26,Probe 6940 o. Zugaben 3,,,,,0.00532913760198993,0.000242151347752129
+deep sea,7040.0,2019_153,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-50,,,,,,0.2060228489202063,0.010512708118433911
+deep sea,7040.0,2019_152,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-50,,,,,,0.16308359509191087,0.021363550612472023
+deep sea,7040.0,2019_151,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-50,,,,,,0.03795447256070799,0.00186325103125971

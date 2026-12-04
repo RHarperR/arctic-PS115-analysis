@@ -1,9 +1,9 @@
 # 共用函数与辅助生成入口
 
-- distance_ordination.R：未校正PCoA及dbRDA置换检验。
+- distance_ordination.R：未校正PCoA及PERMANOVA置换检验。
 - export_alpha_comparison.R：alpha混合模型、效应量及Table S4。
 - export_pcoa_axis_lmm.R：PCoA轴混合模型与离散度检查。
-- export_network_nodes.R：从oil_response/focal_intersection.csv、microcosm_counts.tsv及metadata和taxonomy重建focal_network/nodes.csv；由run_pipeline.py selection/differential调用，可直接用Rscript运行，不读取旧节点表。
+- export_network_nodes.R：从oil_response/focal_intersection.csv、microcosm_counts.tsv及metadata和taxonomy重建focal_network/nodes.csv；由run_pipeline.py selection/differential调用，可直接用Rscript运行。
 - sparcc_functions.R：服务器SparCC及其重采样/P值实现，由19调用。
 - format_taxonomy.py：由02调用的分类表转换。
 

@@ -12,4 +12,4 @@
 | PCoA3 | 5.13699 | Nutrient_amendment | 1 | 129.36 | 1.41747 | 0.0108903 | 0.236 | 0.364505 |
 | PCoA3 | 5.13699 | Pressure_status | 1 | 129.5 | 8.84942 | 0.0643169 | 0.00349848 | 0.0104954 |
 
-Uncorrected PCoA; axis percentages use the sum of positive eigenvalues. Models include treatment terms and a Station random intercept. BH adjustment covers nine axis-by-term tests. Distance-level inference uses partial dbRDA.
+Uncorrected PCoA; axis percentages use the sum of positive eigenvalues. Models include treatment terms and a Station random intercept. BH adjustment covers nine axis-by-term tests. Distance-level inference uses PERMANOVA with Station as a fixed effect.

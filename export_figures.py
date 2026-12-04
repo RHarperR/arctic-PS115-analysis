@@ -4,7 +4,7 @@ import csv
 root=Path(__file__).resolve().parent
 out=root/'figures';out.mkdir(exist_ok=True)
 generators={'fig1_a':'analysis/04_plot_figure1a.py','fig1_b':'analysis/05_plot_figure1b.py',
- 'fig2':'analysis/08_plot_figure2.R','fig3':'analysis/14_plot_figure3.py',
+ 'fig2':'analysis/08_plot_figure2.R','fig3':'analysis/34_plot_figure3_11_stations.py',
  'fig_s1':'analysis/07_plot_figure_s1.R','fig4':'analysis/30_plot_figure4.py',
  'network_comparison':'analysis/21_plot_networks.py'}
 rows=[]

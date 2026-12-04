@@ -17,14 +17,14 @@
 #    figures label it "subsurface" to avoid confusing it with a core sample.
 #    Exact depth intervals remain in the exported metadata.
 # 5. Calculate weighted UniFrac distances and PCoA ordinations.
-# 6. Test Habitat/Region using surface-sample dbRDA.
+# 6. Test Habitat/Region using surface-sample PERMANOVA.
 # 7. Test sediment depth using permutations restricted within Station.
 # 8. Check multivariate dispersion for categorical spatial comparisons.
 #
 # Important
 # ---------
-# PCoA axes are used for visualization only. They are not fitted as separate
-# response variables. Sequencing depth is not included as an offset or
+# PCoA axis models are fitted by 31_analyze_sediment_table_s6.R.
+# Sequencing depth is not included as an offset or
 # covariate because diversity metrics are calculated after rarefaction.
 
 suppressPackageStartupMessages({
@@ -68,9 +68,6 @@ output_root <- file.path(
   "sediment_diversity"
 )
 
-# The historical diversity script excluded Miseq run R2014. Keep this explicit
-# so the revised analysis can be matched to the historical sample set. Set this
-# to character(0) if all original-sediment samples should be retained.
 excluded_miseq_runs <- "R2014"
 
 # Rarefaction curves support 6,000 reads as the analysis depth. The upstream
@@ -456,26 +453,6 @@ run_one_rarefaction_depth <- function(rarefaction_depth, analysis_label) {
     row.names = FALSE
   )
 
-  # Separate models preserve the original Table S3 questions. A combined model
-  # should only be used after confirming that Habitat and Region are not
-  # strongly confounded.
-  surface_models <- list(
-    Chao1_Habitat = lm(Chao1 ~ Ecosystem, data = alpha_surface),
-    Shannon_Habitat = lm(Shannon ~ Ecosystem, data = alpha_surface),
-    Chao1_Region = lm(Chao1 ~ Region, data = alpha_surface),
-    Shannon_Region = lm(Shannon ~ Region, data = alpha_surface)
-  )
-  for (model_name in names(surface_models)) {
-    capture.output(
-      summary(surface_models[[model_name]]),
-      anova(surface_models[[model_name]]),
-      file = file.path(
-        current_output_directory,
-        paste0("surface_", model_name, "_lm.txt")
-      )
-    )
-  }
-
   habitat_region_table <- with(
     alpha_surface,
     table(Ecosystem, Region, useNA = "ifany")
@@ -490,30 +467,7 @@ run_one_rarefaction_depth <- function(rarefaction_depth, analysis_label) {
 
   surface_weighted <- calculate_unifrac(ps_surface)
 
-  # Habitat and Region are tested separately to match the original table and
-  # avoid claiming mutually adjusted effects if the spatial design is confounded.
-  dbrda_surface <- list(
-    weighted_Habitat = dbrda_table(
-      surface_weighted ~ Ecosystem,
-      data = surface_metadata,
-      permutations = permutation_number
-    ),
-    weighted_Region = dbrda_table(
-      surface_weighted ~ Region,
-      data = surface_metadata,
-      permutations = permutation_number
-    )
-  )
-  for (result_name in names(dbrda_surface)) {
-    write.csv(
-      as.data.frame(dbrda_surface[[result_name]]),
-      file.path(
-        current_output_directory,
-        paste0("surface_dbRDA_", result_name, ".csv")
-      ),
-      row.names = TRUE
-    )
-  }
+  # Joint spatial models and PERMANOVA are fitted by script 31.
 
   run_permdisp(
     surface_weighted,
@@ -593,16 +547,16 @@ run_one_rarefaction_depth <- function(rarefaction_depth, analysis_label) {
   depth_permutations <- permute::how(nperm = permutation_number)
   permute::setBlocks(depth_permutations) <- profile_metadata$Station
 
-  depth_dbrda_weighted <- dbrda_table(
-    profile_weighted ~ Depth + Condition(Station),
+  depth_permanova_weighted <- permanova_table(
+    profile_weighted ~ Depth + Station,
     data = profile_metadata,
     permutations = depth_permutations
   )
   write.csv(
-    as.data.frame(depth_dbrda_weighted),
+    as.data.frame(depth_permanova_weighted),
     file.path(
       current_output_directory,
-      "depth_dbRDA_weighted_UniFrac.csv"
+      "depth_PERMANOVA_weighted_UniFrac.csv"
     ),
     row.names = TRUE
   )
@@ -648,12 +602,12 @@ run_one_rarefaction_depth <- function(rarefaction_depth, analysis_label) {
     paste("Surface station representatives:", nrow(surface_metadata)),
     paste("Depth-profile stations:", nlevels(profile_metadata$Station)),
     paste("Depth-profile samples:", nrow(profile_metadata)),
-    paste("dbRDA permutations requested:", permutation_number),
+    paste("PERMANOVA permutations requested:", permutation_number),
     "Habitat and Region analyses used one uppermost sample per Station.",
     "Depth was tested as the original surface-versus-core classification.",
     "Depth alpha-diversity models included Station as a random intercept.",
-    "Surface-versus-core dbRDA permutations were restricted within Station.",
-    "PCoA axes were used for visualization only.",
+    "Surface-versus-core PERMANOVA permutations were restricted within Station.",
+    "PCoA axis models are calculated by script 31.",
     "Shannon and Chao1 were calculated from the rarefied ASV table."
   )
   writeLines(

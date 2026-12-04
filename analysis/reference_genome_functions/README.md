@@ -1,6 +1,6 @@
 # 参考基因组HADEG分析
 
-分析对象为reference_inputs/reference_genomes.csv中人工核定的16个参考基因组；focal_phylogeny/reference_annotations.csv为26生成的功能结果。14套蛋白来自GTDB r226代表基因组库；GCF_000315075.1和GCA_002716545.1为非代表基因组，使用其原始基因组经Prodigal 2.6.3预测（-m -p single -g 11）。protein_sources.csv记录文件来源及蛋白数量。
+分析对象为reference_inputs/reference_genomes.csv中的16个参考基因组；focal_phylogeny/reference_annotations.csv为26生成的功能结果。14套蛋白来自GTDB r226代表基因组库；GCF_000315075.1和GCA_002716545.1为非代表基因组，使用其原始基因组经Prodigal 2.6.3预测（-m -p single -g 11）。protein_sources.csv记录文件来源及蛋白数量。
 
 23_prepare_reference_proteins.py准备蛋白；24_run_proteinortho.py进行同源组分析；25_summarize_hits.py关联参考蛋白与基因组同源组；26_integrate_reference_functions.py按pathway_gene_sets.csv判定7类功能并生成Fig.4矩阵。
 

@@ -20,7 +20,7 @@ analysis/input/*
 !analysis/input/01_metadata.txt
 !analysis/input/01_sediment_metadata.txt
 !analysis/input/hydrocarbon_reference_matches.tsv
-!analysis/input/co2_summary.xlsx
+!analysis/input/Selected_incubations_MK-2.xlsx
 
 # Final publication figures are intentionally versioned.
 !figures/*.png
@@ -33,15 +33,12 @@ analysis/input/*
 *.zip
 
 # Historical comparison inputs and local run artifacts
-analysis/reference_inputs/genomespot_proteins/
-analysis/genomespot/previous_input_results/
 analysis/genomespot/runs/*
 !analysis/genomespot/runs/20261113_hadeg_proteins/
 analysis/genomespot/runs/20261113_hadeg_proteins/*
 !analysis/genomespot/runs/20261113_hadeg_proteins/run_manifest.json
 !analysis/genomespot/runs/20261113_hadeg_proteins/status.json
 analysis/genomespot/rerun/
-analysis/genomespot/comparison_*.csv
 *.log
 figures/*.tif
 PACKAGE_MANIFEST.csv

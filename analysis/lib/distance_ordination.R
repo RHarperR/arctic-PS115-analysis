@@ -1,4 +1,4 @@
-# Uncorrected PCoA and distance-based RDA permutation inference.
+# Uncorrected PCoA and PERMANOVA inference.
 uncorrected_pcoa <- function(d) {
   ord <- ape::pcoa(d, correction = "none")
   eig <- ord$values$Eigenvalues
@@ -10,19 +10,12 @@ uncorrected_pcoa <- function(d) {
          Negative_absolute_fraction = sum(abs(eig[eig < 0])) / sum(abs(eig))))
 }
 
-dbrda_table <- function(formula, data, permutations, by = "margin") {
-  model_env <- new.env(parent = environment(formula))
-  model_env$data <- data
-  environment(formula) <- model_env
-  fit <- vegan::dbrda(formula, data = data, add = FALSE, sqrt.dist = FALSE)
-  test <- as.data.frame(anova(fit, permutations = permutations, by = by, model = "reduced"))
-  inertia <- if ("Variance" %in% names(test)) test$Variance else test$SumOfSqs
-  tab <- data.frame(Df = test$Df, SumOfSqs = inertia, R2 = inertia / fit$tot.chi,
-                    F = test$F, check.names = FALSE)
-  tab$`Pr(>F)` <- test$`Pr(>F)`
-  rownames(tab) <- rownames(test)
-  tab["Total", ] <- c(nrow(data)-1, fit$tot.chi, 1, NA, NA)
-  tab$Permutations <- nrow(attr(test, "F.perm"))
-  attr(tab, "model") <- fit
+permanova_table <- function(formula, data, permutations, by = "margin") {
+  # adonis2 tests each term conditional on all other terms when by="margin".
+  test <- vegan::adonis2(formula, data = data, permutations = permutations,
+                         by = by, add = FALSE, sqrt.dist = FALSE)
+  tab <- as.data.frame(test)
+  # Within-station permutations do not test differences between stations.
+  if ("Station" %in% rownames(tab)) tab["Station", "Pr(>F)"] <- NA_real_
   tab
 }

@@ -25,7 +25,7 @@ bash analysis/01_process_reads.sh \
   --threads 6
 ```
 
-代码支持2014、2018、2019三个批次：2014采用forward=105、reverse=165、expected errors=5；2018/2019采用150、150、2。上述数值原样传递给外部工具的-rf/-rr/-ef/-er，具体含义依赖该工具实现。引物参数为515f/806r。当前帮助文本漏列2014，但case分支支持该批次。
+2018和2019批次采用forward=150、reverse=150、expected errors=2。上述数值原样传递给外部工具的-rf/-rr/-ef/-er，具体含义依赖该工具实现。引物参数为515f/806r。
 
 ```bash
 bash analysis/02_export_asv_inputs.sh \
@@ -39,7 +39,7 @@ bash analysis/02_export_asv_inputs.sh \
 
 02依赖qiime、biom、awk、sed、Python及analysis/lib/format_taxonomy.py，生成01_otu_table_formated.txt、01_taxonomy_formated.tsv、01_tree.nwk、01_seq.fasta、01_metadata.txt。数据文件中的01是固定文件标识，与脚本重编号无关。
 
-01到02之间各批次合并、分类和建树并未在当前封装中完整实现；02直接接受准备好的四个QZA产物。培养差异分析使用固定的microcosm_counts.tsv、microcosm_metadata.tsv及microcosm_metadata_schema.tsv，运行时不加载旧DESeq2对象。
+01到02之间各批次合并、分类和建树并未在当前封装中完整实现；02直接接受准备好的四个QZA产物。培养差异分析使用固定的microcosm_counts.tsv、microcosm_metadata.tsv及microcosm_metadata_schema.tsv。
 
 ## 2. SparCC：本地准备，Linux服务器重采样
 
@@ -87,11 +87,11 @@ lib函数内部调用boot::boot，使用parallel="multicore"，分别生成boots
 python run_pipeline.py network
 ```
 
-20默认从输入计算，不需要旧pairs_36.csv；可用--check-saved额外比较旧结果。重算存在差异时应核对输入、环境及随机数设置。set.seed并非跨平台、跨并行环境逐字节复现的保证。
+20从输入计算网络配对统计。
 
 ## 3. HADEG：直接使用已打包输入
 
-16套基因组、HADEG原蛋白和GenomeSPOT原蛋白已放入analysis/reference_inputs/，无需从服务器旧目录转入，也不必重新下载完整GTDB库。reference_files.csv记录48个文件的来源。
+16套基因组和HADEG与GenomeSPOT共用的16套蛋白已放入analysis/reference_inputs/，无需从服务器转入，也不必重新下载完整GTDB库。reference_files.csv记录32个文件的来源。
 
 在服务器上的项目根目录运行：
 
@@ -107,7 +107,7 @@ python analysis/24_run_proteinortho.py \
 
 23默认复制已打包蛋白，不重新预测；只有显式指定--gtdb-proteins才走GTDB/Prodigal重建分支。24默认使用项目内HADEG数据库及tod补充序列，参数identity=40%、coverage=70%、E=1e-5、connectivity=0.1。生成命令及日志保存在输出目录；应使用新输出目录。
 
-也可跳过工作副本准备，24默认直接读取reference_inputs/hadeg_proteins/。运行Proteinortho仍需在服务器环境安装相应软件。DIAMOND补充命中的独立重建脚本仍未补齐；固定结果整理使用summary/direct_hits.csv，不应把重新下载或重新预测的不同蛋白与旧直接命中混用。
+也可跳过工作副本准备，24默认直接读取reference_inputs/hadeg_proteins/。运行Proteinortho仍需在服务器环境安装相应软件。DIAMOND补充命中的独立重建脚本仍未补齐；固定结果整理使用summary/direct_hits.csv，不应把重新下载或重新预测的不同蛋白与已保存的直接命中混用。
 
 核定结果后纳入reference_genome_functions/hadeg/，再执行python run_pipeline.py function-summary。该入口仅运行25–28，不启动比对。
 
@@ -130,7 +130,7 @@ bash analysis/genomespot/batch_genome_spot.sh \
 
 --parallel 8和--parallel=8均支持，默认顺序执行；脚本检查16个基因组均有配对蛋白。GenomeSPOT的--output按文件前缀传入，输出<Accession>.predictions.tsv；--resume跳过非空预测文件，不校验预测完整性。dry-run不创建输出目录或启动预测，失败任务返回非零状态。
 
-batch是重新预测入口；python run_pipeline.py genomespot调用29，从raw/中的16个预测文件重建汇总。当前结果已于2026-11-13用共同蛋白实际重跑，16/16成功；本次版本、模型及软件信息、命令及日志均保留在runs/20261113_hadeg_proteins/，旧结果保留在previous_input_results/。
+batch是重新预测入口；python run_pipeline.py genomespot调用29，从raw/中的16个预测文件重建汇总。当前结果已于2026-11-13用共同蛋白实际重跑，16/16成功；本次版本、模型及软件信息、命令及日志均保留在runs/20261113_hadeg_proteins/。
 
 ## 文件回传位置
 

@@ -6,9 +6,9 @@ fig1_b.png,figures/fig1_b.png,analysis/05_plot_figure1b.py
 fig2.pdf,figures/fig2.pdf,analysis/08_plot_figure2.R
 fig2.png,figures/fig2.png,analysis/08_plot_figure2.R
 fig2.tif,figures/fig2.tif,analysis/08_plot_figure2.R
-fig3.pdf,figures/fig3.pdf,analysis/14_plot_figure3.py
-fig3.png,figures/fig3.png,analysis/14_plot_figure3.py
-fig3.tif,figures/fig3.tif,analysis/14_plot_figure3.py
+fig3.pdf,figures/fig3.pdf,analysis/34_plot_figure3_11_stations.py
+fig3.png,figures/fig3.png,analysis/34_plot_figure3_11_stations.py
+fig3.tif,figures/fig3.tif,analysis/34_plot_figure3_11_stations.py
 fig_s1.pdf,figures/fig_s1.pdf,analysis/07_plot_figure_s1.R
 fig_s1.png,figures/fig_s1.png,analysis/07_plot_figure_s1.R
 fig4.pdf,figures/fig4.pdf,analysis/30_plot_figure4.py

@@ -19,16 +19,7 @@
   "model_directory": "/opt/GenomeSPOT/models",
   "run_manifest": "runs/20261113_hadeg_proteins/run_manifest.json",
   "commands": "runs/20261113_hadeg_proteins/status.json",
-  "previous_results": "previous_input_results",
   "source_manifest": "genomespot_sources.csv",
   "flagged_predictions": 7,
-  "novel_predictions": 0,
-  "comparison": {
-    "rows": 160,
-    "value_changed": 42,
-    "genomes_value_changed": 5,
-    "warning_changes": 0,
-    "novelty_changes": 0,
-    "tolerance": "rtol=1e-12, atol=1e-12"
-  }
+  "novel_predictions": 0
 }

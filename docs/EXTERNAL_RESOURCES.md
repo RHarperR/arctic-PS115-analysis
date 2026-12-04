@@ -2,9 +2,9 @@
 
 ## 已随项目提供
 
-本地INPUT_FILES.csv登记的73项关键输入已在项目内。参考基因组不需要重新下载：analysis/reference_inputs/genomes/含16套实际使用的基因组，hadeg_proteins/含目前两种分析共用的16套蛋白；genomespot_proteins/保留前次GenomeSPOT的16套输入供追溯。当前使用的32个序列文件纳入Git；前次GenomeSPOT蛋白保存在本地用于追溯。文件清单和来源见reference_files.csv。
+本地INPUT_FILES.csv登记的73项关键输入已在项目内。参考基因组不需要重新下载：analysis/reference_inputs/genomes/含16套实际使用的基因组，hadeg_proteins/含目前两种分析共用的16套蛋白。当前使用的32个序列文件纳入Git。文件清单和来源见reference_files.csv。
 
-此外，当前共同计数/metadata、固定size factors、群落表/metadata、CO₂汇总、参考匹配、修剪对齐、SparCC结果、HADEG数据库与命中、GenomeSPOT原始预测均已在项目中。输入的上游来源记录不构成运行时对旧项目目录的依赖。
+此外，当前共同计数/metadata、固定size factors、群落表/metadata、CO₂汇总、参考匹配、修剪对齐、SparCC结果、HADEG数据库与命中、GenomeSPOT原始预测均已在项目中。输入文件的上游来源见对应来源记录。
 
 当前分析所需的主要输入已纳入Git范围。原始FASTQ、缓存与外部大型数据库仍需另行准备。
 
@@ -27,7 +27,7 @@ bash analysis/genomespot/batch_genome_spot.sh \
   --parallel 8
 ```
 
-上述命令在PS115-analysis根目录执行。脚本默认读取已打包的基因组和对应蛋白，输出到analysis/genomespot/rerun/。--dry-run只打印16个命令；--resume检查<Accession>.predictions.tsv。本次已用GenomeSPOT 1.0.1重跑，运行依赖、模型及软件信息见analysis/genomespot/runs/20261113_hadeg_proteins/run_manifest.json；旧结果保留供比较。
+上述命令在PS115-analysis根目录执行。脚本默认读取已打包的基因组和对应蛋白，输出到analysis/genomespot/rerun/。--dry-run只打印16个命令；--resume检查<Accession>.predictions.tsv。本次已用GenomeSPOT 1.0.1重跑，运行依赖、模型及软件信息见analysis/genomespot/runs/20261113_hadeg_proteins/run_manifest.json。
 
 ## 从已有分析输入起步与从FASTQ起步
 

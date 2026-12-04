@@ -10,6 +10,6 @@
 
 `python run_pipeline.py genomespot`重建汇总。重新预测使用batch_genome_spot.sh，默认读取reference_inputs/genomes/和reference_inputs/hadeg_proteins/，用--models-dir指定模型。
 
-本次运行命令和版本信息保存在runs/20261113_hadeg_proteins/；日志保存在本地；此前结果及对照表保存在本地，不包含在Git发布范围。
+本次运行命令和版本信息保存在runs/20261113_hadeg_proteins/；日志保存在本地。
 
 这些是参考基因组的模型预测，不是ASV的实测生理特征。

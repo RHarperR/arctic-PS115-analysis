@@ -15,18 +15,6 @@
       "text_columns_differ": []
     },
     {
-      "artifact": "analysis/co2_results/co2_station_treatment_means.csv",
-      "status": "numeric_values_match_but_R_exit_abnormal",
-      "text_columns_differ": [
-        "Source description"
-      ]
-    },
-    {
-      "artifact": "analysis/co2_results/co2_pairwise_tests.csv",
-      "status": "numeric_values_match_but_R_exit_abnormal",
-      "text_columns_differ": []
-    },
-    {
       "artifact": "function-summary",
       "status": "regenerated_without_previous_outputs",
       "returncode": 0

@@ -15,6 +15,9 @@ nakagawa_r2 <- function(fit) {
 }
 
 export_alpha_comparison <- function(ad, out_dir) {
+  ad$Substrate <- factor(ad$Substrate, levels=c("control", "light_oil", "heavy_oil"))
+  ad$Nutrient_amendment <- factor(ad$Nutrient_amendment, levels=c("unamended", "amended"))
+  ad$Pressure_status <- factor(ad$Pressure_status, levels=c("ambient", "pressurized"))
   specifications <- c(Neither="Substrate + Nutrient_amendment + Pressure_status")
   tests <- list(); coefs <- list(); i <- 0L; j <- 0L
   for (response in c("Shannon","Chao1")) for (spec in names(specifications)) {

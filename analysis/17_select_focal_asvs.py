@@ -23,7 +23,7 @@ strong['rank']=range(1,len(strong)+1)
 candidates=strong[strong.pooled_oil_mean_relative_pct>ABUNDANCE_MIN].copy()
 aux=set()
 for oil in ('light','heavy'):
- t=pd.read_csv(a/f'differential_abundance/{oil}_vs_control_all_ASVs.csv')
+ t=pd.read_csv(out/f'deseq2/{oil}_vs_control_all_ASVs.csv')
  aux.update(t.loc[(t.log2FoldChange>0)&(t.padj<1e-4),'ASV'])
 aux_all=d[d.ASV.isin(aux)].copy()
 aux_abundant=aux_all[aux_all.pooled_oil_mean_relative_pct>ABUNDANCE_MIN]

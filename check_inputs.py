@@ -1,4 +1,4 @@
-"""Check the declared inputs; availability does not prove reproducibility."""
+"""Check the declared inputs."""
 from pathlib import Path
 import argparse
 import csv

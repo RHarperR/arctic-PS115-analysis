@@ -27,4 +27,4 @@ nodes.csv现在可由lib/export_network_nodes.R从交集、taxonomy及原始计�
 - [9 ASV树](../analysis/focal_phylogeny/nine_asv_fasttree.tree)
 - [参考基因组注释](../analysis/focal_phylogeny/reference_annotations.csv)
 
-DESeq2辅助阈值与交集过程见[方法定义](ANALYSIS_METHODS.md)。输入与环境要求见[复现说明](REPRODUCIBILITY.md)。
+DESeq2辅助阈值与交集过程见[方法定义](ANALYSIS_METHODS.md)。

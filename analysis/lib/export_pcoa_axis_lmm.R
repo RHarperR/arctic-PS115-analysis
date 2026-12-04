@@ -1,10 +1,10 @@
 # Sensitivity analyses for beta diversity beyond the station-restricted
-# dbRDA: (1) mixed models on the leading PCoA axes with a Station random
+# PERMANOVA: (1) mixed models on the leading PCoA axes with a Station random
 # intercept, and (2) PERMDISP-style tests of multivariate dispersion.
 #
-# Neither function replaces the station-restricted dbRDA in 11_analyze_
-# microcosms.R; both are reported as sensitivity checks because dbRDA cannot
-# fit random effects and a dbRDA result can reflect dispersion rather than a
+# Neither function replaces the station-restricted PERMANOVA in 11_analyze_
+# microcosms.R; both are reported as sensitivity checks because PERMANOVA does not
+# fit random effects and a PERMANOVA result can reflect dispersion rather than a
 # shift in centroids.
 
 # Mixed models on PCoA axes 1..n_axes with Station as a random intercept.
@@ -98,7 +98,7 @@ export_pcoa_axis_lmm <- function(d, md, ad, metric, n_axes = 3L) {
 
 # PERMDISP-style dispersion tests for each experimental grouping factor.
 # The RNG state is saved and restored so that seeding these permutations cannot
-# shift the stream used by the station-restricted dbRDA permutations.
+# shift the stream used by the station-restricted PERMANOVA permutations.
 export_dispersion <- function(d, md, metric, nperm = 9999L, seed = 999L) {
   groups <- c(Substrate = "Substrate",
               Nutrient_amendment = "Nutrient_amendment",

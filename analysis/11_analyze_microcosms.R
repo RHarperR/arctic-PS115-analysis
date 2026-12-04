@@ -77,8 +77,8 @@ analyse <- function(ps, label) {
     d <- phyloseq::UniFrac(ps, weighted = TRUE, normalized = TRUE,
                           parallel = FALSE)
     d <- as.dist(as.matrix(d)[md$Sample_id, md$Sample_id])
-    fit <- dbrda_table(
-      d ~ Substrate + Nutrient_amendment + Pressure_status + Condition(Station),
+    fit <- permanova_table(
+      d ~ Substrate + Nutrient_amendment + Pressure_status + Station,
       data = md, permutations = permutation_scheme, by = "margin")
     tab <- as.data.frame(fit)
     tab$Term <- rownames(tab)
@@ -92,15 +92,15 @@ analyse <- function(ps, label) {
     ss_total <- tab$SumOfSqs[tab$Term == "Total"]
     tab$Omega2 <- (tab$SumOfSqs - tab$Df * ms_resid) / (ss_total + ms_resid)
     tab$Omega2[tab$Term %in% c("Residual", "Total")] <- NA
-    tab$Permutations <- 9999L
+    tab$Permutations_requested <- 9999L
     tab <- tab[, c("Term", "Df", "SumOfSqs", "R2", "Omega2", "F",
-                   "Permutations", "Pr(>F)")]
-    write.csv(tab, file.path(output_dir, paste0(label, "_dbRDA_", metric,
+                   "Permutations_requested", "Pr(>F)")]
+    write.csv(tab, file.path(output_dir, paste0(label, "_PERMANOVA_", metric,
                                                   "_station_adjusted.csv")),
               row.names = FALSE)
     # Sensitivity analyses: leading PCoA axes with a Station random intercept,
-    # and PERMDISP-style dispersion tests. dbRDA conditions on Station, and
-    # a dbRDA result can reflect dispersion rather than centroid shifts.
+    # and PERMDISP-style dispersion tests. PERMANOVA conditions on Station, and
+    # a PERMANOVA result can reflect dispersion rather than centroid shifts.
     lmm[[metric]] <- export_pcoa_axis_lmm(d, md, ad, metric, n_axes = 3L)
     dispersion[[metric]] <- export_dispersion(d, md, metric)
   }
