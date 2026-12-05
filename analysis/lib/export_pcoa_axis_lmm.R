@@ -1,11 +1,4 @@
-# Sensitivity analyses for beta diversity beyond the station-restricted
-# PERMANOVA: (1) mixed models on the leading PCoA axes with a Station random
-# intercept, and (2) PERMDISP-style tests of multivariate dispersion.
-#
-# Neither function replaces the station-restricted PERMANOVA in 11_analyze_
-# microcosms.R; both are reported as sensitivity checks because PERMANOVA does not
-# fit random effects and a PERMANOVA result can reflect dispersion rather than a
-# shift in centroids.
+# Mixed models on PCoA axes with a Station random intercept.
 
 # Mixed models on PCoA axes 1..n_axes with Station as a random intercept.
 # Nakagawa R2 computed directly from the fitted variance components. performance::r2
@@ -96,37 +89,3 @@ export_pcoa_axis_lmm <- function(d, md, ad, metric, n_axes = 3L) {
                               Explained_percent = explained))
 }
 
-# PERMDISP-style dispersion tests for each experimental grouping factor.
-# The RNG state is saved and restored so that seeding these permutations cannot
-# shift the stream used by the station-restricted PERMANOVA permutations.
-export_dispersion <- function(d, md, metric, nperm = 9999L, seed = 999L) {
-  groups <- c(Substrate = "Substrate",
-              Nutrient_amendment = "Nutrient_amendment",
-              Pressure_status = "Pressure_status")
-  had_seed <- exists(".Random.seed", envir = .GlobalEnv, inherits = FALSE)
-  if (had_seed) saved_seed <- get(".Random.seed", envir = .GlobalEnv)
-  on.exit({
-    if (had_seed) assign(".Random.seed", saved_seed, envir = .GlobalEnv)
-    else if (exists(".Random.seed", envir = .GlobalEnv, inherits = FALSE))
-      rm(".Random.seed", envir = .GlobalEnv)
-  }, add = TRUE)
-  test_rows <- list()
-  dist_rows <- list()
-  for (column in groups) {
-    group <- factor(md[[column]])
-    bd <- vegan::betadisper(d, group = group)
-    set.seed(seed)
-    pt <- vegan::permutest(bd, permutations = nperm)
-    tab <- as.data.frame(pt$tab)
-    test_rows[[length(test_rows) + 1L]] <- data.frame(
-      Metric = metric, Group_variable = column,
-      Df = tab$Df[1], F_value = tab$`F`[1],
-      p_raw = tab$`Pr(>F)`[1], Permutations = nperm)
-    means <- data.frame(Metric = metric, Group_variable = column,
-                        Level = names(tapply(bd$distances, group, mean)),
-                        Mean_distance = as.numeric(tapply(bd$distances, group, mean)),
-                        N = as.integer(table(group)))
-    dist_rows[[length(dist_rows) + 1L]] <- means
-  }
-  list(tests = do.call(rbind, test_rows), distances = do.call(rbind, dist_rows))
-}

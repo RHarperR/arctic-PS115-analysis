@@ -1,4 +1,0 @@
-"Metric","Group_variable","Df","F_value","p_raw","Permutations"
-"weighted_UniFrac","Substrate",2,8.22882898845624,4e-04,9999
-"weighted_UniFrac","Nutrient_amendment",1,1.58279846239695,0.2155,9999
-"weighted_UniFrac","Pressure_status",1,14.6105706558021,2e-04,9999

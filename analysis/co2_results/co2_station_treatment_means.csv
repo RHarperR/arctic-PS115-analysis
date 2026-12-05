@@ -5,9 +5,9 @@ coast,7135.0,2019_289,No oil,,withoutPressure,Aerobic,initial_incubation,north,P
 shelf,6767.0,2019_39,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0729090487600441,0.01058
 shelf,6767.0,2019_37,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0699043987307339,0.00294
 shelf,6767.0,2019_36,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-05,,,,,,0.0235677685153754,0.00573
-shelf,6847.0,2019-95,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.0374767018449279,0.002756
-shelf,6847.0,2019-93,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.0121216181321469,0.003409
-shelf,6847.0,2019-92,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-11,,,,,,0.00810295427430436,0.002105
+shelf,6847.0,2019-95,Heavy oil,,withoutPressure,Aerobic,initial_incubation,,PS115-09,,,,,,0.0374767018449279,0.002756
+shelf,6847.0,2019-93,Light oil,,withoutPressure,Aerobic,initial_incubation,,PS115-09,,,,,,0.0121216181321469,0.003409
+shelf,6847.0,2019-92,No oil,,withoutPressure,Aerobic,initial_incubation,,PS115-09,,,,,,0.00810295427430436,0.002105
 shelf,6914.0,2019_117,Heavy oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,"Probe 6914 o. Zugaben, + Öl, schwer 1",,,,,0.03749671647839328,0.0015713992712677218
 shelf,6914.0,2019_116,Light oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,"Probe 6914 o. Zugaben, + Öl, leicht 3",,,,,0.030494830298136665,0.0024274772037142654
 shelf,6914.0,2019_115,No oil,,withoutPressure,Aerobic,initial_incubation,middle,PS115-19,Probe 6914 o. Zugaben 2,,,,,0.00987313003956092,0.000462176235894474

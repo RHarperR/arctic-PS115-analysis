@@ -24,7 +24,7 @@ Script 10 prepares rarefied data for 143 bottles. Script 12 fits Shannon, Chao1 
 response ~ Oil + Nutrient + Pressure + (1 | Station)
 ```
 
-Models use REML, and Type III tests use Satterthwaite degrees of freedom. PCoA axis models and distance-based PERMANOVA are reported separately. PERMANOVA fits `distance ~ Oil + Nutrient + Pressure + Station` using `adonis2`, `by="margin"` and 9,999 permutations restricted within stations, with dispersion checks.
+Models use REML, and Type III tests use Satterthwaite degrees of freedom. PCoA axis models and distance-based PERMANOVA are reported separately. PERMANOVA fits `distance ~ Oil + Nutrient + Pressure + Station` using `adonis2`, `by="margin"` and 9,999 permutations restricted within stations.
 
 PCoA uses weighted UniFrac, with axis percentages based on the sum of positive eigenvalues. Negative-eigenvalue diagnostics are saved in `_eigenvalues.csv`. Effect sizes, P values and BH adjustment scopes are specified in the exported tables and code.
 
@@ -51,7 +51,7 @@ These counts are results for the current data. `analysis/lib/export_network_node
 
 Script 18 prepares counts for 238 ASVs. Script 19 uses the bundled SparCC functions on Linux with 999 resamples, 32 cores, seed=20261108, iter=20, inner_iter=10 and th=0.1. All 28,203 pairs enter the BH denominator. Script 20 calculates Spearman/Fisher and partial rank correlations for the nine nodes and extracts 36 pairs from the full SparCC table. `--check-saved` compares saved results.
 
-Display thresholds are Spearman or partial correlation ≥0.35 with BH q<0.05 and Fisher OR>1 with BH q<0.01; SparCC requires correlation ≥0.35 and BH q<0.05 across all pairs. Partial correlations control for nutrient and pressure. Figure positions, colors and display names are predefined.
+Display thresholds are Spearman correlation ≥0.35 or partial correlation ≥0.30, with BH q<0.05 and Fisher OR>1 with BH q<0.01; SparCC requires correlation ≥0.35 and BH q<0.05 across all pairs. Partial rank correlations control for nutrient, pressure and Station as categorical fixed effects. Their t tests assume independent residuals. Figure positions, colors and display names are predefined.
 
 ## Reference genomes and HADEG
 

@@ -15,3 +15,5 @@ fig4.pdf,figures/fig4.pdf,analysis/30_plot_figure4.py
 fig4.png,figures/fig4.png,analysis/30_plot_figure4.py
 network_comparison.pdf,figures/network_comparison.pdf,analysis/21_plot_networks.py
 network_comparison.png,figures/network_comparison.png,analysis/21_plot_networks.py
+partial_sparcc_networks.pdf,figures/partial_sparcc_networks.pdf,analysis/32_plot_partial_sparcc_networks.py
+partial_sparcc_networks.png,figures/partial_sparcc_networks.png,analysis/32_plot_partial_sparcc_networks.py

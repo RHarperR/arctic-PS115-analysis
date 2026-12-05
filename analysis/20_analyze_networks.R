@@ -10,7 +10,14 @@ stopifnot(nrow(n)==9, ncol(x)==143, identical(colnames(x),rownames(md)), all(n$A
 rel <- sweep(x,2,colSums(x),"/")
 md$Nutrient <- factor(ifelse(md$Nutrition=="None","unamended","amended"))
 md$Pressure <- factor(ifelse(md$OverPressure=="withoutPressure","ambient","pressurized"))
-X <- model.matrix(~ Nutrient + Pressure,md)
+station_map <- c(`6752`="PS115-04", `6769`="PS115-05", `6841`="PS115-09",
+                 `6849`="PS115-09", `6893`="PS115-17", `6918`="PS115-19",
+                 `6944`="PS115-26", `7008`="PS115-47", `7036`="PS115-48",
+                 `7043`="PS115-50", `7088`="PS115-51", `7136`="PS115-C11")
+md$Station <- factor(unname(station_map[as.character(md$Original_Sample_id_alternative)]))
+stopifnot(!anyNA(md$Station), nlevels(md$Station)==11L)
+X <- model.matrix(~ Nutrient + Pressure + Station,md)
+stopifnot(qr(X)$rank==ncol(X))
 ranked <- apply(t(rel[n$ASV,,drop=FALSE]),2,rank,ties.method="average")
 res <- qr.resid(qr(X),ranked); df <- nrow(X)-qr(X)$rank-1
 rows <- list(); k <- 0L

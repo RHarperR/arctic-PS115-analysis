@@ -72,7 +72,6 @@ analyse <- function(ps, label) {
   permutation_scheme <- permute::how(nperm = 9999L)
   permute::setBlocks(permutation_scheme) <- md$Station
   lmm <- list()
-  dispersion <- list()
   for (metric in "weighted_UniFrac") {
     d <- phyloseq::UniFrac(ps, weighted = TRUE, normalized = TRUE,
                           parallel = FALSE)
@@ -98,11 +97,8 @@ analyse <- function(ps, label) {
     write.csv(tab, file.path(output_dir, paste0(label, "_PERMANOVA_", metric,
                                                   "_station_adjusted.csv")),
               row.names = FALSE)
-    # Sensitivity analyses: leading PCoA axes with a Station random intercept,
-    # and PERMDISP-style dispersion tests. PERMANOVA conditions on Station, and
-    # a PERMANOVA result can reflect dispersion rather than centroid shifts.
+    # Leading PCoA axes with a Station random intercept.
     lmm[[metric]] <- export_pcoa_axis_lmm(d, md, ad, metric, n_axes = 3L)
-    dispersion[[metric]] <- export_dispersion(d, md, metric)
   }
   axis_terms <- do.call(rbind, lapply(lmm, `[[`, "terms"))
   axis_coefs <- do.call(rbind, lapply(lmm, `[[`, "coefficients"))
@@ -110,12 +106,6 @@ analyse <- function(ps, label) {
             row.names = FALSE)
   write.csv(axis_coefs, file.path(output_dir,
                                   paste0(label, "_PCoA_axis_LMM_coefficients.csv")),
-            row.names = FALSE)
-  disp_tests <- do.call(rbind, lapply(dispersion, `[[`, "tests"))
-  disp_dist <- do.call(rbind, lapply(dispersion, `[[`, "distances"))
-  write.csv(disp_tests, file.path(output_dir, paste0(label, "_betadisper_tests.csv")),
-            row.names = FALSE)
-  write.csv(disp_dist, file.path(output_dir, paste0(label, "_betadisper_distances.csv")),
             row.names = FALSE)
 }
 
